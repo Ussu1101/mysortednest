@@ -91,7 +91,7 @@ A lidded trunk roughly 30 by 16 inches works as an end table and holds the bulki
 
 ## Zones for a multi-use living room: work, play, and relax corners
 
-Storage fails when one room serves three purposes with no boundaries. Zones fix that: each activity gets a place, and its clutter stays inside it.
+Storage fails when one room serves three purposes with no boundaries. [Room zoning](/blog/studio-apartment-organization-zones/) fixes that: each activity gets a place, and its clutter stays inside it.
 
 ### 14. Define zones with a rug and a light, not a wall
 

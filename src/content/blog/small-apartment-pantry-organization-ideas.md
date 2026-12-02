@@ -33,7 +33,7 @@ A label maker is ideal, but masking tape and a marker work. Unlabeled flour and 
 
 ## Claim the back of the pantry door
 
-The door is the most underused square footage in a small pantry. It's narrow, it's vertical, and it's perfect for the small stuff that clutters shelves.
+The [pantry door](/blog/small-pantry-door-organization-ideas/) is the most underused square footage in a small pantry. It's narrow, it's vertical, and it's perfect for the small stuff that clutters shelves.
 
 ### 4. Hang an over-the-door wire rack
 

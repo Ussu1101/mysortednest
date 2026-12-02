@@ -1,8 +1,8 @@
 ---
-interface Props { title: string; description: string; canonical?: string; ogImage?: string; brand?: boolean; }
+interface Props { title: string; description: string; canonical?: string; ogImage?: string; brand?: boolean; robots?: string; }
 import CookieConsent from '../components/CookieConsent.astro';
 import '../styles/tailwind.css';
-const { title, description, canonical, ogImage = "/images/hero-home.jpg", brand = true } = Astro.props;
+const { title, description, canonical, ogImage = "/images/hero-home.jpg", brand = true, robots } = Astro.props;
 const site = "https://mysortednest.life";
 const pageUrl = canonical ? site + canonical : site + Astro.url.pathname;
 ---
@@ -15,6 +15,7 @@ const pageUrl = canonical ? site + canonical : site + Astro.url.pathname;
 <meta name="p:domain_verify" content="c8295bfba6dffae25c86dad7c5ec271d" /><!-- Pinterest domain claim -->
 <title>{brand ? `${title} | My Sorted Nest` : title}</title>
 <meta name="description" content={description} />
+{robots && <meta name="robots" content={robots} />}
 <link rel="canonical" href={pageUrl} />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="My Sorted Nest" />

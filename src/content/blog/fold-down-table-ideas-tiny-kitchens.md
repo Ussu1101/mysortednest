@@ -1,6 +1,6 @@
 ---
 title: "15 Fold-Down Table Ideas for Tiny Kitchens"
-description: "Fold-down table ideas for tiny kitchens: wall-mounted drop-leaf tables, gateleg dining, window nooks, and eat-in setups that vanish when you need the room."
+description: "Fold-down table ideas for tiny kitchens: wall-mounted drop-leaf tables, gateleg dining and breakfast-nook setups that vanish when you need the room."
 pubDate: "October 21, 2026"
 keywords: "fold down table ideas small kitchen, tiny kitchen dining ideas, wall mounted table small kitchen"
 category: "kitchen"
@@ -43,9 +43,9 @@ No free wall? Freestanding folding tables live in a corner: no mounting, no hole
 
 **7. The nesting tray-table set.** Two or three lightweight tray tables nest into about 16 square inches of floor — slide them between fridge and counter or behind a door. One out for a solo meal, two for a couple. Often under $40 a set, zero installation, and they double as laptop desks.
 
-## The window nook conversion: sill, ledge, and breakfast bar
+## Breakfast nook at the window: sill, ledge, and breakfast bar
 
-The window wall is the most underused dining spot in a tiny kitchen: it has the view, usually a sill at usable height, and nobody stores anything in front of a window. Converting it costs less than any other option here.
+The window wall is the most underused dining spot for a breakfast nook in a tiny kitchen: it has the view, usually a sill at usable height, and nobody stores anything in front of a window. Converting it costs less than any other option here.
 
 **8. The deepened windowsill ledge.** If your sill sits at 30 to 36 inches, add a 10-to-12-inch wood board on L-brackets just below or flush with the sill. Two people perch on stools facing the window — the view makes a 10-inch surface feel generous.
 

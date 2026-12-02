@@ -1,6 +1,6 @@
 ---
-title: "15 Under-Cabinet Kitchen Storage Ideas (Free Hidden Space)"
-description: "Under-cabinet kitchen storage ideas that use the hidden strip under wall cabinets: hooks, racks, lights, and renter-safe mounts that add genuinely real space."
+title: "15 Kitchen Under-Cabinet Storage Ideas (No Remodel)"
+description: "Kitchen under-cabinet storage ideas: hooks, racks and shelves that turn the dead strip under wall cabinets into storage — renter-safe, no drilling."
 pubDate: "October 20, 2026"
 keywords: "under cabinet kitchen storage ideas, under cabinet storage kitchen, kitchen under cabinet organizers"
 category: "kitchen"
@@ -147,4 +147,4 @@ Not if you remove it correctly: warm the strip with a hair dryer for 30–60 sec
 
 ## Your strip is bigger than you think
 
-That dead band under your wall cabinets is three square feet of storage per cabinet that costs nothing to claim. Start with the golden zone — one hook rail, one set of lights — and let the rest fill in one cabinet at a time. For the next zone to conquer, browse the [kitchen category](/categories/kitchen/) for more small-kitchen storage that works with what you already own.
+That dead band under your wall cabinets is three square feet of storage per cabinet that costs nothing to claim. Start with the golden zone — one hook rail, one set of lights — and let the rest fill in one cabinet at a time. The same dead-space thinking works one level higher — the [space above the fridge](/blog/above-fridge-storage-ideas-small-kitchens/) holds bins and trays most small kitchens never use. For the next zone to conquer, browse the [kitchen category](/categories/kitchen/) for more small-kitchen storage that works with what you already own.
