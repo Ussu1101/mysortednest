@@ -1,6 +1,6 @@
 ---
-title: "17 Small Pantry Door Organization Ideas"
-description: "Small pantry door organization ideas that turn wasted door space into real storage: wire racks, slim bins, and hooks for spices, wraps, and everyday snacks."
+title: "17 Pantry Door Storage Ideas (Organizers, Racks & Bins)"
+description: "Pantry door storage ideas: wire racks, slim bins and hooks that turn wasted door space into real storage for spices, wraps and snacks."
 pubDate: "October 29, 2026"
 keywords: "small pantry door organization, pantry door storage ideas, pantry door rack organization"
 category: "kitchen"

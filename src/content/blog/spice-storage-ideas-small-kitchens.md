@@ -65,6 +65,20 @@ The same logic works for dry goods — [17 Pantry Organization Ideas for Small P
 
 ![Uniform glass spice jars with labels arranged on a tiered rack inside a cabinet](/images/spice-storage-ideas-small-kitchens-02.jpg)
 
+## Little spice jar alternatives that actually work
+
+Little glass jars are the default, but they are not the only option — and in a truly small kitchen they are not always the best one. If jars eat your shelf space or you are tired of decanting, these alternatives hold the same spices in a fraction of the footprint.
+
+**Flat refill pouches.** Stand-up spice pouches lie flat in a drawer and take roughly a third of the space of the same amount in jars. Best for the spices you buy in bulk and refill often — keep one pouch per spice, labelled on the front, and refill from the bulk bag instead of decanting into a jar first.
+
+**Test-tube wall racks.** Slim glass tubes in a wall-mounted rack hold a tablespoon or two each — enough for the six to eight spices you reach for daily. They take zero shelf and zero counter space, and you can see at a glance which one is running low. Not for the full collection; the occasional spices still live in jars.
+
+**Shakers that are the storage.** For everyday salt, pepper, and chili flakes, skip the jar entirely and store the spice in a shaker with a pour cap. One less transfer, one less container to wash, and it goes straight from shelf to pan.
+
+**Spice packets in a photo album.** If you buy spices in flat packets, a small photo album or binder with clear sleeves turns them into a flip-through index in a drawer. It sounds odd, but it is the flattest storage of all — and it keeps packets from tearing open at the bottom of a drawer.
+
+The honest trade-off: pouches, tubes, and packets hold less than jars, so they suit daily drivers, not a 40-spice collection. Use them for the spices you cook with every week, and keep jars for the bulk and the occasionals.
+
 ## Door-mounted racks: spice storage inside cabinet doors
 
 The inside of a cabinet door is a vertical wall you're wasting. A slim rack there holds 10–15 jars at zero footprint — the door closes over your existing shelves.
