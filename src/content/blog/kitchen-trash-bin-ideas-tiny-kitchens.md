@@ -1,6 +1,6 @@
 ---
-title: "16 Kitchen Trash and Bin Ideas for Tiny Kitchens"
-description: "Kitchen trash and bin ideas for tiny kitchens: pull-outs, cabinet-door bins, slim carts, and sorting systems that hide the bin without losing floor space."
+title: "16 Tiny Kitchen Trash Bin Ideas (Hidden, No Floor Space Lost)"
+description: "Hide the bin in a tiny kitchen: 16 trash and recycling ideas — pull-outs, cabinet-door bins and slim carts that save floor space and stop smells."
 pubDate: "October 31, 2026"
 keywords: "kitchen trash bin ideas small kitchen, tiny kitchen garbage storage, small kitchen bin organization"
 category: "kitchen"
