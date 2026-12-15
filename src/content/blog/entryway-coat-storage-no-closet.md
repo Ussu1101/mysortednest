@@ -1,6 +1,6 @@
 ---
-title: "16 Entryway Coat Storage Ideas Without a Closet"
-description: "Entryway coat storage ideas for apartments with no coat closet: wall hooks, slim racks, over-door systems, and renter-safe seasonal rotation."
+title: "16 Entryway Coat Storage Ideas (No Closet, Renter-Safe)"
+description: "No coat closet? 16 renter-safe entryway coat storage ideas — hook rails, slim racks and over-door systems that end the chair-back pile for good."
 pubDate: "October 19, 2026"
 keywords: "entryway coat storage ideas, apartment coat storage no closet, small entryway coat ideas"
 category: "small-spaces"
