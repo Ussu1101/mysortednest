@@ -1,6 +1,6 @@
 ---
-title: "15 Kitchen Under-Cabinet Storage Ideas (No Remodel)"
-description: "Kitchen under-cabinet storage ideas: hooks, racks and shelves that turn the dead strip under wall cabinets into storage — renter-safe, no drilling."
+title: "15 Under-Cabinet Kitchen Storage Ideas (No Drilling)"
+description: "Turn the dead strip under kitchen cabinets into storage: hook rails, spice racks and paper-towel holders — 15 renter-safe ideas, most under $20."
 pubDate: "October 20, 2026"
 keywords: "under cabinet kitchen storage ideas, under cabinet storage kitchen, kitchen under cabinet organizers"
 category: "kitchen"
