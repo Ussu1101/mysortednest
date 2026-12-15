@@ -1,6 +1,6 @@
 ---
-title: "How to Organize a Balcony: 16 Small Apartment Ideas"
-description: "How to organize a balcony in a small apartment: weather-proof boxes, vertical racks and sealed bins that keep your gear dry."
+title: "16 Apartment Balcony Storage Ideas (Weatherproof, Renter-Safe)"
+description: "Small balcony storage that survives rain: deck boxes, vertical racks, sealed bins and bike stands — 16 weatherproof, freestanding ideas for rentals."
 pubDate: "October 20, 2026"
 keywords: "apartment balcony storage ideas, small balcony storage ideas, balcony storage box ideas"
 category: "storage-ideas"
