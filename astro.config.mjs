@@ -5,7 +5,7 @@ import rehypeImgWebp from './scripts/rehype-img-webp.mjs';
 export default defineConfig({
   site: 'https://mysortednest.life',
   output: 'static',
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !/(?:\/\d+|\/search)\/$/.test(new URL(page).pathname) })],
   // Cannibalizer cleanup 2026-12-15: duplicate-topic articles merged into
   // the stronger original (inbound links + pins). Static host, so Astro
   // emits meta-refresh redirect pages for these.
