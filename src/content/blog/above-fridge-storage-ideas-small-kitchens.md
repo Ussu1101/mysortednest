@@ -1,6 +1,6 @@
 ---
-title: "16 Above-Fridge Storage Ideas for Small Kitchens"
-description: "Above-fridge storage ideas for small kitchens: measure the dead space, build reachable zones with bins, and learn what never belongs above the fridge."
+title: "No Cabinet? 16 Above-Fridge Storage Ideas, Small Kitchens"
+description: "16 above-fridge storage ideas for small kitchens: measure first, use handled pull bins you can reach, and keep heat-sensitive items off the fridge."
 pubDate: "October 21, 2026"
 keywords: "above fridge storage ideas, above refrigerator storage ideas, small kitchen storage above fridge"
 category: "kitchen"
