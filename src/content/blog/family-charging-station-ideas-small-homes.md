@@ -1,6 +1,6 @@
 ---
-title: "15 Family Charging Station Ideas for Small Homes"
-description: "Family charging station ideas for small homes: one tidy hub for every phone, tablet, and laptop, with cables labeled, hidden, and always ready to go every day."
+title: "Hide Cables: 15 Family Charging Station Ideas, Small Homes"
+description: "15 family charging station ideas for small homes: one labeled hub, short clipped cables, a drawer option and renter-friendly no-drill picks for phones."
 pubDate: "October 29, 2026"
 keywords: "family charging station ideas, charging station organization, small home charging station, cable organization ideas"
 category: "storage-ideas"
