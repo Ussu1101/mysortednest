@@ -1,6 +1,6 @@
 ---
-title: "16 Under-Window Storage Ideas (Seats, Benches & Cabinets)"
-description: "Under-window storage ideas for small homes: window seats, built-in benches, and low cabinets that turn dead window wall into storage."
+title: "16 Window Seat Storage Ideas for Small Homes (Renter-Friendly)"
+description: "Window seat storage that adds seating and hidden storage in small homes: lift-up benches, drawer bases and renter-friendly cubbies, with sill-height and radiator rules."
 pubDate: "October 31, 2026"
 keywords: "window seat storage ideas, under window storage small homes, window bench storage ideas"
 category: "storage-ideas"
