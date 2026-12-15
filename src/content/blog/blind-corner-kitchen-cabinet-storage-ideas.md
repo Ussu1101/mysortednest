@@ -1,6 +1,6 @@
 ---
-title: "16 Blind Corner Kitchen Cabinet Storage Ideas"
-description: "Blind corner cabinet storage ideas that reclaim the dead zone: pull-out shelves, swing trays, turntables, and smart systems that keep every inch reachable."
+title: "Reach the Dead Zone: 16 Blind Corner Cabinet Storage Ideas"
+description: "16 blind corner kitchen cabinet storage ideas to reach the dead zone: pull-out shelves, swing-out trays and turntables, measured to your door opening."
 pubDate: "October 19, 2026"
 keywords: "blind corner cabinet storage ideas, kitchen blind corner storage, corner kitchen cabinet organization"
 category: "kitchen"
