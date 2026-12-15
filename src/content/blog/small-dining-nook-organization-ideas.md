@@ -1,6 +1,6 @@
 ---
-title: "15 Small Dining Nook Organization Ideas for Tiny Kitchens"
-description: "Small dining nook organization ideas for tiny kitchens: banquettes, fold-down tables, and storage that keeps a tiny table clear daily, meal after meal."
+title: "15 Small Dining Nook Ideas: Storage Seating and Fold-Down Tables"
+description: "Make a tiny dining nook work daily: 15 ideas for storage banquettes, fold-down tables and tabletop rules that keep a small table clear for meals."
 pubDate: "October 27, 2026"
 keywords: "small dining nook organization, tiny dining area ideas, small apartment dining storage"
 category: "small-spaces"
