@@ -1,6 +1,6 @@
 ---
-title: "15 Small Entryway Organization Ideas (Even With No Foyer)"
-description: "Small entryway organization ideas for apartments with no foyer: renter-safe hooks, slim consoles, shoe systems that end the pile, and a 2-minute daily reset."
+title: "No Foyer? 15 Small Entryway Ideas That End the Shoe Pile"
+description: "Door opens straight into the living room? Create a real entryway with a rug zone, renter-safe hooks, a slim bench and a shoe system — 15 ideas, no foyer needed."
 pubDate: "October 12, 2026"
 keywords: "small entryway organization ideas, tiny entryway storage, apartment entryway ideas, small foyer organization"
 category: "small-spaces"
