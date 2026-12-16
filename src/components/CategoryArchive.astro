@@ -18,6 +18,59 @@ export const CATS = [
 ];
 
 const { catSlug, posts, page, all } = Astro.props;
+const PILLARS: Record<string, { intro: string; startHere: [string, string][] }> = {
+  kitchen: {
+    intro: "A small kitchen fails in predictable places: the dead strip under the cabinets, the blind corner you cannot reach, the pantry door that holds nothing, and counters that collect everything. The guides in this section fix those exact spots with renter-safe systems — no drilling, no renovation, and nothing that needs a bigger budget than a weekend. Start with the zone that annoys you most, whether that is spice storage, pot and pan filing, or a pantry that finally holds a full week of food, then work outward. Every idea is measured for tiny cabinets and two feet of counter, because that is the kitchen most of us actually cook in.",
+    startHere: [
+      ['under-cabinet-kitchen-storage-ideas', 'Under-Cabinet Kitchen Storage Ideas'],
+      ['small-apartment-pantry-organization-ideas', 'Small Apartment Pantry Organization Ideas'],
+      ['small-kitchen-organization-ideas', 'Small Kitchen Organization Ideas'],
+      ['small-kitchen-storage-ideas-no-cabinets', 'Small Kitchen Storage Ideas With No Cabinets'],
+      ['blind-corner-kitchen-cabinet-storage-ideas', 'Blind Corner Kitchen Cabinet Storage Ideas'],
+    ],
+  },
+  'storage-ideas': {
+    intro: "Storage in a small home is not about buying more boxes. It is about finding the volume you already own: the wall above a door, the space under a bed or window seat, the balcony corner, the gap beside the fridge. These guides map that hidden volume room by room and turn it into calm, labelled, easy-to-reach storage that still looks like a home, not a warehouse. If you rent, start with the no-drilling systems; if you own, the built-in and furniture-based ideas will hold more. Pick one dead zone, finish it completely, and the rest of the home gets easier.",
+    startHere: [
+      ['vertical-storage-ideas-small-apartments', 'Vertical Storage Ideas for Small Apartments'],
+      ['under-bed-storage-ideas-small-bedrooms', 'Under-Bed Storage Ideas for Small Bedrooms'],
+      ['window-seat-under-window-storage-ideas', 'Window Seat and Under-Window Storage Ideas'],
+      ['apartment-balcony-storage-ideas', 'Apartment Balcony Storage Ideas'],
+      ['small-apartment-recycling-station-ideas', 'Small Apartment Recycling Station Ideas'],
+    ],
+  },
+  'small-spaces': {
+    intro: "Small spaces work when every zone has one clear job. A studio needs sleep, work and living areas that do not fight each other; a tiny bathroom needs vertical storage that survives steam; an entryway with no foyer still needs a landing strip for coats, shoes and mail. The guides here are written for real footprints — pedestal sinks, sloped ceilings, shared bathrooms, bedrooms with no closet — with measurements and renter-safe fixes instead of showroom advice. Begin with the room you use first every morning, apply one system fully, and let that order spread.",
+    startHere: [
+      ['studio-apartment-organization-zones', 'Studio Apartment Organization Zones'],
+      ['tiny-bathroom-organization-ideas', 'Tiny Bathroom Organization Ideas'],
+      ['small-entryway-organization-ideas-no-foyer', 'Small Entryway Organization Ideas With No Foyer'],
+      ['small-bedroom-storage-ideas', 'Small Bedroom Storage Ideas'],
+      ['shower-storage-ideas-small-bathrooms', 'Shower Storage Ideas for Small Bathrooms'],
+    ],
+  },
+  'closet-organization': {
+    intro: "A small closet holds more than it looks like it does — once clothes are zoned by how often you wear them, folded or hung the right way, and given light and labels you can actually read. These guides cover reach-in and walk-in closets, shared closets for couples, capsule wardrobes, linen and coat closets, and the awkward extras like bags, scarves and sweaters. Most systems are renter-friendly and need no new furniture: shelf risers, slim hangers, door storage and honest decluttering do the heavy lifting. Start with one rail or one shelf and finish it before buying anything.",
+    startHere: [
+      ['small-closet-organization-ideas', 'Small Closet Organization Ideas'],
+      ['renter-friendly-closet-organization-ideas', 'Renter-Friendly Closet Organization Ideas'],
+      ['capsule-wardrobe-organization-tiny-closets', 'Capsule Wardrobe Organization for Tiny Closets'],
+      ['tiny-linen-closet-organization-ideas', 'Tiny Linen Closet Organization Ideas'],
+      ['coat-closet-organization-ideas', 'Coat Closet Organization Ideas'],
+    ],
+  },
+  decorating: {
+    intro: "Decorating a small space and storing things in it are the same problem: everything you own is on show. These guides focus on storage that looks intentional — pieces that double as furniture, walls that work as display and organisation at once, and calm colour and texture choices that make a tiny room feel larger instead of fuller. The aim is a home that photographs well because it functions well, with renter-safe changes you can undo when you move. Start with the surface you see from the door; when that one looks calm, the whole room follows.",
+    startHere: [
+      ['small-space-decorating-ideas-with-storage', 'Small Space Decorating Ideas With Storage That Still Feels Calm'],
+      ['tiny-apartment-decorating-ideas-organization', 'Tiny Apartment Decorating Ideas: Organization That Looks Intentional'],
+      ['small-apartment-decorating-ideas-storage', 'Small Apartment Decorating Ideas With Storage'],
+      ['small-apartment-storage-ideas-that-look-like-decor', 'Small Apartment Storage Ideas That Look Like Decor'],
+      ['bookshelf-organization-ideas-small-apartments', 'Bookshelf Organization Ideas for Small Apartments'],
+    ],
+  },
+};
+const pillar = PILLARS[catSlug];
 const cat = CATS.find((c) => c.slug === catSlug);
 
 const title = cat ? cat.title : 'All Guides & Articles';
@@ -56,7 +109,18 @@ const adjacent = CATS.filter((c) => c.slug !== catSlug).slice(0, 3);
 <div class="mt-space-md max-w-3xl">
 <p class="font-body-lead text-body-lead text-on-surface-variant leading-relaxed">{desc}</p>
 </div>
-<div class="mt-space-lg flex items-center gap-space-xs overflow-x-auto pb-space-xs">
+{isFirstPage && pillar && (
+      <div class="mt-space-md max-w-3xl">
+        <p class="font-body-regular text-body-regular text-on-surface-variant leading-relaxed">{pillar.intro}</p>
+        <h2 class="mt-space-lg font-label-caps text-label-caps uppercase text-secondary tracking-widest">Start here</h2>
+        <ul class="mt-space-sm flex flex-col gap-space-xs">
+          {pillar.startHere.map(([slug, label]) => (
+            <li><a href={'/blog/' + slug + '/'} class="font-body-regular text-body-regular text-primary hover:underline">{label}</a></li>
+          ))}
+        </ul>
+      </div>
+    )}
+    <div class="mt-space-lg flex items-center gap-space-xs overflow-x-auto pb-space-xs">
 <a href="/blog/" class={`px-space-md py-space-xs rounded-full font-label-caps text-label-caps tracking-wider uppercase whitespace-nowrap transition-all duration-200 ${catSlug === 'all' ? 'bg-primary text-on-primary shadow-sm' : 'bg-surface-container-low text-on-surface-variant hover:bg-surface-container'}`}>All Articles ({all.length})</a>
 {CATS.map((c) => {
   const n = all.filter((p) => p.data.category === c.slug).length;
