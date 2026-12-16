@@ -50,7 +50,9 @@ const all = (await getCollection('blog')).sort((a, b) => a.id.localeCompare(b.id
 const idx = all.findIndex((p) => p.id === post.id);
 const prev = idx > 0 ? all[idx - 1] : null;
 const next = idx < all.length - 1 ? all[idx + 1] : null;
-const related = all.filter((p) => p.id !== post.id && p.data.category === post.data.category).slice(0, 3);
+/* Rotate related picks: next 3 same-category articles by publish date (newest first), wrapping around, so inbound links spread across the category. */ const sameCat = all.filter((p) => p.data.category === post.data.category).sort((a, b) => (Date.parse(b.data.pubDate) || 0) - (Date.parse(a.data.pubDate) || 0));
+const catIdx = sameCat.findIndex((p) => p.id === post.id);
+const related = sameCat.length <= 4 ? sameCat.filter((p) => p.id !== post.id) : [1, 2, 3].map((n) => sameCat[(catIdx + n) % sameCat.length]);
 const relatedFill = related.length ? related : all.filter((p) => p.id !== post.id).slice(0, 3);
 ---
 <Layout title={post.data.title} description={post.data.description} canonical={'/blog/' + post.id.replace(/\.md$/, '') + '/'} ogImage={post.data.image} brand={false}>
