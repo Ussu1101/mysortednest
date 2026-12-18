@@ -17,7 +17,7 @@ export default defineConfig({
     '/blog/small-kitchen-spice-storage-ideas': '/blog/small-kitchen-spice-organization-ideas/',
     '/blog/small-bedroom-nightstand-storage-ideas': '/blog/small-bedroom-nightstand-organization-ideas/',
     '/blog/mudroom-organization-ideas': '/blog/small-mudroom-ideas-apartments/',
-    '/blog/craft-supplies-storage-small-apartments': '/blog/craft-supply-organization-ideas-small-spaces/',
+    '/blog/craft-supplies-storage-small-apartments': '/blog/craft-supply-organization-ideas-small-spaces/',          '/blog/kitchen-gadget-storage-ideas-small-kitchens': '/blog/small-kitchen-utensil-organization-ideas/',     '/blog/best-pull-out-trash-can-under-cabinet-2026': '/blog/kitchen-trash-bin-ideas-tiny-kitchens/',     '/blog/tiny-bathroom-storage-ideas-without-drilling': '/blog/small-bathroom-storage-ideas-renters/',     '/blog/lazy-susan-kitchen-organization-ideas': '/blog/blind-corner-kitchen-cabinet-storage-ideas/',     '/blog/best-under-sink-organizers-small-kitchens-2026': '/blog/under-sink-kitchen-organization-ideas/',     '/blog/dish-rack-ideas-tiny-kitchens': '/blog/small-kitchen-dish-drying-rack-ideas/',     '/blog/best-drawer-organizers-small-apartment-2026': '/blog/kitchen-drawer-organization-tiny-drawers/',     '/blog/best-over-toilet-storage-small-bathrooms-2026': '/blog/over-toilet-storage-ideas-small-bathrooms/',     '/blog/under-sink-storage-ideas-small-kitchens': '/blog/under-sink-kitchen-organization-ideas/',
   },
   markdown: {
     // Rewrites article-body <img> tags to their WebP twins + width/height.
