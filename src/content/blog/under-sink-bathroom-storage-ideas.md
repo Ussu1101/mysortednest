@@ -1,6 +1,6 @@
 ---
-title: "17 Under-Sink Bathroom Storage Ideas for Tiny Vanities"
-description: "Under-sink bathroom storage ideas for tiny vanities: pipe-aware bins, tiered trays, door organizers, and a grab-and-go caddy system that tames the mess."
+title: "Pipes Eating Your Vanity Space? 17 Under-Sink Storage Ideas"
+description: "Tame the black-hole vanity: 17 renter-friendly under-sink bathroom storage ideas with pipe-aware bins and tiered trays for tiny cabinets."
 pubDate: "October 22, 2026"
 keywords: "under sink bathroom storage, tiny bathroom vanity organization, small under sink storage bathroom, under sink cabinet organizers"
 category: "small-spaces"
