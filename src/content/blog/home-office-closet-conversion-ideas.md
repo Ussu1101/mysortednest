@@ -1,6 +1,6 @@
 ---
-title: "17 Small Home Office Closet Conversion Ideas"
-description: "Small home office closet conversion ideas: turn a spare closet into a cloffice with a desk, shelves, lighting, and doors that close on work at day's end."
+title: "No Spare Room? 17 Home Office Closet Conversion Ideas That Close Away"
+description: "Turn a small spare closet into a workable home office with these 17 conversion ideas for desks, shelves, lighting and doors that close on work at day's end."
 pubDate: "November 1, 2026"
 keywords: "small home office closet conversion, cloffice ideas small closet, closet office organization"
 category: "small-spaces"
