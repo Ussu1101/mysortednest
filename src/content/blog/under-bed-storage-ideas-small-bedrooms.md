@@ -1,6 +1,6 @@
 ---
-title: "18 Under-Bed Storage Ideas for Small Bedrooms"
-description: "Under-bed storage ideas that reclaim 30+ cubic feet in small bedrooms: flat bins, rolling drawers, and dust-proof bags that stay organized and easy to reach."
+title: "No Closet Space? 18 Under-Bed Storage Ideas That Stay Dust-Free"
+description: "Closet full and dresser overflowing? The space under your bed hides a dresser's worth of storage. 18 flat bins, rolling drawers, and dust-proof bags that actually fit."
 pubDate: "October 19, 2026"
 keywords: "under bed storage ideas, under bed organization, small bedroom under bed storage"
 category: "small-spaces"
