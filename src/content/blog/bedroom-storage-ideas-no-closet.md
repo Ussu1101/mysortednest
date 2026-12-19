@@ -1,6 +1,6 @@
 ---
-title: "Bedroom Storage Ideas for Small Rooms With No Closet"
-description: "Bedroom storage ideas for small rooms with no closet: freestanding wardrobes, clothing racks, under-bed drawers, and wall storage that replace a closet."
+title: "No Closet in Your Small Bedroom? Storage That Replaces One"
+description: "No closet and nowhere for clothes to go? A small-bedroom plan with a slim wardrobe, a capped clothing rack, under-bed drawers, hooks, and door storage."
 pubDate: "October 15, 2026"
 keywords: "bedroom storage no closet, small bedroom no closet ideas, clothes storage no closet"
 category: "small-spaces"
