@@ -1,6 +1,6 @@
 ---
-title: "17 Pantry Organization Ideas for Small Pantries"
-description: "Small pantry organization ideas that maximize tiny shelves: zones, clear bins, shelf risers, door racks, and smart systems."
+title: "One Narrow Cabinet for a Pantry? 17 Organization Ideas That Fit"
+description: "Your pantry is one narrow cabinet and food hides in back? 17 small pantry ideas: meal zones, clear bins, shelf risers, door racks, and a 5-minute weekly reset."
 pubDate: "October 19, 2026"
 keywords: "small pantry organization ideas, tiny pantry storage, no pantry kitchen organization"
 category: "kitchen"
