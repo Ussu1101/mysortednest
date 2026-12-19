@@ -1,6 +1,6 @@
 ---
-title: "18 Shoe Storage Ideas for Small Apartments"
-description: "Shoe storage ideas for small apartments: slim vertical towers, clever under-bed hiding spots, and a seasonal rotation that ends the door pile for good."
+title: "Shoe Pile by the Door? 18 Small-Apartment Shoe Storage Ideas That End the Entryway Heap"
+description: "Shoes swallowing your entryway? 18 small-apartment shoe storage ideas: slim towers, tilt-out cabinets, under-bed bins and a one-pair rule that stops the pile rebuilding."
 pubDate: "October 18, 2026"
 keywords: "shoe storage ideas small apartment, small apartment shoe storage, tiny entryway shoe ideas, small space shoe storage"
 category: "storage-ideas"
