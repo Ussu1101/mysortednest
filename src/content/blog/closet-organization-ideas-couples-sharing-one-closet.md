@@ -1,6 +1,6 @@
 ---
-title: "15 Closet Organization Ideas for Couples Sharing One Closet"
-description: "Closet organization ideas for couples sharing one closet: fair zone splits, double-hang math, hanger uniformity, and boundary rules that keep the peace."
+title: "Two Wardrobes, One Closet? 15 Couples' Closet Ideas With a Fair Split (No More Space Wars)"
+description: "Sharing one closet with your partner? Split the rod by garment count, double-hang both tiers, match slim hangers and cap the shoes — 15 ideas that end the space war."
 pubDate: "October 22, 2026"
 keywords: "closet organization ideas for couples, sharing one closet organization, small closet for two"
 category: "closet-organization"
