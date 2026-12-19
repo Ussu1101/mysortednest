@@ -1,6 +1,6 @@
 ---
-title: "15 Small Hallway Console Table Organization Ideas"
-description: "Hallway console table organization for narrow halls: slim console picks, landing zones, baskets and mirrors that keep keys, mail and shoes tidy daily."
+title: "Console Table Turned Dumping Ground? 15 Small Hallway Fixes That Keep Keys, Mail & Shoes Tidy"
+description: "Keys, mail and shoes burying your hallway console? 15 slim-console ideas for narrow halls: landing-zone tray, baskets below, mirror and hooks, plus a 2-minute nightly reset."
 pubDate: "November 2, 2026"
 keywords: "hallway console table organization, small hallway console ideas, entryway console table storage"
 category: "small-spaces"
