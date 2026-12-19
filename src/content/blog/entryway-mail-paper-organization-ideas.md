@@ -1,6 +1,6 @@
 ---
-title: "15 Entryway Mail and Paper Organization Ideas"
-description: "Entryway mail and paper organization ideas for small homes: wall sorters, one inbox tray, and a weekly paper routine that stops piles at the door every day."
+title: "Mail Pile by the Door? 15 Entryway Paper Systems That Stop It"
+description: "Mail piling up by the door in a small home? Set up one inbox tray or wall sorter and a weekly clear-out with these 15 entryway paper ideas."
 pubDate: "October 31, 2026"
 keywords: "entryway mail organization ideas, small home mail station, paper organization entryway"
 category: "storage-ideas"
