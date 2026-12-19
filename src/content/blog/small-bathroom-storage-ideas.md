@@ -1,6 +1,6 @@
 ---
-title: "18 Small Bathroom Storage Ideas"
-description: "Small bathroom storage ideas that actually fit: over-toilet shelving, vanity zones, door organizers, and renter-safe upgrades for tiny bathroom spaces."
+title: "Two Feet of Counter, Bottles Everywhere? 18 Small Bathroom Storage Ideas"
+description: "Every bottle fighting for the same two feet of counter? 18 small bathroom storage ideas by zone: over-toilet shelving, vanity bins, and door organizers."
 pubDate: "October 18, 2026"
 keywords: "small bathroom storage ideas, tiny bathroom organization, small bathroom organization ideas"
 category: "small-spaces"
