@@ -1,6 +1,6 @@
 ---
-title: "17 Kids Bedroom Storage Ideas for Small Rooms"
-description: "Kids bedroom storage ideas for small rooms: low bins, wall shelves, and under-bed zones that keep toys and clothes tidy without squeezing out play space."
+title: "Toys Taking Over a Small Kids Room? 17 Storage Ideas at Kid Height"
+description: "No floor left to play on in a small kids room? 17 storage ideas: low open bins, wall shelves, under-bed zones, and toy rotation that keep play space clear."
 pubDate: "November 2, 2026"
 keywords: "kids bedroom storage ideas small rooms, small kids room organization, tiny kids bedroom storage"
 category: small-spaces
