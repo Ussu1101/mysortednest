@@ -1,6 +1,6 @@
 ---
-title: "17 Narrow Hallway Storage Ideas for Small Homes"
-description: "Narrow hallway storage ideas for small homes: slim consoles, wall ledges, hooks, and hidden nooks that turn a pass-through into useful everyday storage."
+title: "Narrow Hallway, Zero Storage? 17 Slim Ideas That Add Space Without Blocking the Walkway"
+description: "Coats on chairs and shoes along the skirting? 17 narrow hallway storage ideas — 10-inch consoles, peg rails, picture ledges and hidden nooks, all with measurements."
 pubDate: "October 28, 2026"
 keywords: "narrow hallway storage ideas, small hallway storage, hallway organization ideas, narrow hallway ideas"
 category: "small-spaces"
