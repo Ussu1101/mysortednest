@@ -1,6 +1,6 @@
 ---
-title: "15 Small Kitchen Coffee Station Ideas for Tiny Counters"
-description: "Small kitchen coffee station ideas for tiny counters: compact machines, mug storage, and a morning routine zone that keeps coffee gear contained and tidy."
+title: "No Counter Space? 15 Small Kitchen Coffee Station Ideas That Fit"
+description: "Coffee gear eating your counters? Fit a tidy station in about 18 by 12 inches with compact machines and mug storage, so mornings run fast and prep space stays clear."
 pubDate: "October 26, 2026"
 keywords: "small kitchen coffee station ideas, tiny kitchen coffee bar, coffee station organization, small kitchen coffee bar ideas, coffee station for small kitchen"
 category: "kitchen"
