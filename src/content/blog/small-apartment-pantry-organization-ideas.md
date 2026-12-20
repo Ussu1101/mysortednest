@@ -1,6 +1,6 @@
 ---
-title: "21 Small Apartment Pantry Organization Ideas"
-description: "Small apartment pantry organization doesn't need a remodel. 21 renter-friendly ideas — door racks, shelf risers, decanting systems."
+title: "Pantry Too Small for Your Groceries? 21 Small Apartment Pantry Organization Ideas"
+description: "Groceries spilling out of a shoebox-size apartment pantry? 21 renter-friendly small apartment pantry organization ideas — door racks, shelf risers and decanting, no remodel."
 pubDate: "October 12, 2026"
 keywords: "small apartment pantry organization, tiny pantry storage ideas, small pantry organization, apartment pantry ideas"
 category: "kitchen"
