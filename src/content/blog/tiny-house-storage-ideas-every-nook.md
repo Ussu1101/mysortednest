@@ -1,6 +1,6 @@
 ---
-title: "18 Tiny House Storage Ideas for Every Nook"
-description: "Tiny house storage ideas for homes under 500 square feet: stair drawers, loft zones, multi-use furniture, and hidden storage in every nook and cranny."
+title: "Under 500 Sq Ft? 18 Tiny House Storage Ideas That Use Every Nook"
+description: "No spare room and clutter taking over? Stair drawers, loft zones, and hidden nooks store more in under 500 square feet without feeling cramped."
 pubDate: "November 4, 2026"
 keywords: "tiny house storage ideas, small house storage ideas, tiny home organization ideas"
 category: "small-spaces"
