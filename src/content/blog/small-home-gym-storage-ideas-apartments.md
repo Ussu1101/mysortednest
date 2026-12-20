@@ -1,6 +1,6 @@
 ---
-title: "15 Small Home Gym Storage Ideas for Apartments"
-description: "Small home gym storage ideas for apartments: wall racks, rolling carts, and hidden corners that store workout gear without giving up a whole room every day."
+title: "Dumbbells in the Way? 15 Small Home Gym Storage Ideas for Apartments"
+description: "Weights taking over your floor? Small home gym storage ideas for apartments: wall racks, rolling carts, and hidden corners that store workout gear without giving up a whole room every day."
 pubDate: "October 31, 2026"
 keywords: "small home gym storage ideas, apartment workout gear storage, home gym organization small space"
 category: "storage-ideas"
