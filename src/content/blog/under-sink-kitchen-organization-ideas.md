@@ -1,6 +1,6 @@
 ---
-title: "15 Under Sink Kitchen Organization Ideas for Tiny Cabinets"
-description: "Under sink kitchen organization ideas for tiny cabinets: pipe-aware bins, tension rod trick, door organizers, and the cleaning caddy method."
+title: "Pipes Eating Your Tiny Under-Sink Cabinet? 15 Under Sink Kitchen Organization Ideas"
+description: "Spray bottles toppling around the pipes in a tiny under-sink cabinet? 15 under sink kitchen organization ideas — pipe-aware bins, a tension rod and a cleaning caddy."
 pubDate: "October 13, 2026"
 keywords: "under sink kitchen organization, under kitchen sink storage ideas, small under sink organization, kitchen sink cabinet organization"
 category: "kitchen"
