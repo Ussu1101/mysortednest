@@ -1,6 +1,6 @@
 ---
-title: "17 Small Desk Supply Organization Ideas"
-description: "Small desk supply organization ideas for tiny home offices: drawer dividers, wall rails, and surfaces that stay clear for actual work in the smallest rooms."
+title: "No Room to Work on Your Tiny Desk? 17 Small Desk Supply Organization Ideas"
+description: "Pens, paper and chargers crowding out the work on a tiny desk? 17 small desk supply organization ideas — drawer dividers, wall rails and a two-minute reset."
 pubDate: "October 28, 2026"
 keywords: "small desk supply organization, tiny desk organization ideas, home office desk supplies"
 category: "small-spaces"
