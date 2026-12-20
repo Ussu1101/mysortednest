@@ -1,6 +1,6 @@
 ---
-title: "16 Small Mudroom Ideas for Apartments"
-description: "Small mudroom ideas for apartments: entry upgrades that catch coats, shoes, and gear like a real mudroom, no dedicated room needed — catch-and-contain."
+title: "No Mudroom? 16 Small Apartment Entry Ideas That Catch Coats and Shoes"
+description: "Front door opening straight into the living room, shoes piling up? These 16 small mudroom ideas for apartments catch coats, shoes and gear at the door, no dedicated room needed."
 pubDate: "October 21, 2026"
 keywords: "small mudroom ideas apartment, tiny mudroom ideas, apartment mudroom entryway, small apartment mudroom, entryway drop zone"
 category: "small-spaces"
