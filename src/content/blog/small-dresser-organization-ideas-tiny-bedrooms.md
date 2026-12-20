@@ -1,6 +1,6 @@
 ---
-title: "17 Small Dresser Organization Ideas for Tiny Bedrooms"
-description: "Small dresser organization ideas for tiny bedrooms: drawer dividers, folding systems, top styling, and a weekly reset that keeps every drawer working."
+title: "Tiny Dresser, Clothes Everywhere? 17 Organization Ideas for Small Bedrooms"
+description: "Clothes spilling onto the chair and floor? These 17 small dresser organization ideas for tiny bedrooms use drawer dividers, folding systems and a weekly reset to keep every drawer working."
 pubDate: "October 24, 2026"
 keywords: "small dresser organization ideas, tiny bedroom dresser organization, dresser drawer organization ideas"
 category: "small-spaces"
