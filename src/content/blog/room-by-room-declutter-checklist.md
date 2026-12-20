@@ -116,5 +116,4 @@ You don't — not without them. Each person declutters their own zones; shared s
 
 In the US, donations of household goods to qualified charities may be deductible if you itemize. Keep the charity's receipt and a list of what you donated with approximate values; the IRS publishes guidance on [noncash charitable contributions](https://www.irs.gov/taxtopics/tc506). (This is general information, not tax advice.)
 
-That is the whole house: entryway to garage, every zone in the order that keeps you moving, at a pace you can finish. Start with one room this weekend — not the whole list, just one room — and let the momentum do the rest. You can find this checklist and our other organization guides anytime in [our storage ideas collection](/categories/storage-ideas/).
-title: "Whole-House Declutter Feels Too Big? Room-by-Room 
+That is the whole house: entryway to garage, every zone in the order that keeps you moving, at a pace you can finish. Start with one room this weekend — not the whole list, just one room — and let the momentum do the rest. You can find this checklist and our other organization guides anytime in [our storage ideas collection](/categories/storage-ideas/). 
