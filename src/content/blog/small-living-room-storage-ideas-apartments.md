@@ -1,6 +1,6 @@
 ---
-title: "17 Small Living Room Storage Ideas (No Built-Ins)"
-description: "Small living room storage ideas for apartments with no built-ins: storage furniture, media walls, and hidden seating that keep a tiny room calm."
+title: "Every Surface Covered and No Built-Ins? 17 Small Living Room Storage Ideas"
+description: "When every surface fills up, a small living room feels smaller than it is — and renters cannot add built-ins. These 17 small living room storage ideas use storage furniture, media walls, and hidden seating."
 pubDate: "October 30, 2026"
 keywords: "small living room storage ideas, apartment living room storage, tiny living room organization"
 category: "small-spaces"
