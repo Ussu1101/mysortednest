@@ -1,6 +1,6 @@
 ---
-title: "16 Spice Storage Ideas for Small Kitchens (No More Digging)"
-description: "Spice storage ideas for small kitchens: tiered racks, drawer inserts, magnetic walls, and decanting systems that end the digging through dark cabinets."
+title: "Spices Buried in a Dark Cabinet? 16 Spice Storage Ideas for Small Kitchens"
+description: "Can't find the cumin in your small kitchen? 16 spice storage ideas — tiered racks, drawer inserts, magnetic walls and decanting — so every jar stays visible."
 pubDate: "October 22, 2026"
 keywords: "spice storage ideas, small kitchen spice storage, spice rack ideas small kitchen"
 category: "kitchen"
