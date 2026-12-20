@@ -1,6 +1,6 @@
 ---
-title: "Under Stairs Storage Ideas for Small Homes"
-description: "Under stairs storage ideas that turn wasted space into a closet, drawers, shelves, or a reading nook — measured plans for every height zone."
+title: "Dead Space Under Your Stairs? 6 Under Stairs Storage Ideas for Small Homes"
+description: "That dead triangle under your stairs is wasted space in a small home. 6 under stairs storage ideas — pull-out drawers, a closet conversion, shelving and a reading nook, planned by height zone."
 pubDate: "October 15, 2026"
 keywords: "under stairs storage ideas, under stairs closet organization, small under stairs storage, under staircase storage, awkward space storage"
 category: "storage-ideas"
