@@ -1,6 +1,6 @@
 ---
-title: "18 Craft Supply Organization Ideas for Small Spaces"
-description: "Craft supply organization ideas for small spaces: rolling carts, wall systems, and clear bins that keep every project visible and neatly contained at home."
+title: "No Craft Room? 18 Craft Supply Organization Ideas for Small Spaces"
+description: "Craft supplies taking over the dining table? Rolling carts, wall systems, and clear bins keep every project visible, contained, and quick to clear away."
 pubDate: "October 26, 2026"
 keywords: "craft supply organization ideas, small space craft storage, craft room organization small apartment"
 category: "storage-ideas"
