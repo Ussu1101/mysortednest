@@ -1,6 +1,6 @@
 ---
-title: "15 Kids' Art Supply Organization Ideas for Small Homes"
-description: "Kids art supply organization ideas for small homes: rolling carts, labeled bins, and display systems that contain the creativity without taking over the house."
+title: "Art Supplies Taking Over? 15 Kids' Art Supply Organization Ideas"
+description: "Markers and paper spreading through your small home? 15 kids' art supply organization ideas contain the mess in carts and labeled bins kids can reset."
 pubDate: "October 30, 2026"
 keywords: "kids art supply organization, kids craft storage small spaces, art supply storage kids"
 category: "storage-ideas"
