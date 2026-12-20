@@ -1,6 +1,6 @@
 ---
-title: "16 Bookshelf Organization Ideas for Small Apartments"
-description: "Bookshelf organization ideas for small apartments: styling that stores, vertical tricks, and bins that make one bookcase work as both decor and storage."
+title: "Bookshelves Overflowing in Your Small Apartment? 16 Organization Ideas That Fit"
+description: "One overflowing bookcase doing every job? These 16 bookshelf organization ideas for small apartments use styling that stores, vertical tricks and bins to make it work as decor and storage."
 pubDate: "October 23, 2026"
 keywords: "bookshelf organization ideas, small apartment bookshelf styling, bookcase organization ideas"
 category: "decorating"
