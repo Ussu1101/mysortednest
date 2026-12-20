@@ -1,6 +1,6 @@
 ---
-title: "16 Vanity Organization Ideas for Small Bathrooms"
-description: "Vanity organization ideas for small bathrooms: drawer inserts, vertical storage, and simple daily routines that keep makeup and skincare tidy for good."
+title: "24 Inches of Counter? 16 Vanity Organization Ideas for Small Bathrooms"
+description: "Makeup and skincare crowding 24 inches of counter? Drawer inserts, vertical storage, and a daily-use routine keep your vanity tidy for good."
 pubDate: "October 25, 2026"
 keywords: "vanity organization ideas small bathroom, small bathroom vanity storage, makeup organization small bathroom"
 category: "small-spaces"
