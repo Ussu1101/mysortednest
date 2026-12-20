@@ -1,6 +1,6 @@
 ---
-title: "Room-by-Room Declutter Checklist for the New Year"
-description: "Room-by-room declutter checklist for the new year: every room, every zone, in order — from entryway to garage, at a calm pace you can actually finish."
+title: "Whole-House Declutter Feels Too Big? Room-by-Room Checklist"
+description: "Too much clutter to know where to start? This room-by-room declutter checklist breaks the whole house into small, finishable zones, one room at a time."
 pubDate: "October 16, 2026"
 keywords: "room by room declutter checklist, declutter checklist new year, whole house declutter list, new year declutter plan"
 category: "storage-ideas"
@@ -117,3 +117,4 @@ You don't — not without them. Each person declutters their own zones; shared s
 In the US, donations of household goods to qualified charities may be deductible if you itemize. Keep the charity's receipt and a list of what you donated with approximate values; the IRS publishes guidance on [noncash charitable contributions](https://www.irs.gov/taxtopics/tc506). (This is general information, not tax advice.)
 
 That is the whole house: entryway to garage, every zone in the order that keeps you moving, at a pace you can finish. Start with one room this weekend — not the whole list, just one room — and let the momentum do the rest. You can find this checklist and our other organization guides anytime in [our storage ideas collection](/categories/storage-ideas/).
+title: "Whole-House Declutter Feels Too Big? Room-by-Room 
