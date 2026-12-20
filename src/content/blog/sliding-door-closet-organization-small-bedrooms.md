@@ -1,6 +1,6 @@
 ---
-title: "15 Sliding-Door Closet Organization Ideas for Small Bedrooms"
-description: "Sliding-door closet organization ideas for small bedrooms: split zones, double-hang, slim bins, and door-track-safe systems that keep clothes reachable."
+title: "Half Your Closet Hidden? 15 Sliding-Door Closet Organization Ideas"
+description: "Sliding doors hide half your closet at a time. 15 sliding-door closet organization ideas use split zones and double-hang so nothing gets buried."
 pubDate: "November 5, 2026"
 keywords: "sliding door closet organization, small bedroom sliding closet ideas, sliding closet storage"
 category: "closet-organization"
