@@ -1,6 +1,6 @@
 ---
-title: "Tiny Linen Closet Organization Ideas"
-description: "Tiny linen closet organization ideas: fold systems, shelf zones, and rolling carts that make narrow closets hold twice as much — renter-friendly and drill-free."
+title: "Towels Topple When You Open It? Tiny Linen Closet Organization Ideas for Narrow Shelves"
+description: "Standard bins do not fit and towel stacks topple in a narrow linen closet. These tiny linen closet organization ideas use file-folding, shelf zones, and slim rolling carts — renter-friendly and drill-free."
 pubDate: "October 14, 2026"
 keywords: "tiny linen closet organization, small linen closet ideas, linen closet storage ideas"
 category: "storage-ideas"
