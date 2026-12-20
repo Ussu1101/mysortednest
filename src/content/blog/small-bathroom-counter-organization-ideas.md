@@ -1,6 +1,6 @@
 ---
-title: "16 Small Bathroom Counter Organization Ideas"
-description: "Small bathroom counter organization ideas that clear the clutter: trays, vertical storage, and daily-use zones."
+title: "No Counter Space Left Around the Sink? 16 Small Bathroom Counter Organization Ideas"
+description: "Bottles and brushes crowd out a counter barely wider than the sink. These 16 small bathroom counter organization ideas use trays, vertical storage, and daily-use zones to clear the clutter."
 pubDate: "October 30, 2026"
 keywords: "small bathroom counter organization, tiny bathroom counter ideas, bathroom countertop organization"
 category: "small-spaces"
