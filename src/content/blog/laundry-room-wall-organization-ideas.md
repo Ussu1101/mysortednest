@@ -1,6 +1,6 @@
 ---
-title: "16 Laundry Room Wall Organization Ideas"
-description: "Laundry room wall organization ideas for small spaces: sturdy shelves, pegboards, wall-mounted drying racks, and renter-safe mounts that free the floor."
+title: "No Floor Space in the Laundry? 16 Wall Fixes"
+description: "Laundry room too small for floor storage? 16 wall organization ideas — shelves above the machines, pegboards, and wall drying racks that free the floor."
 pubDate: "October 24, 2026"
 keywords: "laundry room wall organization ideas, small laundry room wall storage, laundry room wall shelves ideas, apartment laundry wall organization"
 category: "small-spaces"
