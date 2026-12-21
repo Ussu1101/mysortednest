@@ -1,6 +1,6 @@
 ---
-title: "17 Capsule Wardrobe Organization Ideas for Tiny Closets"
-description: "Capsule wardrobe organization for tiny closets: the full closet edit, the 37-piece formula, seasonal rotation, and systems that make less feel like more."
+title: "Tiny Closet, Too Many Clothes? 17 Capsule Fixes"
+description: "Too many clothes for a tiny closet? Build a 37-piece capsule wardrobe with 17 organization ideas — the closet edit, fold zones, and one-in-one-out rule."
 pubDate: "October 24, 2026"
 keywords: "capsule wardrobe organization, small closet capsule wardrobe, minimalist wardrobe organization, tiny closet wardrobe ideas"
 category: "closet-organization"
