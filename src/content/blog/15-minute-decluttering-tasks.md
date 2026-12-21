@@ -1,6 +1,6 @@
 ---
-title: "15-Minute Decluttering Tasks for Busy People"
-description: "15-minute decluttering tasks for busy people: 20 tiny tasks that add up to a calmer home. Do one a day — kitchen, closet, bathroom, paper, and digital zones."
+title: "No Time to Declutter? 20 Tasks That Take 15 Minutes"
+description: "No time for a full declutter? Pick one of 20 tasks you can finish in 15 minutes — junk drawer, entryway, bathroom — and stop when the timer ends."
 pubDate: "October 17, 2026"
 keywords: "15 minute decluttering tasks, quick declutter tasks, busy people declutter, 15 minute declutter, quick decluttering ideas"
 category: "storage-ideas"
