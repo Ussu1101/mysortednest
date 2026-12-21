@@ -1,6 +1,6 @@
 ---
-title: "17 Small Apartment Storage Ideas for Luggage"
-description: "Small apartment luggage storage ideas that hide suitcases in plain sight: under-bed, closet-top, behind-door, and furniture that doubles as a suitcase garage."
+title: "No Closet for Suitcases? 17 Luggage Storage Ideas for Small Apartments"
+description: "Suitcases eating a corner or a whole closet shelf? 17 small apartment luggage storage ideas that hide bags under beds, up high and behind doors."
 pubDate: "November 8, 2026"
 keywords: "small apartment luggage storage, luggage storage ideas small apartment, where to store luggage in apartment"
 category: "small-spaces"
