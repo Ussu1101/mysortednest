@@ -1,6 +1,6 @@
 ---
-title: "Minimalist Decluttering: Where to Start"
-description: "Minimalist decluttering where to start: a calm, step-by-step plan for the overwhelmed — one zone at a time, no perfection required, real progress in week one."
+title: "Too Overwhelmed to Declutter? Minimalist Decluttering, One Zone at a Time"
+description: "Too overwhelmed to start decluttering? This minimalist decluttering plan starts with one 20-minute zone, a trash sweep and the 4-box method — progress in week one."
 pubDate: "October 17, 2026"
 keywords: "minimalist decluttering where to start, overwhelmed by clutter, decluttering overwhelmed, minimalist decluttering guide, where to start decluttering"
 category: "storage-ideas"
