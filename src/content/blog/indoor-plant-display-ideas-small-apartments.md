@@ -1,6 +1,6 @@
 ---
-title: "15 Indoor Plant Display Ideas for Small Apartments"
-description: "Indoor plant display ideas for small apartments: wall shelves, hanging planters, window ledges, and watering systems that keep plants thriving without clutter."
+title: "Windowsills Already Full? 15 Indoor Plant Display Ideas for Small Apartments"
+description: "Windowsills crowded and pots eating floor space? 15 indoor plant display ideas for small apartments using wall shelves, hanging planters and ledges."
 pubDate: "November 3, 2026"
 keywords: "indoor plant display ideas small apartment, small apartment plant storage, plant shelf ideas apartment"
 category: "small-spaces"
