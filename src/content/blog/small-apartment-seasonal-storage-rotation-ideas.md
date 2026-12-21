@@ -1,6 +1,6 @@
 ---
-title: "18 Small Apartment Seasonal Storage Rotation Ideas"
-description: "Small apartment seasonal storage rotation ideas: a twice-a-year swap system for clothes, gear, and decor that keeps only the current season within reach."
+title: "Coats in July, Sandals in January? 18 Small Apartment Seasonal Storage Ideas"
+description: "Closet bursting with coats in July and sandals in January? 18 small apartment seasonal storage ideas for a twice-a-year swap that keeps only this season in reach."
 pubDate: "November 2, 2026"
 keywords: "small apartment seasonal storage rotation, seasonal closet rotation ideas, apartment seasonal storage system"
 category: "storage-ideas"
