@@ -1,6 +1,6 @@
 ---
-title: "17 Accessory Organization Ideas for Small Closets"
-description: "Accessory organization ideas for small closets: scarf rings, bag dividers, and belt racks that end tangles and keep every piece visible daily in any home."
+title: "Scarves and Bags in a Tangle? 17 Small-Closet Fixes"
+description: "Scarves knotted, bags squashed, belts missing? 17 accessory organization ideas for small closets — scarf rings, bag dividers, and belt racks that keep every piece visible."
 pubDate: "October 27, 2026"
 keywords: "accessory organization ideas, small closet accessory storage, scarf belt bag organization"
 category: "closet-organization"
