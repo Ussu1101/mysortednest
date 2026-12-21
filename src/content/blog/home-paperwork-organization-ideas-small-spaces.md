@@ -1,6 +1,6 @@
 ---
-title: "16 Home Paperwork Organization Ideas for Small Spaces"
-description: "Home paperwork organization ideas for small spaces: one inbox, a slim filing system, a go-bag for vital documents, and a weekly 10-minute paper routine."
+title: "Paper Piles on Every Surface? 16 Home Paperwork Ideas for Small Spaces"
+description: "Paper piles taking over your counters? These 16 home paperwork organization ideas use one inbox, a slim filing system and a weekly 10-minute routine."
 pubDate: "November 3, 2026"
 keywords: "home paperwork organization ideas, small space paper organization, household filing system ideas"
 category: "storage-ideas"
