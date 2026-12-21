@@ -1,6 +1,6 @@
 ---
-title: "15 Pet Supply Storage Ideas for Small Apartments"
-description: "Pet supply storage ideas for small apartments: feeding stations, toy bins, leash systems, and food bins that keep pet gear tidy and out of the way daily."
+title: "Pet Gear Taking Over Your Small Apartment? 15 Storage Ideas That Contain It"
+description: "Pet gear spreading across your small apartment? These 15 pet supply storage ideas contain food, toys, leashes and vet supplies in one spot per category."
 pubDate: "October 25, 2026"
 keywords: "pet supply storage ideas, small apartment pet organization, dog cat supplies storage"
 category: "storage-ideas"
