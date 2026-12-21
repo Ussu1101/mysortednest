@@ -1,6 +1,6 @@
 ---
-title: "17 Sewing Supply Organization Ideas for Small Spaces"
-description: "Sewing supply organization ideas for small spaces: thread walls, fabric folding, notions in clear jars, and a portable kit that packs away in minutes."
+title: "Sewing at the Kitchen Table? 17 Sewing Supply Organization Ideas for Small Spaces"
+description: "Spools in a bag, fabric on a chair, pincushion lost? 17 sewing supply organization ideas for small spaces that pack away when the table is needed."
 pubDate: "November 4, 2026"
 keywords: "sewing supply organization ideas, small space craft storage sewing, sewing room organization small"
 category: "storage-ideas"
