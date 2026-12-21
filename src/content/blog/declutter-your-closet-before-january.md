@@ -1,6 +1,6 @@
 ---
 title: "Closet Full Before January? Declutter It in December"
-description: "How to declutter your closet before January with the 3-pile method, hanger trick, and a donation plan timed before the holidays. A step-by-step reset."
+description: "Closet already full before January gifts and sales? Declutter in December with the 3-pile method, hanger trick, and a donation plan timed before the holidays."
 pubDate: "October 16, 2026"
 keywords: "declutter closet before january, closet declutter guide, how to declutter clothes"
 category: "closet-organization"
