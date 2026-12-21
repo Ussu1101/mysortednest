@@ -1,6 +1,6 @@
 ---
-title: "18 Kids Toy Storage Ideas for Small Living Rooms"
-description: "Kids toy storage ideas for small living rooms: hidden bins, toy rotation systems, and storage furniture that swallows toys whole so your space stays livable."
+title: "Toys Swallowing Your Living Room? 18 Kids Toy Storage Ideas That Hide Them"
+description: "Toys taking over your small living room? These 18 kids toy storage ideas use hidden bins, toy rotation and storage furniture so the room stays livable."
 pubDate: "October 21, 2026"
 keywords: "kids toy storage ideas small living room, small space toy storage, toddler toy storage apartment, toy organization small living room"
 category: "storage-ideas"
