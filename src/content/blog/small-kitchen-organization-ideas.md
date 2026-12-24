@@ -7,7 +7,7 @@ category: "kitchen"
 image: "/images/small-kitchen-organization-ideas-hero.jpg"
 ---
 
-A small kitchen is not a storage problem. It is a traffic problem. When every mug, pan, and spice jar competes for the same two feet of counter, cooking feels harder than it should — and no amount of pretty baskets fixes it. The good news is that small kitchen organization ideas work best when you stop buying containers and start giving every item a job and a home. These 15 ideas are organized by zone, so your cook, prep, clean, and store areas each work on their own. No renovation, no new cabinets.
+A small kitchen is not a storage problem. It is a traffic problem. When every mug, pan, and spice jar competes for the same two feet of counter, cooking feels harder than it should — and no amount of pretty baskets fixes it. The good news is that small kitchen organization ideas work best when you stop buying containers and start giving every item a job and a home. These 15 ideas are organized by zone, so your cook, prep, clean, and store areas each work on their own. No renovation, no new cabinets. I wrote up the same zone-first approach in [a small kitchen that finally works](https://muhammadusama.bearblog.dev/a-small-kitchen-that-finally-works-zones-vertical-space-and-a-15-minute-reset/), including the 15-minute reset.
 
 ## Zones First: Cook, Prep, Clean, Store
 
