@@ -131,6 +131,8 @@ The third mistake is hiding everyday items too well. If your scissors live in a 
 
 Finally, do not buy a matching set of containers for the whole apartment at once. Buy one, test it in the real spot for a week, and only then buy more. A bulk purchase locks you into the wrong size.
 
+For a shorter room-by-room version of this approach, see these [small space storage notes](https://sites.google.com/view/small-space-and-fasting-notes) before you buy any new containers.
+
 ## Frequently asked questions
 
 ### How can I add storage to a small apartment without drilling holes?

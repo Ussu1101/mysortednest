@@ -123,6 +123,8 @@ Two minutes on your way out: shoes onto the tray or into the rack (not beside it
 
 **Anything you haven't measured for.** The top entryway waste is furniture bought on vibes: the console 2 inches too deep, the bench blocking the door. Measure first, always. For more room-by-room systems that respect small spaces, browse the guides on [the blog](/blog/).
 
+The same one-home-for-everything rule is explained in these [storage notes for small homes](https://small-space-fasting-notes.jimdosite.com/storage/), which work well for entryways without a closet.
+
 ## Frequently asked questions
 
 ### How do I create an entryway when my door opens straight into the living room?

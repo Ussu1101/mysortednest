@@ -135,6 +135,8 @@ Set a timer for 10 minutes and walk the zones in order — sleep, kitchen, work,
 - **A bed bigger than you need.** A king bed in a 400-square-foot studio consumes nearly a quarter of your floor space. Size the bed to your actual life, not your aspirations.
 - **Single-purpose floor furniture.** Coat racks and plant stands each eat floor for one job. If it touches the floor, it should store something or seat someone — ideally both.
 
+If you prefer to work through the zones live, this [small apartment organization workshop](https://luma.com/cdglz8fu) walks through the same room-by-room reset.
+
 ## Frequently Asked Questions
 
 ### How can I organize a studio apartment with no closet?

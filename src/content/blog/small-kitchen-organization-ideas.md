@@ -117,6 +117,8 @@ Set a timer for five minutes after dinner. In that window: dishes into the dishw
 
 The fastest way to waste money organizing a small kitchen is buying storage before deciding what goes where. A matching set of containers for items you have not sorted yet just gives clutter a prettier box. Sort first, measure second, buy last — and only buy for the exact shelf or drawer you measured. Skip single-purpose gadgets, too: a tool that does one job (an egg separator, a garlic press you use twice a year) costs drawer space every day for a benefit you rarely get. A good knife and a pair of kitchen shears cover most of those jobs. And do not organize by color or by what looks good in a photo — put the most-used items closest to the work, even if the pretty jars sit on a high shelf. Function first, photos second.
 
+If your cabinets are the main bottleneck, these [small kitchen storage ideas](https://small-space-storage-notes.mystrikingly.com/small-kitchen-storage-ideas-tha) pair well with the zone system above.
+
 ## Frequently Asked Questions
 
 ### How do I organize a small kitchen with no pantry?
