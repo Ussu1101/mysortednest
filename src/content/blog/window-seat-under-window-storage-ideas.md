@@ -53,7 +53,7 @@ Cabinet doors with one adjustable shelf inside suit items that change size throu
 
 ### 8. Turn the window base into a shoe and bag station
 
-In an entryway or mudroom window, a low cabinet with open cubbies at the bottom works as a shoe station: each cubby about 12 inches wide and 8 inches high fits one pair of adult shoes.  For more entryway ideas, see these [small entryway organization ideas for homes without a foyer](/blog/small-entryway-organization-ideas-no-foyer/).
+In an entryway or mudroom window, a low cabinet with open cubbies at the bottom works as a shoe station: each cubby about 12 inches wide and 8 inches high fits one pair of adult shoes.  For more entryway ideas, see these small entryway organization ideas for homes without a foyer.
 
 <div class="tip"><strong>Drawer or bench?</strong> Choose drawers for items you grab daily and a lift-up bench for bulky items you grab weekly. Mixing the two — drawers on one side, a bench compartment on the other — gives most small homes the best of both.</div>
 
@@ -63,7 +63,7 @@ In an entryway or mudroom window, a low cabinet with open cubbies at the bottom 
 
 ### 9. Choose a firm cushion with a non-slip base
 
-A cushion 3 to 4 inches thick in high-density foam holds its shape; a soft, feather-filled pad flattens within weeks and leaves you sitting on wood.
+A cushion 3 to 4 inches thick in high-density foam holds its shape; a soft, feather-filled pad flattens within weeks and leaves you sitting on wood. If outside noise keeps breaking your concentration, our guide to [creating a calm reading nook in a noisy apartment](/blog/calm-reading-nook-noisy-apartment/) shows renter-friendly ways to soften sound around the seat.
 
 ### 10. Add side book storage instead of a bookshelf
 
