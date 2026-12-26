@@ -7,7 +7,7 @@ category: "kitchen"
 image: "/images/small-kitchen-organization-ideas-hero.jpg"
 ---
 
-A small kitchen is not a storage problem. It is a traffic problem. When every mug, pan, and spice jar competes for the same two feet of counter, cooking feels harder than it should — and no amount of pretty baskets fixes it. The good news is that small kitchen organization ideas work best when you stop buying containers and start giving every item a job and a home. These 15 ideas are organized by zone, so your cook, prep, clean, and store areas each work on their own. No renovation, no new cabinets. I wrote up the same zone-first approach in [a small kitchen that finally works](https://muhammadusama.bearblog.dev/a-small-kitchen-that-finally-works-zones-vertical-space-and-a-15-minute-reset/), including the 15-minute reset.
+A small kitchen is not a storage problem. It is a traffic problem. When every mug, pan, and spice jar competes for the same two feet of counter, cooking feels harder than it should — and no amount of pretty baskets fixes it. The good news is that small kitchen organization ideas work best when you stop buying containers and start giving every item a job and a home. These 15 ideas are organized by zone, so your cook, prep, clean, and store areas each work on their own. No renovation, no new cabinets. The same zone-first approach pairs well with a [calm evening reset for a small home](https://headless-rziprjbqqyy-usssamaa-1408.wix-site-host.com/calm-evening-reset-small-home.html), so the kitchen is ready before the next morning.
 
 ## Zones First: Cook, Prep, Clean, Store
 
@@ -117,7 +117,7 @@ Set a timer for five minutes after dinner. In that window: dishes into the dishw
 
 The fastest way to waste money organizing a small kitchen is buying storage before deciding what goes where. A matching set of containers for items you have not sorted yet just gives clutter a prettier box. Sort first, measure second, buy last — and only buy for the exact shelf or drawer you measured. Skip single-purpose gadgets, too: a tool that does one job (an egg separator, a garlic press you use twice a year) costs drawer space every day for a benefit you rarely get. A good knife and a pair of kitchen shears cover most of those jobs. And do not organize by color or by what looks good in a photo — put the most-used items closest to the work, even if the pretty jars sit on a high shelf. Function first, photos second.
 
-If your cabinets are the main bottleneck, these [small kitchen storage ideas](https://small-space-storage-notes.mystrikingly.com/small-kitchen-storage-ideas-tha) pair well with the zone system above.
+If your cabinets are the main bottleneck, these [small-space organizing ideas that actually stick](https://headless-rziprjbqqyy-usssamaa-1408.wix-site-host.com/small-space-organizing.html) pair well with the zone system above.
 
 ## Frequently Asked Questions
 

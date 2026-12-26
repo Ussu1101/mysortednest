@@ -123,7 +123,7 @@ Two minutes on your way out: shoes onto the tray or into the rack (not beside it
 
 **Anything you haven't measured for.** The top entryway waste is furniture bought on vibes: the console 2 inches too deep, the bench blocking the door. Measure first, always. For more room-by-room systems that respect small spaces, browse the guides on [the blog](/blog/).
 
-The same one-home-for-everything rule is explained in these [storage notes for small homes](https://small-space-fasting-notes.jimdosite.com/storage/), which work well for entryways without a closet.
+The same one-home-for-everything rule sits at the heart of this [weekly home reset plan for a small home](https://smallspaceresetnotes.blogspot.com/2026/12/how-to-plan-weekly-home-reset-in-small.html), which works well for entryways without a closet.
 
 ## Frequently asked questions
 
