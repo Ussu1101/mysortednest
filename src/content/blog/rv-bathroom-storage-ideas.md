@@ -97,7 +97,7 @@ The mirror cabinet is the most valuable storage in an RV bathroom, and the backs
 
 ### 13. Add a magnetic strip and mini shelves inside the mirror cabinet
 
-Stick a magnetic strip inside the mirror cabinet door to hold bobby pins, tweezers, and nail clippers, then add one or two acrylic mini shelves, cut to fit, to split the tall empty space into layers: top for medicines, middle for skincare, bottom for toothbrushes. Our [17 Bathroom Storage Ideas for Small Bathrooms](/blog/bathroom-storage-ideas/) adapts well to RV layouts.
+Stick a magnetic strip inside the mirror cabinet door to hold bobby pins, tweezers, and nail clippers, then add one or two acrylic mini shelves, cut to fit, to split the tall empty space into layers: top for medicines, middle for skincare, bottom for toothbrushes. Our [17 Bathroom Storage Ideas for Small Bathrooms](/blog/small-bathroom-storage-ideas/) adapts well to RV layouts.
 
 ![A small RV mirror cabinet open to show mini shelves and a magnetic strip](/images/rv-bathroom-storage-ideas-03.jpg)
 

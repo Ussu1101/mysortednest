@@ -103,7 +103,7 @@ Holiday decorations, camping chairs, and the inflatable pool all belong in the o
 
 ### 14. Store the winter kit in one grab-and-go bin
 
-Snow shovels, ice melt, the ice scraper, and a pair of old towels go in a single labeled bin on the lowest overhead shelf or the top wall shelf — close enough to reach without a ladder in a storm. When winter ends, the bin goes back up high and the summer bin takes its place. Our [17 Garage Storage Ideas (From Floor to Ceiling)](/blog/garage-storage-ideas/) guide covers seasonal rotation in more detail.
+Snow shovels, ice melt, the ice scraper, and a pair of old towels go in a single labeled bin on the lowest overhead shelf or the top wall shelf — close enough to reach without a ladder in a storm. When winter ends, the bin goes back up high and the summer bin takes its place. Our [17 Garage Storage Ideas (From Floor to Ceiling)](/blog/small-garage-organization-ideas/) guide covers seasonal rotation in more detail.
 
 ## Keeping the car space clear every day
 

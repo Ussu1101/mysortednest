@@ -31,7 +31,7 @@ Metal over-door hooks with 4–6 staggered arms handle handbags, backpacks, and 
 
 ## Bathroom: towels, toiletries, hair tools
 
-Bathrooms are where over-door storage earns its keep fastest: small, humid, and full of things that multiply. Behind the bathroom door you can reclaim counter space without spending a fortune. For the counter and under-sink zones these racks don't reach, see [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/).
+Bathrooms are where over-door storage earns its keep fastest: small, humid, and full of things that multiply. Behind the bathroom door you can reclaim counter space without spending a fortune. For the counter and under-sink zones these racks don't reach, see [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/).
 
 ### Create a towel and washcloth station
 

@@ -61,7 +61,7 @@ Most apartment cabinets waste the top half of every shelf. The gap between a she
 
 ### 8. Add a shelf riser to every kitchen and bathroom cabinet
 
-A basic metal or bamboo shelf riser, roughly 10×9 inches, creates a second tier inside cabinets. Mugs go on top, plates or bowls underneath; in the bathroom, daily products sit on the riser and backups live below. If your kitchen storage is tight, pair this with the ideas in our [17 Pantry Organization Ideas for Small Pantries (or No Pantry at All)](/blog/small-pantry-organization-ideas/) — risers do the same job in pantry cabinets, doubling usable shelf space for about $8.
+A basic metal or bamboo shelf riser, roughly 10×9 inches, creates a second tier inside cabinets. Mugs go on top, plates or bowls underneath; in the bathroom, daily products sit on the riser and backups live below. If your kitchen storage is tight, pair this with the ideas in our [17 Pantry Organization Ideas for Small Pantries (or No Pantry at All)](/blog/small-apartment-pantry-organization-ideas/) — risers do the same job in pantry cabinets, doubling usable shelf space for about $8.
 
 ### 9. Stack matching bins instead of buying taller ones
 

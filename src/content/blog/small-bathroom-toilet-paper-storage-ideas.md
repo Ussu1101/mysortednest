@@ -19,7 +19,7 @@ Two to four spare rolls is plenty for most households: roughly one to two weeks 
 
 ### 2. Store the bulk pack outside the bathroom
 
-Keep the big multipack in a hallway closet, under the bed, or on a high shelf, and top up the buffer from there. Paper stored outside the humid room stays crisp longer, and you stop designing storage around a 24-pack. If cupboards are scarce, the buffer system in [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/) shows how to split essentials between the bathroom and nearby overflow spots.
+Keep the big multipack in a hallway closet, under the bed, or on a high shelf, and top up the buffer from there. Paper stored outside the humid room stays crisp longer, and you stop designing storage around a 24-pack. If cupboards are scarce, the buffer system in [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/) shows how to split essentials between the bathroom and nearby overflow spots.
 
 ![Slim toilet paper tower beside a toilet in a small cream and sage bathroom](/images/small-bathroom-toilet-paper-storage-ideas-01.jpg)
 

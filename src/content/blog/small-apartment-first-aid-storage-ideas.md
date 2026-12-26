@@ -65,7 +65,7 @@ The master kit covers home. Small satellite pouches cover everywhere else, delib
 
 The bathroom feels natural for first aid, but shower steam raises humidity repeatedly, degrading many medicines and making bandage adhesive fail early. The medicine cabinet is also usually at child height. Store a small subset there, not the whole kit.
 
-**12. Keep only a tiny bathroom subset: a few bandages and antiseptic wipes.** That covers everyday nicks without exposing the full kit to steam. Keep it in a small closed box on a high shelf, not loose on the counter, and restock it from the master kit during audits. Pain relievers, allergy medicine, and ointments live in the dry home base. Our [17 Bathroom Storage Ideas for Small Bathrooms](/blog/bathroom-storage-ideas/) helps claim that one high, dry corner.
+**12. Keep only a tiny bathroom subset: a few bandages and antiseptic wipes.** That covers everyday nicks without exposing the full kit to steam. Keep it in a small closed box on a high shelf, not loose on the counter, and restock it from the master kit during audits. Pain relievers, allergy medicine, and ointments live in the dry home base. Our [17 Bathroom Storage Ideas for Small Bathrooms](/blog/small-bathroom-storage-ideas/) helps claim that one high, dry corner.
 
 **13. Never store medicine above the stove, beside a radiator, or in a sunny window.** Heat spikes and direct sun break down active ingredients faster than the printed expiry date assumes, because that date presumes room-temperature storage. Choose the pantry shelf farthest from the stove, or a bedroom closet shelf.
 

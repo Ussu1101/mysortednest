@@ -49,7 +49,7 @@ Twist a spring-loaded tension rod (common spans: 16–24 or 24–36 inches) into
 
 ### Idea 6: Add S-hooks on the rod for scrub brushes and dish gloves
 
-Double the rod's value with two or three S-hooks: scrub brush, dish gloves (by the cuff), and vegetable brush — items that otherwise rot in a damp floor pile. Hanging in the cabinet's warm, dry center air lets them dry between uses. Same hanging-beats-piling logic as the under-sink section of our [tiny bathroom organization guide](https://mysortednest.life/blog/tiny-bathroom-organization-ideas/).
+Double the rod's value with two or three S-hooks: scrub brush, dish gloves (by the cuff), and vegetable brush — items that otherwise rot in a damp floor pile. Hanging in the cabinet's warm, dry center air lets them dry between uses. Same hanging-beats-piling logic as the under-sink section of our [tiny bathroom organization guide](https://mysortednest.life/blog/small-bathroom-storage-ideas/).
 
 ## Door-Mounted Organizers for Sponges and Brushes
 

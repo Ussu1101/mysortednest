@@ -77,7 +77,7 @@ One caution: moisture and heat. Standard PLA softens in hot showers. For shower 
 
 ![Custom 3D-printed bathroom and shower organizer pieces fitted around fixtures](/images/3d-printed-organization-ideas-04.jpg)
 
-[19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/) covers the measure-first rules and vertical storage systems that printed pieces slot right into.
+[19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/) covers the measure-first rules and vertical storage systems that printed pieces slot right into.
 
 ## Where to get prints without owning a printer
 

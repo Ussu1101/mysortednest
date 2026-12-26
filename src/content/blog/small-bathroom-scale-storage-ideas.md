@@ -41,7 +41,7 @@ Space beside a toilet is usually wasted. A freestanding vertical stand, roughly 
 
 ### 5. Repurpose a magazine file or file sorter
 
-A sturdy metal or bamboo magazine file, about 12 inches tall and 4 inches wide, makes a good scale dock: the scale drops in upright and the open top means one-handed access. Line it with a folded microfiber cloth to cushion the glass. It pairs naturally with our [17 Bathroom Storage Ideas for Small Bathrooms](/blog/bathroom-storage-ideas/).
+A sturdy metal or bamboo magazine file, about 12 inches tall and 4 inches wide, makes a good scale dock: the scale drops in upright and the open top means one-handed access. Line it with a folded microfiber cloth to cushion the glass. It pairs naturally with our [17 Bathroom Storage Ideas for Small Bathrooms](/blog/small-bathroom-storage-ideas/).
 
 ## Under-vanity and under-sink storage
 

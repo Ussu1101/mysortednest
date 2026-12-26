@@ -87,7 +87,7 @@ Once split, pantry and above-fridge space are your best spare zones: dry, out of
 
 ### 12. Reserve the pantry's top shelf for spares
 
-The top shelf is too high for daily food but ideal for paper. Line up four to six rolls on their sides, or upright if you have about 12 inches of height. It fits a zoned system like our [small pantry organization ideas](/blog/small-pantry-organization-ideas/), where the top shelf holds light backstock. Keep rolls away from flour, which sheds dust into paper.
+The top shelf is too high for daily food but ideal for paper. Line up four to six rolls on their sides, or upright if you have about 12 inches of height. It fits a zoned system like our [small pantry organization ideas](/blog/small-apartment-pantry-organization-ideas/), where the top shelf holds light backstock. Keep rolls away from flour, which sheds dust into paper.
 
 ### 13. Store a labeled bin above the fridge
 

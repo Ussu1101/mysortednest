@@ -29,7 +29,7 @@ Standard cabinet shelves sit 12–14 inches apart, leaving dead air above most i
 
 ### 3. Measure shelf height and depth before you buy a single riser
 
-Record each cabinet's interior height and depth. Most freestanding risers are 9–10 inches wide and 5–6 inches tall — fine for a 12-inch-tall shelf, but they'll jam the door in an 11-inch cabinet. Measure first, always: our [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/) starts from the same principle, because guessing is the number one reason organizers get returned.
+Record each cabinet's interior height and depth. Most freestanding risers are 9–10 inches wide and 5–6 inches tall — fine for a 12-inch-tall shelf, but they'll jam the door in an 11-inch cabinet. Measure first, always: our [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/) starts from the same principle, because guessing is the number one reason organizers get returned.
 
 <div class="tip"><strong>Key takeaway:</strong> A riser 1 inch too tall will stop the cabinet door from closing. Measure twice, buy once.</div>
 

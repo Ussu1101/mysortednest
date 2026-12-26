@@ -87,7 +87,7 @@ A laundry closet is a warm, damp, lint-filled box. Skip maintenance and you get 
 
 <div class="tip"><strong>Health check:</strong> monthly, feel the dryer vent duct while the dryer runs — if it's hotter than usual or you smell burning, stop using it until the vent is professionally cleaned. Small closets trap heat fast.</div>
 
-If your laundry closet sits next to an equally tiny bathroom, the same moisture rules apply — [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/) covers ventilation and mildew prevention in small wet spaces.
+If your laundry closet sits next to an equally tiny bathroom, the same moisture rules apply — [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/) covers ventilation and mildew prevention in small wet spaces.
 
 ## Mistakes to avoid
 

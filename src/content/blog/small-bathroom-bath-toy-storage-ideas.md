@@ -79,7 +79,7 @@ A few S-hooks on the shower rod hold mesh bags, washcloths, and even a small bas
 
 ## Rotating toys in a small bathroom
 
-Rotation makes a strict cap feel generous. Fewer toys means faster drying, easier cleanup, and longer play, because each toy gets noticed again. The same principle powers our [kids' toy storage ideas for small apartments](/blog/kids-toy-storage-small-apartments/) outside the bathroom.
+Rotation makes a strict cap feel generous. Fewer toys means faster drying, easier cleanup, and longer play, because each toy gets noticed again. The same principle powers our [kids' toy storage ideas for small apartments](/blog/kids-toy-storage-ideas-small-living-rooms/) outside the bathroom.
 
 ### 12. Keep a ventilated rotation box outside the bathroom
 

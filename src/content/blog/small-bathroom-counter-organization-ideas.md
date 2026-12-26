@@ -1,6 +1,6 @@
 ---
-title: "No Counter Space Left Around the Sink? 16 Small Bathroom Counter Organization Ideas"
-description: "Bottles and brushes crowd out a counter barely wider than the sink. These 16 small bathroom counter organization ideas use trays, vertical storage, and daily-use zones to clear the clutter."
+title: "No Counter Space Left Around the Sink? 18 Small Bathroom Counter Organization Ideas"
+description: "Bottles and brushes crowd out a counter barely wider than the sink. These 18 small bathroom counter organization ideas use trays, vertical storage, and daily-use zones to clear the clutter."
 pubDate: "October 30, 2026"
 keywords: "small bathroom counter organization, tiny bathroom counter ideas, bathroom countertop organization"
 category: "small-spaces"
@@ -9,7 +9,7 @@ image: "/images/small-bathroom-counter-organization-ideas-hero.jpg"
 
 A small bathroom counter has one of the hardest jobs in the house: it holds your morning routine, your evening routine, and everything you meant to put away, all on a surface barely wider than the sink. When every bottle, brush, and tube lands wherever there is a gap, the counter looks cluttered even after cleaning, and finding one product means moving five others. These small bathroom counter organization ideas take a different approach. Instead of buying more containers and hoping for the best, you decide what earns counter space, give each daily product a defined zone, and move everything else to a better home.
 
-Below are 16 concrete ideas, in the order to tackle them: audit first, contain second, then go vertical, handle the overflow, and finish with a reset routine.
+Below are 18 concrete ideas, in the order to tackle them: audit first, contain second, then go vertical, handle the overflow, and finish with a reset routine.
 
 ![Tidy small bathroom counter with a tray, a small vase, and neatly grouped daily essentials in warm](/images/small-bathroom-counter-organization-ideas-hero.jpg)
 
@@ -63,7 +63,7 @@ In a shared bathroom, the counter fails when everyone's products mix into one co
 
 **11. Assign one tray or caddy per person, sized to the counter.** Each person gets a tray no wider than about 10 inches, or a small handled caddy if counter space is truly tight. Everything that person uses daily lives in their tray; anything outside it goes back to their drawer or shelf. Two trays side by side use less space than the same products spread loose, because the boundary stops the creep.
 
-**12. Keep shared items in the middle, personal items at the edges.** Hand soap, a shared lotion, and the toothpaste belong in a small central tray that both people use. Personal products — makeup, razors, prescription skincare — stay in each person's own zone at the edge nearest their side of the sink. For the room-wide version of this system, see our [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/).
+**12. Keep shared items in the middle, personal items at the edges.** Hand soap, a shared lotion, and the toothpaste belong in a small central tray that both people use. Personal products — makeup, razors, prescription skincare — stay in each person's own zone at the edge nearest their side of the sink. For the room-wide version of this system, see our [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/).
 
 ![Shared small bathroom counter with two separate trays, one per person, keeping personal items in](/images/small-bathroom-counter-organization-ideas-02.jpg)
 
@@ -84,6 +84,18 @@ Even the best system drifts without a reset. The nightly reset is the habit that
 **16. Do a weekly 5-minute expiry and empty check.** Once a week, toss empties, wipe the tray, and check for products that have quietly migrated back onto the counter. This weekly pass catches drift before it becomes a full reorganization project.
 
 ![Clean small bathroom counter at night with a tidy tray, folded towel, and clear surface ready for](/images/small-bathroom-counter-organization-ideas-03.jpg)
+
+## Go up, not wider: tiers and the daily basket
+
+When a counter cannot get wider, it can get taller — and when everything cannot stay out, the daily routine can live in one basket while the rest moves behind a door.
+
+### Add a two-tier stand or a backsplash riser
+
+A two-tier stand beside the sink holds daily skincare on the top tier and less-used items below, placed on the side you do not splash. A narrow riser shelf on legs, set against the backsplash, creates a second level above counter items with no drilling — measure your backsplash height first so it sits flat. Keep morning products where your hand lands first, so you never reach past tonight's serum for this morning's sunscreen.
+
+### Pack a daily basket and decant the bulky bottles
+
+Put the true daily routine — cleanser, moisturizer, deodorant, toothbrush — in one small basket on the counter, and move two-or-three-times-a-week items like masks and deep conditioner into the cabinet. Full-size shampoo and body-wash bottles take the same footprint nearly empty as full, so decanting daily products into smaller matching pump bottles and keeping the big bottles in the cabinet for refills frees real tray space. The [under-sink bathroom storage ideas](/blog/under-sink-bathroom-storage-ideas/) help make room for everything that moves off the counter.
 
 ## Mistakes to avoid
 

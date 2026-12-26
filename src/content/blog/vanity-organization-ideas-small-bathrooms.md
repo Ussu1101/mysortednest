@@ -43,7 +43,7 @@ When the counter is full, the walls are your next frontier. A small bathroom usu
 
 **8. Mount a slim wall organizer inside the door or on a narrow wall.** A fabric or clear-pocket organizer, about 12 inches wide, stores flat irons, extra cotton pads, and travel sizes without touching the counter. Keep heat tools in a heat-resistant pocket and never store a hot tool in a fabric pocket.
 
-For the wider bathroom picture, [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/) covers measure-first rules and vertical storage for the whole room, not just the vanity.
+For the wider bathroom picture, [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/) covers measure-first rules and vertical storage for the whole room, not just the vanity.
 
 ![Floating shelves and a wall rail adding storage beside a small bathroom vanity](/images/vanity-organization-ideas-small-bathrooms-02.jpg)
 

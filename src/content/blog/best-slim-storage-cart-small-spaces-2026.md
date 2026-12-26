@@ -41,7 +41,7 @@ Cans are heavy and uniform, ideal for a lower tier: one row deep, grouped by typ
 
 ## Bathroom corner carts: towels, toiletries, cleaning supplies
 
-A slim cart beside the vanity or behind the door gives small bottles a home within arm's reach, instead of ringing the sink. For shelves and counters, see our [bathroom storage ideas](/blog/bathroom-storage-ideas/).
+A slim cart beside the vanity or behind the door gives small bottles a home within arm's reach, instead of ringing the sink. For shelves and counters, see our [bathroom storage ideas](/blog/small-bathroom-storage-ideas/).
 
 ### 5. Roll towels and toiletries into the bathroom corner
 

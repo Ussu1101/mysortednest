@@ -79,7 +79,7 @@ Single pieces help; combinations change the room. These three pairings cover the
 
 **14. The pedestal-sink combo: MOSSLANDA ledges + a slim cart + a wall cabinet.** A pedestal sink gives you zero counter space, so the wall has to do the work. Two ledges beside the mirror hold daily bottles, the cart parks on the other side of the sink, and a shallow wall cabinet above the toilet holds everything else.
 
-**15. The family combo: labeled VARIERA bins + two towel rings + a shared cart.** Give every person one labeled bin and one towel ring, then share a single cart with one tier each. Our broader list of [17 bathroom storage ideas for small bathrooms](/blog/bathroom-storage-ideas/) has more family-friendly layouts if you need a bigger overhaul, and the [18 IKEA organization hacks for small apartments](/blog/ikea-organization-hacks-small-apartments/) round out the rest of the home with the same pieces.
+**15. The family combo: labeled VARIERA bins + two towel rings + a shared cart.** Give every person one labeled bin and one towel ring, then share a single cart with one tier each. Our broader list of [17 bathroom storage ideas for small bathrooms](/blog/small-bathroom-storage-ideas/) has more family-friendly layouts if you need a bigger overhaul, and the [18 IKEA organization hacks for small apartments](/blog/ikea-organization-hacks-small-apartments/) round out the rest of the home with the same pieces.
 
 ![A complete small bathroom storage setup with shelves, cart, and labeled bins working together](/images/small-bathroom-ikea-02.jpg)
 

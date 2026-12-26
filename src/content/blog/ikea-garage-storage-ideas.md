@@ -75,7 +75,7 @@ Bins are where garage organization succeeds or fails. The wrong bin cracks, warp
 
 ### 9. Standardize on SAMLA boxes with lids, one size per shelf
 
-SAMLA is IKEA's clear stackable box, and the winning move is to pick one size and buy it repeatedly — the roughly 17-gallon size (about 22 by 15 by 11 inches) fits an IVAR or OMAR shelf perfectly, two across. Clear sides mean you can see what is inside without opening the lid, and the snap-on lids keep dust out and let you stack three high without the tower leaning. Label every box on the short end with a strip of masking tape: "CAMPING," "CHRISTMAS LIGHTS," "CAR WASH." Mixed sizes stack badly and waste shelf space. For the full floor-to-ceiling approach to bins and zones, see our [17 Garage Storage Ideas (From Floor to Ceiling)](/blog/garage-storage-ideas/).
+SAMLA is IKEA's clear stackable box, and the winning move is to pick one size and buy it repeatedly — the roughly 17-gallon size (about 22 by 15 by 11 inches) fits an IVAR or OMAR shelf perfectly, two across. Clear sides mean you can see what is inside without opening the lid, and the snap-on lids keep dust out and let you stack three high without the tower leaning. Label every box on the short end with a strip of masking tape: "CAMPING," "CHRISTMAS LIGHTS," "CAR WASH." Mixed sizes stack badly and waste shelf space. For the full floor-to-ceiling approach to bins and zones, see our [17 Garage Storage Ideas (From Floor to Ceiling)](/blog/small-garage-organization-ideas/).
 
 ### 10. Sort small hardware in a TROFAST frame with sliding bins
 

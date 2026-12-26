@@ -83,7 +83,7 @@ When the counter, the drawer, and the walls are full, the door and the mirror ar
 
 ### 11. Hang a clear over-the-door organizer for the whole routine
 
-A clear over-the-door shoe organizer with 12 to 16 pockets, hung on the bathroom door with two over-door hooks, holds a whole makeup collection in plain sight. Assign one pocket per product type — foundation and primer at eye level, lipsticks in the middle, tools and spares at the bottom. Clear pockets beat fabric ones: you find the right shade in seconds. Our [17 Bathroom Storage Ideas for Small Bathrooms](/blog/bathroom-storage-ideas/) covers the same door-and-wall trick for the rest of the room.
+A clear over-the-door shoe organizer with 12 to 16 pockets, hung on the bathroom door with two over-door hooks, holds a whole makeup collection in plain sight. Assign one pocket per product type — foundation and primer at eye level, lipsticks in the middle, tools and spares at the bottom. Clear pockets beat fabric ones: you find the right shade in seconds. Our [17 Bathroom Storage Ideas for Small Bathrooms](/blog/small-bathroom-storage-ideas/) covers the same door-and-wall trick for the rest of the room.
 
 ### 12. Use the mirror cabinet for the products you use first
 

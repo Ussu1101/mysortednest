@@ -1,6 +1,6 @@
 ---
-title: "Two Feet of Counter, Bottles Everywhere? 18 Small Bathroom Storage Ideas"
-description: "Every bottle fighting for the same two feet of counter? 18 small bathroom storage ideas by zone: over-toilet shelving, vanity bins, and door organizers."
+title: "Two Feet of Counter, Bottles Everywhere? 21 Small Bathroom Storage Ideas"
+description: "Every bottle fighting for the same two feet of counter? 21 small bathroom storage ideas by zone: over-toilet shelving, vanity bins, and door organizers."
 pubDate: "October 18, 2026"
 keywords: "small bathroom storage ideas, tiny bathroom organization, small bathroom organization ideas"
 category: "small-spaces"
@@ -9,13 +9,13 @@ image: "/images/small-bathroom-storage-ideas-hero.jpg"
 
 A tiny bathroom fails when every bottle, brush, and tube fights for the same two feet of counter. Without assigned storage, the sink collects clutter, the floor collects everything else, and the room feels cramped no matter how clean it is. These small bathroom storage ideas take the opposite approach: stop fighting for counter space and put the vertical zones to work — above the toilet, inside the vanity, on the shower walls, and on the back of the door.
 
-Here are 18 concrete ideas organized by zone — no renovation required, renter-friendly wherever possible. Each names the product type, the measurements, and the trade-offs.
+Here are 21 concrete ideas organized by zone — no renovation required, renter-friendly wherever possible. Each names the product type, the measurements, and the trade-offs.
 
 ![Small bathroom storage ideas hero: warm editorial view of a tiny bathroom with over-toilet](/images/small-bathroom-storage-ideas-hero.jpg)
 
 ## The bathroom triage: purge and measure first
 
-Before buying anything, pull everything out of the vanity, drawers, shower, and medicine cabinet, and toss anything expired, dried out, or duplicated. Most tiny bathrooms shed a grocery bag of clutter here alone. These small bathroom organization ideas pair well with our [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/), which covers the room-wide rules behind each zone.
+Before buying anything, pull everything out of the vanity, drawers, shower, and medicine cabinet, and toss anything expired, dried out, or duplicated. Most tiny bathrooms shed a grocery bag of clutter here alone.
 
 ### 1. Set a one-category-per-zone purge rule
 
@@ -122,6 +122,22 @@ What stays in the bathroom should survive steam: sealed bottles, tubes, screw-ca
 <div class="tip"><strong>Humidity check:</strong> If your mirror stays foggy more than 20 minutes after a shower, your exhaust fan isn't keeping up. Run the fan during showers and for 20 minutes after — the <a href="https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home">EPA's guide to mold and moisture</a> recommends exactly that habit to keep mold from getting a foothold.</div>
 
 ![Under-sink vanity storage zones: labeled bins and a tiered shelf organized around bathroom plumbing](/images/small-bathroom-storage-ideas-03.jpg)
+
+## Three systems that keep a tiny bathroom working
+
+Storage zones only help if they fit your actual room and survive daily use. These three systems come from the measuring and habit side of bathroom organization — the part that decides whether the shelves above stay tidy or slowly refill with clutter.
+
+### Map the plumbing before you plan under-sink storage
+
+Open the vanity cabinet and look at the pipes before buying any organizer. The P-trap and supply lines usually eat the center of the cabinet, leaving two usable side zones. Measure the clear width and depth on each side of the trap — not the full cabinet width — and keep those numbers in your phone. An organizer that fits around the pipes beats a bigger one that has to sit in front of them. Our [under-sink bathroom storage guide](/blog/under-sink-bathroom-storage-ideas/) works through bin layouts for exactly that split space.
+
+### Give the counter a five-thing limit
+
+Pick the five items that genuinely earn counter space — a soap dispenser, toothbrush holder, one skincare product, a hand towel, and a rinsing glass is a good default set — and corral them on a single tray. Everything else lives in a drawer, bin, or shelf. The tray is the boundary: if something does not fit on it, it does not live on the counter. Cleaning becomes lifting one tray instead of moving a dozen bottles. If the counter is your main battle, the [small bathroom counter organization ideas](/blog/small-bathroom-counter-organization-ideas/) go deeper on trays, risers, and daily-use zones.
+
+### Run a five-minute evening reset
+
+Systems die from drift, not bad design. Spend five minutes each evening returning items to their homes: bottles back in bins, towels on hooks, counter cleared back to the tray. A small lidded trash bin beside the toilet or under the sink, emptied a couple of times a week, stops cotton pads and packaging from creeping across surfaces. A bathroom reset daily rarely needs a weekend overhaul.
 
 ## Mistakes to avoid and what NOT to buy
 

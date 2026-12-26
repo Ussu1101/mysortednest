@@ -79,7 +79,7 @@ Helmets, gloves, pumps, locks, lights, and water bottles pile up on the workbenc
 
 ### 10. Build one accessory wall beside the bikes
 
-Mount a strip of pegboard or a row of hooks on the wall right next to the bike parking zone, at arm height. Give every item a home: helmet hooks (one per rider), a clip for the floor pump, a small basket for gloves and lights, and a hook for the lock and cable. Everything a rider needs to leave the house hangs within one step of the bike. For more ideas on keeping the whole garage in order, see [17 Garage Storage Ideas (From Floor to Ceiling)](/blog/garage-storage-ideas/).
+Mount a strip of pegboard or a row of hooks on the wall right next to the bike parking zone, at arm height. Give every item a home: helmet hooks (one per rider), a clip for the floor pump, a small basket for gloves and lights, and a hook for the lock and cable. Everything a rider needs to leave the house hangs within one step of the bike. For more ideas on keeping the whole garage in order, see [17 Garage Storage Ideas (From Floor to Ceiling)](/blog/small-garage-organization-ideas/).
 
 <div class="tip"><strong>One basket per rider:</strong> give each person a small labeled basket for gloves, lights, and sunglasses. It stops the morning hunt for a missing glove.</div>
 

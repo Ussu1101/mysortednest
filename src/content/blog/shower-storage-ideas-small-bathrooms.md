@@ -61,7 +61,7 @@ Press a suction cup to clean, dry tile and leave it 24 hours with a bottle hangi
 
 ### 8. Use a two-tier corner shelf for the products you reach for most
 
-A two-tier corner shelf puts daily products at hand height and treatments one tier up, so nothing hides. Keep bar soap on the lower tier where water drains away, or it turns to mush. Wipe the drainage holes weekly; clogged holes are why corner shelves start smelling musty. For more vertical corner thinking, see our [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/).
+A two-tier corner shelf puts daily products at hand height and treatments one tier up, so nothing hides. Keep bar soap on the lower tier where water drains away, or it turns to mush. Wipe the drainage holes weekly; clogged holes are why corner shelves start smelling musty. For more vertical corner thinking, see our [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/).
 
 ## Family showers: one caddy per person that works
 

@@ -39,7 +39,7 @@ The corner beside the shower or behind the door is the most wasted space in a ti
 
 ### 3. A stacked corner shelf tower
 
-A three-tier corner shelf, each tier a quarter-circle about 8 inches across, turns dead space into storage for shampoo, conditioner, body wash, and a washcloth. Mount the bottom tier at chest height and space the tiers 9 to 10 inches apart so tall bottles fit. In a shower corner, choose stainless steel or solid teak; in a dry corner, painted wood or bamboo works fine. For more ideas for corners and other awkward spots, our guide to [17 Bathroom Storage Ideas for Small Bathrooms](/blog/bathroom-storage-ideas/) covers the full room, shelf by shelf.
+A three-tier corner shelf, each tier a quarter-circle about 8 inches across, turns dead space into storage for shampoo, conditioner, body wash, and a washcloth. Mount the bottom tier at chest height and space the tiers 9 to 10 inches apart so tall bottles fit. In a shower corner, choose stainless steel or solid teak; in a dry corner, painted wood or bamboo works fine. For more ideas for corners and other awkward spots, our guide to [17 Bathroom Storage Ideas for Small Bathrooms](/blog/small-bathroom-storage-ideas/) covers the full room, shelf by shelf.
 
 ![A triangular corner shelf in a small bathroom holding shampoo bottles and a plant](/images/small-bathroom-shelf-corner.jpg)
 

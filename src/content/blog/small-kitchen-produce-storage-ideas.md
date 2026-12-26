@@ -49,7 +49,7 @@ Pick stackable bins about 12 × 8 × 6 inches with holes or slats on at least tw
 
 ### 6. Put the bins low, dark, and away from heat
 
-Use the bottom of a pantry cabinet, a low cupboard away from the oven, or a shaded closet shelf near the kitchen. Avoid under the sink and beside the stove or dishwasher, where heat cycles shorten storage life. Face bin fronts outward so you can pull them like drawers and see the oldest items first. For fitting bins into one narrow cabinet, see these [small pantry organization ideas](/blog/small-pantry-organization-ideas/).
+Use the bottom of a pantry cabinet, a low cupboard away from the oven, or a shaded closet shelf near the kitchen. Avoid under the sink and beside the stove or dishwasher, where heat cycles shorten storage life. Face bin fronts outward so you can pull them like drawers and see the oldest items first. For fitting bins into one narrow cabinet, see these [small pantry organization ideas](/blog/small-apartment-pantry-organization-ideas/).
 
 ## Fridge produce drawers: humidity, liners, eat-first order
 

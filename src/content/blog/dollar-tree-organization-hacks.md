@@ -51,7 +51,7 @@ Small bathrooms are where dollar store organizing pays off fastest — the zones
 
 ### Turntable under the sink
 
-A small turntable (about 9 inches across) ends the lost-behind-the-pipes problem: load daily items and spin instead of digging. Add one stackable bin beside the pipes for backups. For more under-sink layouts, see these [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/).
+A small turntable (about 9 inches across) ends the lost-behind-the-pipes problem: load daily items and spin instead of digging. Add one stackable bin beside the pipes for backups. For more under-sink layouts, see these [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/).
 
 ### Adhesive hooks on the back of the door
 

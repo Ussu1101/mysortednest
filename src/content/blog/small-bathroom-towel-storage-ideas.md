@@ -69,7 +69,7 @@ The wall above the toilet and the strip above the door are the two zones most sm
 
 Storage only works if towels actually dry. In a tiny bathroom, a towel hung in still, humid air can stay damp for a full day.
 
-**13. Spread, never bunch, every wet towel.** After showering, unfold the towel fully and hang it spread flat on its bar, hook, or rung — never draped in a wad over the shower door. A towel spread flat dries in hours instead of overnight. If your only hook forces a fold, hang the towel by one corner so most of it hangs free. The same airflow-first thinking runs through these [tiny bathroom organization ideas](/blog/tiny-bathroom-organization-ideas/).
+**13. Spread, never bunch, every wet towel.** After showering, unfold the towel fully and hang it spread flat on its bar, hook, or rung — never draped in a wad over the shower door. A towel spread flat dries in hours instead of overnight. If your only hook forces a fold, hang the towel by one corner so most of it hangs free. The same airflow-first thinking runs through these [tiny bathroom organization ideas](/blog/small-bathroom-storage-ideas/).
 
 **14. Give the room 20 minutes of airflow after every shower.** Run the exhaust fan during and for at least 20 minutes after your shower, or crack the door open if there is no fan. Check that your fan actually pulls air by holding a tissue to the grille — one venting into the ceiling cavity does not count. Even a small gap under the door plus the fan drops humidity fast.
 

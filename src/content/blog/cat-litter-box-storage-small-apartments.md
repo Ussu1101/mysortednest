@@ -49,7 +49,7 @@ Remove the closet door and replace it with a curtain on a tension rod, or a bi-f
 
 ### 5. Use a spare bathroom as a dedicated litter station
 
-If your flat has a second bathroom or a large main bathroom, the litter box belongs there. Bathrooms have hard floors that are easy to sweep, a fan for ventilation, and a door you can leave ajar. Use a door-strap latch that holds the door open 6 inches so the cat always has access. For tiny bathrooms, see [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/tiny-bathroom-organization-ideas/).
+If your flat has a second bathroom or a large main bathroom, the litter box belongs there. Bathrooms have hard floors that are easy to sweep, a fan for ventilation, and a door you can leave ajar. Use a door-strap latch that holds the door open 6 inches so the cat always has access. For tiny bathrooms, see [19 Tiny Bathroom Organization Ideas to Maximize Every Inch](/blog/small-bathroom-storage-ideas/).
 
 ### 6. Convert the under-stair cupboard into a cat nook
 

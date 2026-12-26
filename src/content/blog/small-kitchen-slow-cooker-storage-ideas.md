@@ -59,7 +59,7 @@ The opening must clear the full height with the lid on, plus room to lift the in
 
 ### 9. Give it a waist-height pantry shelf section
 
-Reserve a section about 16 inches wide and 14 inches deep, with the cooker's accessories beside it rather than balanced on top. Keep flour, sugar, and paper packaging on a different shelf, and only shelve the cooker once it is fully cool and dry. If your pantry is a converted closet or a few shelves, our [small pantry organization ideas](/blog/small-pantry-organization-ideas/) show how to zone heavy appliances away from daily food.
+Reserve a section about 16 inches wide and 14 inches deep, with the cooker's accessories beside it rather than balanced on top. Keep flour, sugar, and paper packaging on a different shelf, and only shelve the cooker once it is fully cool and dry. If your pantry is a converted closet or a few shelves, our [small pantry organization ideas](/blog/small-apartment-pantry-organization-ideas/) show how to zone heavy appliances away from daily food.
 
 ### 10. Store the holiday cooker in a labeled closet bin zone
 

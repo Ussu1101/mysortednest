@@ -41,7 +41,7 @@ Loose bottles fall over, leak, and vanish behind the pipes. Bins fix that — bu
 
 **7.** Stack bins in twos, not threes. Two shallow bins stacked give you easy access to both levels. A third bin on top turns the stack into a wobbly tower you have to dismantle every morning — in practice, the top bin becomes a junk drawer. Keep each bin's contents to one category (hair products, first aid, nail care) so grabbing the right one is instant.
 
-**8.** Reserve one small bin as the "daily zone" and nothing else. Put today's essentials — deodorant, contact case, prescription you'll take this morning — in a single open-top bin right at the front of the cabinet. Everything else lives in the organized bins behind and beside it. This is the same daily-zone principle we use for tiny bathroom counters overall, and it's why our [tiny bathroom organization ideas](/blog/tiny-bathroom-organization-ideas/) start with the morning routine, not the cabinet. When the daily bin starts overflowing, that's your signal the monthly reset (idea 17) is overdue.
+**8.** Reserve one small bin as the "daily zone" and nothing else. Put today's essentials — deodorant, contact case, prescription you'll take this morning — in a single open-top bin right at the front of the cabinet. Everything else lives in the organized bins behind and beside it. This is the same daily-zone principle we use for tiny bathroom counters overall, and it's why our [tiny bathroom organization ideas](/blog/small-bathroom-storage-ideas/) start with the morning routine, not the cabinet. When the daily bin starts overflowing, that's your signal the monthly reset (idea 17) is overdue.
 
 ## Door Organizers for the Products You Grab Daily
 

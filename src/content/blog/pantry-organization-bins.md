@@ -35,7 +35,7 @@ Put daily foods, rice, pasta, oats, flour, sugar, in clear bins with straight si
 
 ### 4. Add a handled clear bin for the "grab zone"
 
-Keep one handled clear bin at eye level for things you use every day: breakfast items, school lunch supplies, or the coffee and tea stash. The handles let you lift the whole group out, use what you need, and slide it back in one motion. Our [17 Pantry Organization Ideas for Small Pantries](/blog/small-pantry-organization-ideas/) shows how to group a tight pantry by use.
+Keep one handled clear bin at eye level for things you use every day: breakfast items, school lunch supplies, or the coffee and tea stash. The handles let you lift the whole group out, use what you need, and slide it back in one motion. Our [17 Pantry Organization Ideas for Small Pantries](/blog/small-apartment-pantry-organization-ideas/) shows how to group a tight pantry by use.
 
 ![Clear handled bins holding pasta, rice, and breakfast items on a pantry shelf](/images/pantry-organization-bins-01.jpg)
 

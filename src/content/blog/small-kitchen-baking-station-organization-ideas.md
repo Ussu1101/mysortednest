@@ -63,7 +63,7 @@ Move flour, sugar, and powdered sugar into square canisters of about 4 to 6 quar
 
 ### 9. Keep a small baker's pantry within the zone
 
-Cocoa powder, baking powder, baking soda, salt, vanilla, and yeast earn a small tray or bin inside the baking zone, separate from everyday cooking spices. Stand small jars upright in a bin about 10 by 6 inches, labels facing out, and check dates twice a year: baking powder loses strength after about six to twelve months once opened, and weak leavener is a common reason cakes fall flat. These [pantry organization ideas for small pantries](/blog/small-pantry-organization-ideas/) apply the same logic beyond baking.
+Cocoa powder, baking powder, baking soda, salt, vanilla, and yeast earn a small tray or bin inside the baking zone, separate from everyday cooking spices. Stand small jars upright in a bin about 10 by 6 inches, labels facing out, and check dates twice a year: baking powder loses strength after about six to twelve months once opened, and weak leavener is a common reason cakes fall flat. These [pantry organization ideas for small pantries](/blog/small-apartment-pantry-organization-ideas/) apply the same logic beyond baking.
 
 ### 10. Store chocolate chips, nuts, and dried fruit in one clear bin
 

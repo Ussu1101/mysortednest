@@ -35,7 +35,7 @@ An over-the-door rack hooks over the top of the door, so it needs no screws and 
 
 ### 4. Screw a mounted wire rack into solid wood for a permanent fix
 
-On a solid wood door, a screwed-in rack is sturdier and holds more than a hook-over version. Use short screws that will not poke through the front — about 3/4-inch screws are usually right. Put the top basket at eye level and keep the lowest basket at least 6 inches above the floor so it clears the door sweep. For a broader look at pantry systems beyond the door, see these [small pantry organization ideas](/blog/small-pantry-organization-ideas/).
+On a solid wood door, a screwed-in rack is sturdier and holds more than a hook-over version. Use short screws that will not poke through the front — about 3/4-inch screws are usually right. Put the top basket at eye level and keep the lowest basket at least 6 inches above the floor so it clears the door sweep. For a broader look at pantry systems beyond the door, see these [small pantry organization ideas](/blog/small-apartment-pantry-organization-ideas/).
 
 ![Wire rack mounted on a pantry door holding jars and snack bags](/images/small-pantry-door-organization-ideas-01.jpg)
 

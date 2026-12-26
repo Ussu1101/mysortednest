@@ -61,7 +61,7 @@ Decanting isn't about pretty photos — it's how you know exactly what's in a ja
 
 **10. Funnel-and-bag decanting station.** Keep three stainless funnels (small, medium, wide), empty jars, and a marker in one drawer. Decanting then takes 60 seconds per jar — if you have to hunt for a funnel, you won't.
 
-The same logic works for dry goods — [17 Pantry Organization Ideas for Small Pantries (or No Pantry at All)](/blog/small-pantry-organization-ideas/) covers matching containers for flour, rice, and snacks.
+The same logic works for dry goods — [17 Pantry Organization Ideas for Small Pantries (or No Pantry at All)](/blog/small-apartment-pantry-organization-ideas/) covers matching containers for flour, rice, and snacks.
 
 ![Uniform glass spice jars with labels arranged on a tiered rack inside a cabinet](/images/spice-storage-ideas-small-kitchens-02.jpg)
 
