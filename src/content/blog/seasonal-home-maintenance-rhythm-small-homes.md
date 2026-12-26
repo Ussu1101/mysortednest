@@ -17,7 +17,7 @@ Most maintenance lists fail in small homes for a simple reason: they are too lon
 
 There is a second benefit. Seasonal change is when small homes reveal their weak points: condensation on windows in winter, insects finding gaps in summer, heating that dries the air, rain that tests seals. Checking at the change of season means you catch these while they are still small and cheap, rather than discovering them months later when they have had time to spread.
 
-If you want a shorter companion version of this idea, this [small-space reset checklist for calmer apartments and rentals](https://www.slideshare.net/slideshow/small-space-reset-checklist-for-calmer-apartments-and-rentals/289683545) summarises the same walk-through in slide form.
+If you want a shorter companion version of this idea, these [seasonal home maintenance notes](https://smallspaceresetnotes.blogspot.com/2026/12/a-practical-seasonal-home-maintenance.html) summarise the same walk-through in checklist form.
 
 ## The walk-through, room by room
 
