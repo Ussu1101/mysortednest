@@ -131,7 +131,7 @@ The third mistake is hiding everyday items too well. If your scissors live in a 
 
 Finally, do not buy a matching set of containers for the whole apartment at once. Buy one, test it in the real spot for a week, and only then buy more. A bulk purchase locks you into the wrong size.
 
-For a shorter room-by-room version of this approach, see this [small-space reset checklist](https://speakerdeck.com/usssamaa/small-space-reset-checklist) before you buy any new containers.
+For a shorter room-by-room version of this approach, see this guide to [stopping paper clutter from taking over your home](https://muhammadusama.mataroa.blog/blog/how-to-stop-paper-clutter-from-taking-over-your-home/) before you buy any new containers.
 
 ## Frequently asked questions
 
