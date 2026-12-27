@@ -83,7 +83,7 @@ A standard sofa commits roughly 84 inches of wall you can never get back. A 60-i
 
 ### 12. Anchor the living zone with one large rug
 
-A single 5-by-7 or 6-by-9 rug under the seating is the cheapest zone divider you own — it tells your eyes "this is the living room," even with no wall. Keep the front legs of all seating on the rug; floating furniture on bare floor reads as scattered. Pick low-pile and washable: low pile is easier to vacuum in a space you clean often. For the rug and the rest of a studio floor, a compact model matters more than raw power; this [small apartment cleaning routine](https://cleanthefloor.com/small-apartment-cleaning-routine/) keeps the floor and the rest of the studio manageable in short daily passes.
+A single 5-by-7 or 6-by-9 rug under the seating is the cheapest zone divider you own — it tells your eyes "this is the living room," even with no wall. Keep the front legs of all seating on the rug; floating furniture on bare floor reads as scattered. Pick low-pile and washable: low pile is easier to vacuum in a space you clean often. For the rug and the rest of a studio floor, a compact model matters more than raw power; if you are choosing one, this guide to the [best vacuum for a studio apartment](https://cleanthefloor.com/best-vacuum-for-studio-apartment/) compares compact options, and this [small apartment cleaning routine](https://cleanthefloor.com/small-apartment-cleaning-routine/) keeps the floor and the rest of the studio manageable in short daily passes.
 
 ## Storage walls: the one tall unit that holds everything
 
