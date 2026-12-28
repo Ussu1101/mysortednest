@@ -13,7 +13,7 @@ Dumbbells have a way of taking over a small room: one pair rolls beside the sofa
 
 ## Count pairs and total weight before buying storage
 
-A rack rated for 100 pounds will sag under four fixed pairs totaling 180 pounds, and a tray sized for adjustable dumbbells will not fit long hex pairs. Count first, measure second, buy last. If your weights are part of a bigger gear pile, the zoning approach in [17 Home Workout Equipment Storage Ideas for Small Apartments](/blog/home-workout-equipment-storage-small-apartments/) helps you sort everything before you spend anything.
+A rack rated for 100 pounds will sag under four fixed pairs totaling 180 pounds, and a tray sized for adjustable dumbbells will not fit long hex pairs. Count first, measure second, buy last. If your weights are part of a bigger gear pile, the zoning approach in [17 Home Workout Equipment Storage Ideas for Small Apartments](/blog/small-home-gym-storage-ideas-apartments/) helps you sort everything before you spend anything.
 
 ### 1. Inventory every pair and add up the pounds
 

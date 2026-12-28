@@ -2,7 +2,7 @@
 title: "15 Small Apartment Ironing Board Storage Ideas"
 description: "Small apartment ironing board storage ideas: wall hooks, over-door racks, and fold-away boards that end the leaning-in-the-corner mess. Try one this weekend."
 pubDate: "November 24, 2026"
-keywords: "small apartment ironing board storage ideas, ironing board storage small space, where to store ironing board apartment"
+keywords: "small apartment ironing board storage ideas, small laundry room iron storage ideas, iron storage small laundry room, ironing board storage small space, where to store iron and ironing board small space"
 category: "storage-ideas"
 image: "/images/small-apartment-ironing-board-storage-ideas-hero.jpg"
 ---
@@ -86,6 +86,12 @@ Renters face one extra constraint: every hole in the wall is a deposit deduction
 Storage only works if putting the board away is faster than leaning it in the corner — so make it a routine so short it feels silly to skip.
 
 **15. Make put-away part of ironing, not a separate chore.** When you finish a shirt, fold the board's legs, hang it on its hook, set the iron in its caddy, and close the closet door — about two minutes, done while the iron cools. The trick is the order: board first, iron second, door last. If the board's spot is more than ten steps from where you iron, move the spot.
+
+## Storing the iron itself: cool-down, cord, and steamers
+
+The board gets the hooks; the iron needs its own rules. Never put an iron away hot: park it on a heatproof pad or the heat-resistant cradle of a combined wall caddy until it is fully cool, and empty the water tank before storage so it cannot leak or scale up sitting in a closet. Wrap the cord in a loose figure-eight around the handle or a built-in cord hook — a tight wrap kinks the cable and is how cords fail early. Keep a small dedicated water jug with the iron so refilling does not mean a trip to the sink mid-shirt.
+
+A handheld steamer follows different rules: store it upright with the tank drained, and it can live on a closet shelf where an iron never should. Choose by what you actually press — a steamer handles everyday wrinkles and hanging clothes well, but collars, cuffs, and linen still want a real iron and board. Whichever you keep, finish with the same short reset: board back on its hooks, iron cool and parked beside it, cord wrapped, jug refilled. The whole kit then lives in one column of space and comes out in one trip.
 
 ## Mistakes to avoid
 

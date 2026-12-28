@@ -17,7 +17,7 @@ Storage cannot fix a collection that is simply too big. Most households do fine 
 
 **2. Keep bags by job, not by sentiment or freebie guilt.** Keep the strongest grocery bags with flat bottoms and comfortable handles, plus one small foldable bag for unplanned stops. Donate clean extras to a food pantry or thrift store. Conference swag with a logo you dislike is not a keepsake.
 
-**3. Retire anything torn, stained, or impossible to clean.** Split seams, cracked plastic lining, and mystery smells mean the bag is done. Wash cloth bags before deciding, and wipe out coated ones. For plastic film bags that can no longer be used, check the [EPA guidance on recycling plastic bags and film](https://www.epa.gov/recycle/frequent-questions-recycling), since they generally do not belong in curbside bins.
+**3. Retire anything torn, stained, or impossible to clean.** Split seams, cracked plastic lining, and mystery smells mean the bag is done. Wash cloth bags before deciding, and wipe out coated ones. For plastic film bags that can no longer be used, check the [EPA guidance on recycling plastic bags and film](https://www.epa.gov/recycle/frequent-questions-recycling), since they generally do not belong in curbside bins. Bags and film you are keeping for drop-off live best beside the rest of your sorting setup — our [small apartment recycling station guide](/blog/small-apartment-recycling-station-ideas/) shows how to fit that station into a tight kitchen corner.
 
 <div class="tip"><strong>Cap the number:</strong> Decide your maximum before you sort, such as eight grocery totes. A fixed cap turns every future decision into a simple swap instead of a fresh debate.</div>
 

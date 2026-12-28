@@ -55,7 +55,7 @@ You do not need a full closet to have a cleaning station. A sliver of space — 
 
 **10. Build a vertical cleaning station in a 12-inch gap.** Mount two rows of hooks and one grip holder: the vacuum hangs below, brooms and mops grip above, and a small shelf at eye level holds sprays and cloths.
 
-**11. Keep a small shelf at eye level for daily supplies.** One 10-inch-deep shelf above the vacuum holds all-purpose spray, glass cleaner, and microfiber cloths. When everyday supplies live at eye level and bulky tools live below, one quick cleanup needs just one stop. The bottle and caddy ideas in [15 Cleaning Supply Storage Ideas for Small Apartments (No Cluttered Closet)](/blog/small-apartment-cleaning-supply-storage-ideas/) keep the shelf from turning into a pile.
+**11. Keep a small shelf at eye level for daily supplies.** One 10-inch-deep shelf above the vacuum holds all-purpose spray, glass cleaner, and microfiber cloths. When everyday supplies live at eye level and bulky tools live below, one quick cleanup needs just one stop. The bottle and caddy ideas in [15 Cleaning Supply Storage Ideas for Small Apartments (No Cluttered Closet)](/blog/cleaning-supplies-storage-small-apartments/) keep the shelf from turning into a pile.
 
 ## Ironing board and step stool: the flat-and-tall problem, solved
 

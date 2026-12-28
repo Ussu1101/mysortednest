@@ -2,7 +2,7 @@
 title: "15 Makeup Storage Ideas for Small Bathrooms"
 description: "Makeup storage ideas for small bathrooms: magnetic boards, tiered trays, and door racks that fit a full routine into a tiny vanity without the clutter."
 pubDate: "December 11, 2026"
-keywords: "makeup storage ideas small bathroom, small vanity makeup organization, tiny bathroom makeup storage"
+keywords: "makeup storage ideas small bathroom, small makeup organization ideas, small vanity makeup organization, tiny bathroom makeup storage, tiny vanity makeup storage"
 category: "small-spaces"
 image: "/images/makeup-storage-small-bathrooms-hero.jpg"
 ---
@@ -106,6 +106,12 @@ Mascara lasts about three months once opened, liquid foundation and concealer si
 ### 15. Keep a small "one in, one out" box by the door
 
 The purge only works if new products do not refill the space. Keep a small box near the bathroom door: every time a new product comes home, an old one goes into the box for donation or the bin. One in, one out is the rule that makes all 14 ideas last longer than a month.
+
+## Skincare vs makeup: split the counter into two routines
+
+The most common reason a small makeup setup collapses is that skincare and makeup share one pile, even though they run on different clocks — skincare twice a day at the sink, makeup once, often somewhere with better light. Split the counter (or the tray) into a wet zone and a dry zone. The wet zone lives nearest the sink: cleanser, moisturizer, sunscreen, anything applied with damp hands. The dry zone holds powders, palettes, and brushes, away from splashes and steam. Palettes and compacts store best filed upright like books in a small rack or letter holder, spines out, so you see every shade without unstacking.
+
+Backups and empties get their own labeled boxes outside the bathroom entirely — a backup foundation in the drawer is just clutter with a future tense. Then run a five-minute weekly reset: wipe the tray, return strays to their zone, and rotate one seasonal product in and one out. That small rhythm is what stops the counter pile from quietly rebuilding.
 
 ## Mistakes to avoid
 

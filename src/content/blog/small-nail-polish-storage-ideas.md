@@ -101,7 +101,7 @@ Keep the remover bottle upright inside a small tray or bin with raised edges, id
 
 ### 15. Bundle cotton, files, and clippers in one pouch
 
-A zip pouch about 7 by 4 inches holds cotton pads, a file, clippers, an orange stick, and a buffer — everything except the polish. Replace emery boards when they feel smooth; a dull file tears nail edges instead of shaping them. For the counter this kit sits on, see our [small makeup organization ideas](/blog/small-makeup-organization-ideas/) for grouping daily items by task.
+A zip pouch about 7 by 4 inches holds cotton pads, a file, clippers, an orange stick, and a buffer — everything except the polish. Replace emery boards when they feel smooth; a dull file tears nail edges instead of shaping them. For the counter this kit sits on, see our [small makeup organization ideas](/blog/makeup-storage-small-bathrooms/) for grouping daily items by task.
 
 ![Manicure kit with remover, cotton pads, and files in a contained tray](/images/small-nail-polish-storage-ideas-04.jpg)
 

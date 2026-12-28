@@ -34,6 +34,12 @@ export default defineConfig({
     '/blog/ikea-garage-storage-ideas': '/blog/small-garage-organization-ideas/',
     '/blog/small-laundry-room-organization-ideas-families': '/blog/laundry-room-organization-ideas/',
     '/blog/laundry-room-organization-ikea': '/blog/laundry-room-organization-ideas/',
+    '/blog/small-apartment-cleaning-supply-storage-ideas': '/blog/cleaning-supplies-storage-small-apartments/',
+    '/blog/sports-equipment-storage-small-apartments': '/blog/sports-gear-storage-small-apartments/',
+    '/blog/small-makeup-organization-ideas': '/blog/makeup-storage-small-bathrooms/',
+    '/blog/home-workout-equipment-storage-small-apartments': '/blog/small-home-gym-storage-ideas-apartments/',
+    '/blog/small-laundry-room-iron-storage-ideas': '/blog/small-apartment-ironing-board-storage-ideas/',
+    '/blog/coat-closet-organization-ideas': '/blog/hall-closet-organization-ideas-small/',
   },
   markdown: {
     // Rewrites article-body <img> tags to their WebP twins + width/height.

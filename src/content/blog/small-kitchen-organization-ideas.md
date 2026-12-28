@@ -11,7 +11,7 @@ A small kitchen is not a storage problem. It is a traffic problem. When every mu
 
 ## Zones First: Cook, Prep, Clean, Store
 
-Divide your kitchen into four zones and put things where the work happens. Cook zone: stove, oven mitts, oils, daily pans. Prep zone: your largest clear counter stretch, with knives, cutting boards, and mixing bowls. Clean zone: the sink, with soap, sponges, drying rack, and trash. Store zone: the fridge and pantry.
+Divide your kitchen into four zones and put things where the work happens. Cook zone: stove, oven mitts, oils, daily pans. Prep zone: your largest clear counter stretch, with knives, cutting boards, and mixing bowls. Clean zone: the sink, with soap, sponges, drying rack, and trash. If sorting recyclables is part of that zone, a compact [recycling station](/blog/small-apartment-recycling-station-ideas/) keeps bottles, cans, and paper out of the prep area. Store zone: the fridge and pantry.
 
 ### 1. Map your four zones on paper first
 

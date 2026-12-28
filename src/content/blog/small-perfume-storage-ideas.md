@@ -21,7 +21,7 @@ Take every bottle, sample, and travel spray off the surface and set them upright
 
 ### 2. Keep only scents you would wear this month up front
 
-If you have not reached for a fragrance in the last month and it is not a seasonal favorite, it does not earn dresser-top space. Move it to a darker backup zone, described below. This is the same daily-versus-occasional split behind [16 Small Makeup Organization Ideas](/blog/small-makeup-organization-ideas/): prime space goes to daily items only.
+If you have not reached for a fragrance in the last month and it is not a seasonal favorite, it does not earn dresser-top space. Move it to a darker backup zone, described below. This is the same daily-versus-occasional split behind [16 Small Makeup Organization Ideas](/blog/makeup-storage-small-bathrooms/): prime space goes to daily items only.
 
 ## Light and heat rules for keeping fragrance fresh
 

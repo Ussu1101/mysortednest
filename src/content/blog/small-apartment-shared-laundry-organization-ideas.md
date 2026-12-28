@@ -75,7 +75,7 @@ A shared laundry room has no supply shelf to borrow from, so your caddy must car
 
 ### 9. Stock a five-item stain kit and nothing more
 
-Five items cover nearly every stain: a stain-removal stick, a small bottle of oxygen-based stain remover, a white vinegar spray for odors, a clean white cloth for blotting, and a travel-size bottle of dish soap for grease spots. Keep them in a zip pouch inside the caddy so they do not leak onto detergent. For a tidy home base, [15 Cleaning Supply Storage Ideas for Small Apartments (No Cluttered Closet)](/blog/small-apartment-cleaning-supply-storage-ideas/) has caddy and door-rack setups for the same small footprint.
+Five items cover nearly every stain: a stain-removal stick, a small bottle of oxygen-based stain remover, a white vinegar spray for odors, a clean white cloth for blotting, and a travel-size bottle of dish soap for grease spots. Keep them in a zip pouch inside the caddy so they do not leak onto detergent. For a tidy home base, [15 Cleaning Supply Storage Ideas for Small Apartments (No Cluttered Closet)](/blog/cleaning-supplies-storage-small-apartments/) has caddy and door-rack setups for the same small footprint.
 
 ### 10. Measure detergent at home, not in the shared room
 

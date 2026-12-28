@@ -2,7 +2,7 @@
 title: "16 Cleaning Supplies Storage Ideas for Small Apartments"
 description: "Cleaning supplies storage ideas for small apartments: one caddy, one cabinet, and door racks that keep sprays, mops, and cloths in reach without clutter."
 pubDate: "December 10, 2026"
-keywords: "cleaning supplies storage ideas, small apartment cleaning supply organization, where to store cleaning supplies, cleaning caddy small apartment, under sink cleaning storage"
+keywords: "cleaning supplies storage ideas, cleaning supply storage ideas, small apartment cleaning supply organization, where to store cleaning supplies, cleaning caddy small apartment, under sink cleaning storage"
 category: "storage-ideas"
 image: "/images/cleaning-supplies-storage-small-apartments-hero.jpg"
 ---
@@ -112,6 +112,12 @@ If the reset turns up two half-empty bottles of the same cleaner, combine them a
 Tape a small notepad or a whiteboard strip inside the cabinet door and write down a product the moment it runs out. When the list has two or three items, that is your shopping list — no guessing, no impulse duplicates. Browse the [storage ideas category](/categories/storage-ideas/) for more small-apartment systems built on the same principle.
 
 ![A small notepad and pen taped inside a cabinet door listing products to restock](/images/cleaning-supplies-storage-small-apartments-04.jpg)
+
+## No cleaning closet? The under-sink version of the system
+
+If your apartment has no cleaning closet at all, the one-cabinet rule still works — the cabinet is just under a sink. Three details make that version safe and usable. First, line the cabinet floor with a leak-proof tray: one slow drip from a bottle cap then stays in the tray instead of soaking the cabinet base. Second, hang spray bottles by their triggers from a tension rod fitted across the cabinet — they hang in a row, labels facing out, and the floor below stays free for the caddy. Third, put a turntable in the back corner for the rarely used bottles, so nothing gets buried behind the pipes.
+
+Keep the safety line from the section above in this tighter space too: bleach-based cleaners and ammonia-based cleaners never share the same tray, and anything decanted into a smaller bottle gets a label with the product name the same day. If you do have a spare closet or a hall cupboard, our [cleaning supply closet guide](/blog/cleaning-supply-closet-organization-ideas/) covers zoning that space by daily, weekly, and deep-clean supplies.
 
 ## Frequently asked questions
 
