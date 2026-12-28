@@ -32,6 +32,8 @@ export default defineConfig({
     '/blog/studio-apartment-organization-ideas': '/blog/studio-apartment-organization-zones/',
     '/blog/entryway-organization-ideas': '/blog/small-entryway-organization-ideas-no-foyer/',
     '/blog/ikea-garage-storage-ideas': '/blog/small-garage-organization-ideas/',
+    '/blog/small-laundry-room-organization-ideas-families': '/blog/laundry-room-organization-ideas/',
+    '/blog/laundry-room-organization-ikea': '/blog/laundry-room-organization-ideas/',
   },
   markdown: {
     // Rewrites article-body <img> tags to their WebP twins + width/height.

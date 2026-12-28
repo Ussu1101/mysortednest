@@ -127,6 +127,18 @@ Not every under-cabinet product earns its keep. Skip these:
 - **Wine glass racks in a low-clearance kitchen.** Glasses need 9 to 10 inches of drop; in an 8-inch strip they hang at forehead height.
 - **Anything that needs drilling in a rental.** A no-drill version exists for nearly every under-cabinet organizer.
 
+## Which Under-Cabinet Fix Fits Your Kitchen? A Quick Decision Check
+
+Work through these in order before buying anything — the right answer depends on your cabinets, not the product photos.
+
+- **Renting, or cabinets you cannot mark?** Start with clamp-on rails that grip the front lip; they leave nothing behind. Adhesive is the second choice, and only on smooth, sound paint.
+- **Steam and grease zone (near the hob or kettle)?** Adhesive weakens fastest here. Prefer clamp-on or screw-fixed rails in this stretch, and keep spice jars away from direct steam — heat and moisture are what stale spices early.
+- **What actually needs a home?** Daily mugs and utensils suit a hook rail. Jars suit a shallow rack you can see into. Paper towel and wrap suit a holder at the end of a run, where you tear with one hand. If you cannot name the items, you do not need the organizer yet.
+- **Head clearance check:** hang nothing where you lean in to cook or wash up. The strip above the sink and hob is for light, not storage — put the rail over a prep stretch instead.
+- **One row, visible at a glance.** If a second row hides behind the first, the strip has become a cupboard you cannot reach into. Depth is the enemy here; shallow and single-file is the whole point.
+
+Once the strip works, the same thinking applies inside the cabinets themselves — our [small kitchen cabinet organization ideas](/blog/small-kitchen-cabinet-organization-ideas/) cover the shelf zones behind the doors.
+
 ## Frequently asked questions
 
 ### Can you hang things under kitchen cabinets without drilling?

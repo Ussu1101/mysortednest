@@ -103,7 +103,7 @@ Open containers look relaxed and airy in photos, and they fail in a laundry room
 
 ### 14. Keep nothing loose, powdery, or scented in an open container
 
-Powder detergent, baking soda, and scent beads absorb moisture from the air, clump together, and lose strength within weeks in an open bin. And never store bleach or strong cleaner in an open container — fumes build up in a small room. Everything powdery or chemical gets a sealed lid. For the rest of the room, our [14 laundry room organization ideas (IKEA edition)](/blog/laundry-room-organization-ikea/) show storage that handles damp conditions well.
+Powder detergent, baking soda, and scent beads absorb moisture from the air, clump together, and lose strength within weeks in an open bin. And never store bleach or strong cleaner in an open container — fumes build up in a small room. Everything powdery or chemical gets a sealed lid. For the rest of the room, our [laundry room organization ideas](/blog/laundry-room-organization-ideas/) guide shows how the whole room — shelf, cart, and drying rack — works together around these containers.
 
 ## The Weekly Container Reset
 

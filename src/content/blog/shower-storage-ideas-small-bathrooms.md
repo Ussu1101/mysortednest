@@ -115,6 +115,17 @@ Do not buy suction cups for textured tile, adhesive hooks for a short rental, or
 
 ![Family shower setup with color-coded portable caddies hanging on hooks in a small bathroom](/images/shower-storage-ideas-small-bathrooms-03.jpg)
 
+## Match the Storage to Your Wall Type First
+
+Most shower storage fails for one reason: it was chosen for the photo, not the wall. Decide by surface before you decide by style.
+
+- **Smooth glazed tile or glass:** suction shelves and caddies hold well, as long as the cup sits fully on tile — never across a grout line. Clean, dry, press, then test with a light load before trusting it with full bottles.
+- **Textured tile, stone, or fiberglass surrounds:** suction will keep letting go. A tension pole or an over-showerhead caddy carries the weight mechanically instead of by grip, so the wall finish stops mattering.
+- **No spare wall at all (tiny cubicle, curtain rail only):** portable caddies that hook over the door or rail, carried in and out, beat anything fixed. One per person also ends the shared-shower bottle pile-up.
+- **Renting:** everything above is drill-free. Adhesive hooks are the one to treat with caution — they hold until removal day, which is when deposits get argued about.
+
+Whatever you choose, drainage decides how long it stays clean: slatted or holed bases that shed water need a weekly rinse, while solid trays hold a permanent puddle and grow mildew underneath. For the rest of the room beyond the shower, start with our [small bathroom storage ideas](/blog/small-bathroom-storage-ideas/).
+
 ## Frequently asked questions
 
 ### Can you organize a small shower without drilling any holes?

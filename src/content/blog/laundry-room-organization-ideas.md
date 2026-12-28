@@ -2,7 +2,7 @@
 title: "16 Laundry Room Organization Ideas"
 description: "Small-space laundry room organization ideas: folding zones, detergent systems, drying racks, and sorting setups that fit a closet-sized wash-dry-fold loop."
 pubDate: "December 5, 2026"
-keywords: "laundry room organization, laundry room organization ideas, organize laundry room small space, small laundry room storage, laundry folding station ideas"
+keywords: "laundry room organization, laundry room organization ideas, organize laundry room small space, small laundry room storage, laundry folding station ideas, small laundry room organization for families, ikea laundry room organization"
 category: "storage-ideas"
 image: "/images/laundry-room-hero.jpg"
 ---
@@ -118,6 +118,27 @@ Pick one daily slot — after breakfast, or right after dinner — and run a sin
 A load is not done when the dryer stops. It is done when folded clothes are in the drawer and the basket is empty. Build the finish into the habit: fold while the next load washes, and carry the basket to the bedrooms on your next trip down the hall instead of making a special one.
 
 ![Retractable clothesline and accordion drying rack in a small laundry room](/images/laundry-room-drying.jpg)
+
+## Family Laundry: Sorting People, Not Just Colors
+
+A shared laundry room fails differently from a solo one: the sorting step, not the shelf, is where the pile starts. Three adjustments make the same small room work for a household.
+
+- **One hamper per person beats one hamper per color** when the same person always folds their own clothes — each bag becomes one person's load, and put-away stops needing a sorting session on the bed. Color sorting only wins when loads are genuinely mixed and washed together.
+- **Put kids' hampers at kid height, where clothes actually come off** — usually the bedroom or bathroom, not inside the laundry room. A hamper a child cannot reach or open is decoration; a low, open one they can toss into does the sorting for you.
+- **Give the folding surface a clear-by rule.** In a family room the fold station doubles as a dumping ground within a day. The rule that survives: folded clothes leave the surface the same trip they were folded, carried by whoever they belong to. If a pile is allowed to live there, the surface is gone.
+
+Bulk supplies are the other family pressure point. Decant a working amount into the daily zone and keep the refill sealed and out of the dampest spot in the room — powder and pods absorb moisture and clump in open containers, so the backup belongs in a closed bin, not an open basket. For container choices that survive damp and heat, see our [laundry room organization containers](/blog/laundry-room-organization-containers/) guide.
+
+## Modular Flat-Pack Pieces: Buy in This Order
+
+Shallow, modular flat-pack shelving suits laundry rooms because the useful spaces are odd ones — the wall above the machines, the gap beside them, the back of the door. Whatever the brand, the buying order matters more than the catalogue:
+
+1. **Shelf above the machines first.** It carries detergent and folded towels and clears the machine tops, which is the single biggest change. Choose a depth you can reach across without unloading the front row; if a piece is deeper than your machines, skip it.
+2. **A slim rolling cart second, only after measuring the side gap.** The most wasted money in a small laundry room is a cart slightly too wide for its gap. Measure the narrowest point — skirting boards and hoses count — then buy.
+3. **A fold-flat drying rack third,** wall-mounted so it never blocks the door swing.
+4. **Small lidded boxes last,** one per shelf, for the clutter too small for a shelf: pegs, spare buttons, mesh bags, single socks. Label the end facing out.
+
+Skip deep wardrobe systems and deep wall cabinets here: they hide bottles at the back and force you to unload the front row to find anything. Skip open baskets for sorting — they collect dust and read as mess even when the system works. And keep raw, unsealed board edges away from the machines; laminate and metal pieces tolerate laundry-room humidity, swollen particleboard does not.
 
 ## Mistakes to Avoid in a Small Laundry Room
 
