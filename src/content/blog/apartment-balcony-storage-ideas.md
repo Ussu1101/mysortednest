@@ -89,6 +89,8 @@ Storage systems rot without a reset. Twice a year, the balcony needs twenty minu
 
 **Idea 16 — The fall pack-down: everything sealed before first frost.** In fall, vacuum-bag the cushions, drain self-watering planters, coil hoses into their bin, and confirm every lid still closes over full boxes. Anything that overflows a box goes into one overflow crate — with a rule that the crate must be empty by spring, so it never becomes permanent. When seasonal gear starts competing with everyday gear, our guide to [18 Under-Bed Storage Ideas That Turn Dead Space Into a Dresser](/blog/under-bed-storage-ideas-small-bedrooms/) shows how to move off-season bulk indoors.
 
+Seasonal overflow that no longer fits the balcony belongs in a zoned garage, not a bigger deck box — our [small garage organization guide](/blog/small-garage-organization-ideas/) covers wall zones and overhead storage for exactly that. And gear that comes in and out daily (helmets, leashes, bags) works better in an indoor drop zone than outside; see our [small entryway ideas for homes with no foyer](/blog/small-entryway-organization-ideas-no-foyer/).
+
 ## Mistakes to avoid
 
 - **Buying fabric storage boxes for outdoor use.** Fabric cubes and canvas bins are indoor organizers; outside they soak, sag, and mildew within a season.

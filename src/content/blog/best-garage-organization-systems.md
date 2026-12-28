@@ -83,7 +83,7 @@ The trade-off is capacity and commitment. Wall shelves hold less per square foot
 
 Here is the honest best buy at each budget.
 
-**Under $100:** one 4-by-8-foot pegboard panel with hooks, plus a single freestanding shelf unit. If your budget is tight, our [15 Garage Organization Ideas on a Budget](/blog/garage-organization-ideas-on-a-budget/) shows how to stretch it further with dollar-store bins and DIY hooks.
+**Under $100:** one 4-by-8-foot pegboard panel with hooks, plus a single freestanding shelf unit. If your budget is tight, our [15 Garage Organization Ideas on a Budget](/blog/small-garage-organization-ideas/) shows how to stretch it further with dollar-store bins and DIY hooks.
 
 **Under $300:** two slatwall panels with hooks and baskets, plus one overhead rack for seasonal bins. The sweet spot for most garages.
 

@@ -103,7 +103,25 @@ Studios don't forgive drift — there's nowhere for clutter to hide. But they re
 
 Set a 20-minute timer once a week (Sunday evening works). Move zone by zone: strip the bed and remake it, clear every surface back to its zone's baseline, return the work caddy to its home, roll the kitchen cart back, take out trash and recycling. Twenty minutes, whole apartment, done. Daily, run the 5-minute version: beds made, dishes in the sink (not on the counter), work gear caddied.
 
+Finish the reset with the floor, since one open floor plan shows every crumb: a low-pile rug in each zone vacuums fast, and a compact model matters more than raw power in a studio. If you are choosing one, this guide to the [best vacuum for a studio apartment](https://cleanthefloor.com/best-vacuum-for-studio-apartment/) compares compact options, and this [small apartment cleaning routine](https://cleanthefloor.com/small-apartment-cleaning-routine/) keeps the floor and the rest of the studio manageable in short daily passes.
+
 <div class="tip"><strong>Studio truth:</strong> a studio is never "done" being organized — it's a system you run, not a project you finish. The zones make the system visible; the weekly reset keeps it alive.</div>
+
+## Storage that respects the zones
+
+Zoning only works if storage lives inside the zone it serves. A few rules keep belongings from drifting back into one shared pile.
+
+### One tall storage wall, not five small units
+
+A single tall shelving unit or wardrobe wall holds more than scattered small pieces and gives the room one clear storage edge instead of clutter on every wall. Put it on the wall the zones already share — often between sleep and living areas — so it works as both storage and divider. Closed boxes or doors on the lower half hide visual noise; open shelves above can hold books and plants that make the divider feel intentional.
+
+### Give every zone its own landing spot
+
+Keys, mail, and bags need a home in the entry zone, work supplies in the desk zone, and night items beside the bed. When an item's home is in a different zone from where it is used, it will live on the nearest flat surface instead. A low unit under the window can serve the living zone as both seat and storage — the [window seat storage ideas](/blog/window-seat-under-window-storage-ideas/) show how to size one without blocking light or heat.
+
+### Reset by zone, not by room
+
+A short reset works better zone by zone: clear the desk, make the bed, return kitchen items, then stop. Finishing one zone completely gives a visible boundary back, which is the whole point of zoning; half-tidying everything leaves the room feeling like one undifferentiated space again.
 
 ## Frequently asked questions
 

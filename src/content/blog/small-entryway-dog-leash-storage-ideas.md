@@ -97,7 +97,7 @@ Keep one lidded bin, roughly 12 by 8 by 8 inches, on top of the cabinet or a clo
 
 ### 14. Use vertical zones when dogs share one wall
 
-Split the peg rail into zones: one dog's hooks on the left, the other's on the right, the wet hook in the middle over the tray. Keep everything above chewing height for the tallest dog in the house. Out of wall space? Add a second short rail 18 inches above the first for weekly gear like raincoats and long lines. The same zoning logic powers our [16 Entryway Organization Ideas](/blog/entryway-organization-ideas/) for coats, keys, and mail.
+Split the peg rail into zones: one dog's hooks on the left, the other's on the right, the wet hook in the middle over the tray. Keep everything above chewing height for the tallest dog in the house. Out of wall space? Add a second short rail 18 inches above the first for weekly gear like raincoats and long lines. The same zoning logic powers our [16 Entryway Organization Ideas](/blog/small-entryway-organization-ideas-no-foyer/) for coats, keys, and mail.
 
 ## The weekly leash wash and reset
 

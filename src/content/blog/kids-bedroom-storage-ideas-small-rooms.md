@@ -1,6 +1,6 @@
 ---
-title: "Toys Taking Over a Small Kids Room? 17 Storage Ideas at Kid Height"
-description: "No floor left to play on in a small kids room? 17 storage ideas: low open bins, wall shelves, under-bed zones, and toy rotation that keep play space clear."
+title: "Toys Taking Over a Small Kids Room? 19 Storage Ideas at Kid Height"
+description: "No floor left to play on in a small kids room? 19 storage ideas: low open bins, wall shelves, under-bed zones, and toy rotation that keep play space clear."
 pubDate: "November 2, 2026"
 keywords: "kids bedroom storage ideas small rooms, small kids room organization, tiny kids bedroom storage"
 category: small-spaces
@@ -120,6 +120,18 @@ Set a timer for five minutes and play one song. The job is to return everything 
 The last step of the nightly tidy is the launch pad: one hook and one small basket by the bedroom door for tomorrow's essentials, such as the school bag, shoes, and a jacket. Packing it the night before means mornings start calm instead of with a search. The launch pad also catches items that would otherwise end up dumped on the bedroom floor overnight.
 
 ![Toy rotation shelf and nightly-tidy basket in a small kids bedroom with a clear play floor](/images/kids-bedroom-storage-ideas-small-rooms-04.jpg)
+
+## The kid test and the forward-facing book shelf
+
+Storage a child cannot use alone becomes storage a parent maintains alone. Two ideas from general kids-room organization make the system run itself.
+
+### Apply the kid test to every storage spot
+
+Stand where your child stands and check each home: can they reach it without climbing, open it without help, and put the item back in one motion? If any answer is no, that spot will collect piles beside it instead. Heavy or breakable things are the exception and belong up high on purpose — everything else that a child uses daily should pass the test. One home per kind of toy matters more than the container: when blocks, cars, and dolls each have exactly one place, tidying is sorting, not deciding.
+
+### Face book covers forward, not spines
+
+Young children choose books by cover, not by title, so a forward-facing ledge or a low bin with covers visible gets used while a spine-out shelf gets ignored. Keep only a small rotation out at a time and store the rest out of sight; fewer visible choices means the shelf stays tidy and the same books get re-read. The [kids toy storage guide for living rooms](/blog/kids-toy-storage-ideas-small-living-rooms/) applies the same rotation idea where toys share space with adults.
 
 ## Mistakes to avoid
 

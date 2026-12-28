@@ -77,7 +77,7 @@ Rotating gear by season is the single biggest space win in this list, because it
 
 The gear you use most should live closest to the door, in a zone you can load in under a minute.
 
-**16. Build a one-hook, one-basket landing zone.** Give each person one sturdy wall hook for their gym bag or kit bag and one small basket underneath for shoes, water bottle, and keys. The rule is simple: if it does not fit on the hook or in the basket, it does not live by the door. For a full entryway setup, see our [16 Entryway Organization Ideas](/blog/entryway-organization-ideas/).
+**16. Build a one-hook, one-basket landing zone.** Give each person one sturdy wall hook for their gym bag or kit bag and one small basket underneath for shoes, water bottle, and keys. The rule is simple: if it does not fit on the hook or in the basket, it does not live by the door. For a full entryway setup, see our [16 Entryway Organization Ideas](/blog/small-entryway-organization-ideas-no-foyer/).
 
 **17. Keep a small "ready kit" packed at all times.** A pre-packed bag with the basics — towel, water bottle, spare socks, headphones, and a snack — means you never have to repack from scratch. Refill it the moment you get home, while you still remember what you used.
 

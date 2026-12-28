@@ -61,7 +61,7 @@ Pick a pantry shelf at least 12 inches deep and mark out a zone about 12 inches 
 
 ### 8. Pair it with a batter-supply bin
 
-Keep a clear bin roughly 10 by 6 by 6 inches beside the maker holding baking powder, cornstarch, vanilla, and your go-to batter ratios on a card. Eggs and milk stay in the fridge, but a complete dry kit removes the Saturday-morning rummage. It is the same grouping principle behind [pantry organization bins](/blog/pantry-organization-bins/): one bin per job, not one bin per ingredient.
+Keep a clear bin roughly 10 by 6 by 6 inches beside the maker holding baking powder, cornstarch, vanilla, and your go-to batter ratios on a card. Eggs and milk stay in the fridge, but a complete dry kit removes the Saturday-morning rummage. It is the same grouping principle behind [pantry organization bins](/blog/small-apartment-pantry-organization-ideas/): one bin per job, not one bin per ingredient.
 
 ![Waffle maker on a pantry shelf beside baking supplies in labeled bins](/images/small-kitchen-waffle-maker-storage-ideas-02.jpg)
 

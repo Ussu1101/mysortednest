@@ -25,7 +25,7 @@ No other storage piece does as much work while asking so little. A good basket h
 
 **Idea 2: Matching basket sets on open shelves.** Two or three baskets in the same material and color, sized to fit a shelf cubby with about an inch of clearance on each side, turn a bookshelf into a calm wall of texture.
 
-**Idea 3: A lidded basket by the door for the daily dump.** Keys, dog leashes, sunglasses, and reusable bags all land in one woven basket with a lid on the entryway console. It hides the mess completely, and because it looks like decor, guests never guess what it holds. For more entryway ideas that work without a foyer, see our [16 Entryway Organization Ideas](/blog/entryway-organization-ideas/).
+**Idea 3: A lidded basket by the door for the daily dump.** Keys, dog leashes, sunglasses, and reusable bags all land in one woven basket with a lid on the entryway console. It hides the mess completely, and because it looks like decor, guests never guess what it holds. For more entryway ideas that work without a foyer, see our [16 Entryway Organization Ideas](/blog/small-entryway-organization-ideas-no-foyer/).
 
 ![Woven seagrass baskets on open shelves holding folded blankets and everyday items](/images/decor-storage-baskets.jpg)
 

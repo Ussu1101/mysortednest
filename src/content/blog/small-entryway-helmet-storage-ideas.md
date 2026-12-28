@@ -21,7 +21,7 @@ Gather every helmet and sort it into worn most days, worn weekly, and stored for
 
 ### 2. Measure the wall, door swing, and helmet depth
 
-Measure the clear wall, open the door fully, and mark its swing arc — nothing sits inside it. Measure your largest helmet front to back and add 2 inches. A 24-inch wall may fit two bike helmets, but two full-face models need staggering or a shelf. This follows the landing-zone logic in [16 Entryway Organization Ideas](/blog/entryway-organization-ideas/).
+Measure the clear wall, open the door fully, and mark its swing arc — nothing sits inside it. Measure your largest helmet front to back and add 2 inches. A 24-inch wall may fit two bike helmets, but two full-face models need staggering or a shelf. This follows the landing-zone logic in [16 Entryway Organization Ideas](/blog/small-entryway-organization-ideas-no-foyer/).
 
 <div class="tip"><strong>Quick test:</strong> Tape the outline of your planned hook or shelf on the wall and live with it for a day. If you brush past it with a bag, move it before you drill.</div>
 

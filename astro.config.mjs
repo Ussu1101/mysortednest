@@ -24,6 +24,14 @@ export default defineConfig({
     '/blog/garage-storage-ideas': '/blog/small-garage-organization-ideas/',
     '/blog/kids-toy-storage-small-apartments': '/blog/kids-toy-storage-ideas-small-living-rooms/',
     '/blog/small-bathroom-countertop-organization-ideas': '/blog/small-bathroom-counter-organization-ideas/',
+    '/blog/pantry-organization-bins': '/blog/small-apartment-pantry-organization-ideas/',
+    '/blog/kids-room-organization-ideas': '/blog/kids-bedroom-storage-ideas-small-rooms/',
+    '/blog/small-bathroom-storage-ideas-ikea': '/blog/small-bathroom-storage-ideas/',
+    '/blog/garage-organization-ideas-on-a-budget': '/blog/small-garage-organization-ideas/',
+    '/blog/garage-storage-ideas-diy': '/blog/small-garage-organization-ideas/',
+    '/blog/studio-apartment-organization-ideas': '/blog/studio-apartment-organization-zones/',
+    '/blog/entryway-organization-ideas': '/blog/small-entryway-organization-ideas-no-foyer/',
+    '/blog/ikea-garage-storage-ideas': '/blog/small-garage-organization-ideas/',
   },
   markdown: {
     // Rewrites article-body <img> tags to their WebP twins + width/height.

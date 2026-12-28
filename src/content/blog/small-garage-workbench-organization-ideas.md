@@ -57,7 +57,7 @@ Tilt-out parts bins — small plastic bins sold in banks of 12 to 24 — mount o
 
 ### 6. Screw Glass Jars Under a Shelf
 
-Screw the lids of glass jars to the underside of a shelf and hang the jars from their lids. A dozen pint-size jars hold nails, picture hooks, wire nuts, and wall anchors in plain sight, and you unscrew a jar with one hand while holding the project with the other. Use glass, not plastic, so you can see the contents at a glance. This classic [DIY garage storage](/blog/garage-storage-ideas-diy/) trick costs almost nothing and uses dead space under a shelf.
+Screw the lids of glass jars to the underside of a shelf and hang the jars from their lids. A dozen pint-size jars hold nails, picture hooks, wire nuts, and wall anchors in plain sight, and you unscrew a jar with one hand while holding the project with the other. Use glass, not plastic, so you can see the contents at a glance. This classic [DIY garage storage](/blog/small-garage-organization-ideas/) trick costs almost nothing and uses dead space under a shelf.
 
 ### 7. Divide One Drawer Instead of Buying a Cabinet
 

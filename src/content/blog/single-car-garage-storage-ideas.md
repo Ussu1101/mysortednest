@@ -35,7 +35,7 @@ Cover the storage wall from 3 feet to 7 feet high with slatwall panels or heavy-
 
 ### 4. Hang long-handled tools flat against the wall
 
-Shovels, rakes, brooms, and the snow brush eat floor space when they lean in a corner. Mount two horizontal 1x4 boards, one at 4 feet and one at 6 feet high, and screw spring clips or tool hooks into them every 8 to 12 inches. Each tool hangs flat and takes up about 3 inches of depth. Our [15 Garage Organization Ideas on a Budget](/blog/garage-organization-ideas-on-a-budget/) builds this kind of wall storage for under $100.
+Shovels, rakes, brooms, and the snow brush eat floor space when they lean in a corner. Mount two horizontal 1x4 boards, one at 4 feet and one at 6 feet high, and screw spring clips or tool hooks into them every 8 to 12 inches. Each tool hangs flat and takes up about 3 inches of depth. Our [15 Garage Organization Ideas on a Budget](/blog/small-garage-organization-ideas/) builds this kind of wall storage for under $100.
 
 <div class="tip"><strong>Driver's side rule:</strong> Keep the driver's-side wall clear below waist height — you need that space to open the door and step out with groceries.</div>
 

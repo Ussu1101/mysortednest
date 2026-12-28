@@ -57,7 +57,7 @@ A packed bag you trust is worth more than a perfect shelf. The goal: leaving to 
 
 ### 7. Give your bag a fixed station, not a random corner
 
-Choose one spot by the door: a wall hook rated for the bag's weight, a small bench, or a shoe cabinet top. Your daily kit lives there, zipped, strap tucked in. The landing-zone thinking from [16 Entryway Organization Ideas](/blog/entryway-organization-ideas/) keeps it out of the walkway and impossible to forget.
+Choose one spot by the door: a wall hook rated for the bag's weight, a small bench, or a shoe cabinet top. Your daily kit lives there, zipped, strap tucked in. The landing-zone thinking from [16 Entryway Organization Ideas](/blog/small-entryway-organization-ideas-no-foyer/) keeps it out of the walkway and impossible to forget.
 
 ### 8. Pre-pack a removable insert cube inside the bag
 

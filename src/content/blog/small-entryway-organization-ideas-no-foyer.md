@@ -1,6 +1,6 @@
 ---
-title: "No Foyer? 15 Small Entryway Ideas That End the Shoe Pile"
-description: "Door opens straight into the living room? Create a real entryway with a rug zone, renter-safe hooks, a slim bench and a shoe system — 15 ideas, no foyer needed."
+title: "No Foyer? 17 Small Entryway Ideas That End the Shoe Pile"
+description: "Door opens straight into the living room? Create a real entryway with a rug zone, renter-safe hooks, a slim bench and a shoe system — 17 ideas, no foyer needed."
 pubDate: "October 12, 2026"
 keywords: "small entryway organization ideas, tiny entryway storage, apartment entryway ideas, small foyer organization"
 category: "small-spaces"
@@ -123,7 +123,15 @@ Two minutes on your way out: shoes onto the tray or into the rack (not beside it
 
 **Anything you haven't measured for.** The top entryway waste is furniture bought on vibes: the console 2 inches too deep, the bench blocking the door. Measure first, always. For more room-by-room systems that respect small spaces, browse the guides on [the blog](/blog/).
 
-The same one-home-for-everything rule sits at the heart of this [weekly home reset plan for a small home](https://smallspaceresetnotes.blogspot.com/2026/12/how-to-plan-weekly-home-reset-in-small.html), which works well for entryways without a closet.
+The same one-home-for-everything rule sits at the heart of this [small-space reset checklist flipbook](https://www.calameo.com/books/0083675212c8bfdff2a3a), which works well for entryways without a closet.
+
+## Hooks vs a coat rack: which wins in a tiny entry
+
+Wall hooks win whenever you are allowed to mount anything: they use zero floor space, hold more coats per inch than a rack, and keep the door swing clear. A freestanding coat rack only wins when drilling is banned *and* over-the-door hooks do not fit your door — and even then, choose a rack with a narrow footprint and a weighted base, because a tipping rack in a 3-foot entry becomes the clutter. One hook per person plus one guest hook is the honest count; extra hooks just invite extra coats to live there permanently.
+
+## Kids' gear at kid height, and the 30-second tidy
+
+If children use the entry, mount one row of hooks and one open bin at their height — gear stored at adult height gets dropped at kid height, on the floor. Then protect the system with a 30-second tidy tied to an existing habit (locking up at night works): shoes onto the tray, coats on hooks, keys and mail into the landing spot, anything else carried to its real home. An entryway system that needs a weekend reset is too complicated; one that survives on 30 seconds a day is the right size.
 
 ## Frequently asked questions
 

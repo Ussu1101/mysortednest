@@ -111,6 +111,22 @@ Use lidded bins inside an open bench, wipe the inside of the bench every month, 
 
 ![A clean window seat bench with lidded storage bins and folded blankets kept tidy and dust-free](/images/window-seat-under-window-storage-ideas-03.jpg)
 
+## Sizing a window seat before you buy or build
+
+Most window-seat disappointments are sizing mistakes, not style mistakes. Three measurements decide whether a bench works: sill height, seat depth, and lid clearance.
+
+### Start from the sill, then subtract the cushion
+
+Measure from the floor to the underside of the sill. The finished seat — bench plus cushion — should sit at or just below that line so the cushion does not block the window opening or press against blinds and curtains. That means the bench itself must be shorter than the sill height by the thickness of the cushion you plan to use. If the remaining height is too low for useful storage, drawers or open cubbies usually beat a lift-up lid, because they do not need clearance above.
+
+### Depth is comfort versus walkway
+
+A deeper seat is more comfortable for reading but eats more floor and can crowd the path past the window. Tape the footprint on the floor and live with the outline for a day: open nearby doors, walk past carrying laundry, and check that curtains still hang clear. Storage depth beyond what your bins need is wasted — size the inside to the blankets, books, or games you actually plan to keep there.
+
+### Check heat, moisture, and lid swing
+
+If a radiator sits under the window, storage must not seal it in: leave ventilation gaps and keep heat-sensitive items out of that section entirely. Windows also collect condensation, so avoid storing paper, photos, or electronics directly against the glass wall, and choose washable cushion covers. For lift-up lids, check the swing: the lid needs clear space above and behind it, which rules out deep cushions fixed to the lid and anything stored on the sill.
+
 ## Mistakes to avoid
 
 The most common mistake is building storage that blocks the window's function: a bench so tall it covers the lower glass, or a solid unit that traps radiator heat. Measure twice, and keep the seat below sill height.  The third is overfilling: a bench crammed so full the lid will not close becomes a dumping ground, not storage. Leave about 10 percent of the space empty.

@@ -1,6 +1,6 @@
 ---
-title: "Two Feet of Counter, Bottles Everywhere? 21 Small Bathroom Storage Ideas"
-description: "Every bottle fighting for the same two feet of counter? 21 small bathroom storage ideas by zone: over-toilet shelving, vanity bins, and door organizers."
+title: "Two Feet of Counter, Bottles Everywhere? 24 Small Bathroom Storage Ideas"
+description: "Every bottle fighting for the same two feet of counter? 24 small bathroom storage ideas by zone: over-toilet shelving, vanity bins, and door organizers."
 pubDate: "October 18, 2026"
 keywords: "small bathroom storage ideas, tiny bathroom organization, small bathroom organization ideas"
 category: "small-spaces"
@@ -138,6 +138,22 @@ Pick the five items that genuinely earn counter space — a soap dispenser, toot
 ### Run a five-minute evening reset
 
 Systems die from drift, not bad design. Spend five minutes each evening returning items to their homes: bottles back in bins, towels on hooks, counter cleared back to the tray. A small lidded trash bin beside the toilet or under the sink, emptied a couple of times a week, stops cotton pads and packaging from creeping across surfaces. A bathroom reset daily rarely needs a weekend overhaul.
+
+## Flat-pack pieces that suit a small bathroom
+
+You do not need a specific store to use the flat-pack logic: shallow, modular pieces sized for small rooms. These three shapes do most of the work.
+
+### Shallow wall shelves, not deep ones
+
+A bathroom shelf only needs to hold bottles, so shallow depth is a feature: it keeps everything in one visible row and stops a second hidden row forming behind. Mount shelves where your hand already goes — beside the mirror or above the toilet — and keep the lowest shelf clear of splash range from the sink. If drilling is not allowed, the [renter-friendly bathroom storage ideas](/blog/small-bathroom-storage-ideas-renters/) cover suction, adhesive, and tension options that come off cleanly.
+
+### The rolling cart that lives anywhere
+
+A narrow rolling cart fits the gap beside a pedestal sink, slides next to the toilet, or parks inside a closet and rolls out when needed. Because it moves, it does not need a permanent home — which makes it the easiest storage to add to a bathroom with no free wall. Keep daily items on the top tier and cleaning supplies on the bottom, away from toothbrushes and towels.
+
+### Combos beat single pieces
+
+One shelf, one cart, and one over-door organizer together usually outperform any single large unit, because each takes a different unused surface: wall, floor gap, and door. Plan the three surfaces before buying anything, and check door swing and drawer clearance with tape on the floor first. For the wet zone itself, [shower storage ideas for small bathrooms](/blog/shower-storage-ideas-small-bathrooms/) go deeper on corner caddies and tension poles.
 
 ## Mistakes to avoid and what NOT to buy
 
