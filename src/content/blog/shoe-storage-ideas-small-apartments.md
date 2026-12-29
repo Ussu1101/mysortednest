@@ -2,7 +2,7 @@
 title: "Shoe Pile by the Door? 18 Small-Apartment Shoe Storage Ideas That End the Entryway Heap"
 description: "Shoes swallowing your entryway? 18 small-apartment shoe storage ideas: slim towers, tilt-out cabinets, under-bed bins and a one-pair rule that stops the pile rebuilding."
 pubDate: "October 18, 2026"
-keywords: "shoe storage ideas small apartment, small apartment shoe storage, tiny entryway shoe ideas, small space shoe storage"
+keywords: "shoe storage ideas small apartment, sneaker storage ideas small apartments, small apartment shoe storage, sneaker organization small spaces, tiny entryway shoe ideas"
 category: "storage-ideas"
 image: "/images/shoe-storage-ideas-small-apartments-hero.jpg"
 ---
@@ -122,6 +122,12 @@ Before bed, walk the entryway: each pair goes to its home. Sixty seconds. This i
 ### 18. Re-audit every six months
 
 Shoes accumulate silently. Twice a year, repeat the 10-minute audit from idea #1 and rehome anything unworn. Eighteen ideas of storage cannot fix a collection that grows forever — the audit keeps the system sized to your life.
+
+## Sneakers and display pairs: clear boxes and the rotation rule
+
+A sneaker collection needs one extra decision beyond the shoe system above: which pairs are daily wear and which are display. Daily pairs belong on the open rack or tower by the door, where they can air out. Display and occasional pairs store better in clear drop-front boxes — visible enough to choose from, protected from dust, and stackable in a closet or under a bench without crushing the pair below. The drop front matters: a box you must unstack to open is a box you will stop using.
+
+Rotate honestly between the two groups. A pair that has not been worn in a season moves from the rack to a box, and a boxed pair you keep reaching for earns a rack slot. Give stored sneakers a quick wipe before boxing — dirt left on soles and uppers is what makes a stored pair look tired when it comes back out — and never box a pair still damp from wear or rain.
 
 ## Mistakes to avoid (and what NOT to buy)
 

@@ -2,7 +2,7 @@
 title: "Towels Topple When You Open It? Tiny Linen Closet Organization Ideas for Narrow Shelves"
 description: "Standard bins do not fit and towel stacks topple in a narrow linen closet. These tiny linen closet organization ideas use file-folding, shelf zones, and slim rolling carts — renter-friendly and drill-free."
 pubDate: "October 14, 2026"
-keywords: "tiny linen closet organization, small linen closet ideas, linen closet storage ideas"
+keywords: "tiny linen closet organization, small linen closet ideas, linen closet storage ideas, small linen closet bed sheet storage ideas, bed sheet storage small closet"
 category: "storage-ideas"
 image: "/images/tiny-linen-closet-organization-ideas-hero.jpg"
 ---
@@ -91,6 +91,12 @@ Tiny linen closets stay organized only if the contents stay current — and the 
 4. Bring the in-season items down to their zones, re-file-fold anything that's slumped, and toss in one cedar sachet per shelf to keep things smelling fresh.
 
 Tie the swap to a date you'll remember — daylight saving time changes, or the first week of spring and fall. Twenty minutes twice a year beats two hours of emergency reorganization every winter.
+
+## Bed sheets: the pillowcase bundle and label-by-size rule
+
+Sheets are where a tiny linen closet usually collapses, because sets separate and fitted sheets fold into lumps. Start by counting sets per bed and letting go of extras beyond a wash-and-spare rhythm — every spare set beyond that is shelf space another category needed. Then bundle each set inside one of its own pillowcases: fitted sheet, flat sheet, and the second pillowcase folded in, so a whole bed change comes off the shelf in one grab and nothing drifts apart.
+
+Label by bed size, not by colour — colours repeat across sizes, sizes do not — and give sheets their own shelf zone, separate from towels and duvets, so laundry day returns each bundle to a fixed address. If there is no linen closet at all, the same bundles store flat under the bed they belong to, which keeps the set with its bed and the closet for everything else.
 
 ## Mistakes to avoid: what NOT to buy
 

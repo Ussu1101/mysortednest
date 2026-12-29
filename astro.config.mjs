@@ -14,7 +14,7 @@ export default defineConfig({
     '/blog/board-game-storage-small-apartments': '/blog/board-game-storage-ideas-small-apartments/',
     '/blog/jewelry-storage-small-spaces': '/blog/jewelry-organization-ideas-small-spaces/',
     '/blog/craft-supply-storage-small-apartments': '/blog/craft-supply-organization-ideas-small-spaces/',
-    '/blog/small-kitchen-spice-storage-ideas': '/blog/small-kitchen-spice-organization-ideas/',
+    '/blog/small-kitchen-spice-storage-ideas': '/blog/spice-storage-ideas-small-kitchens/',
     '/blog/small-bedroom-nightstand-storage-ideas': '/blog/small-bedroom-nightstand-organization-ideas/',
     '/blog/mudroom-organization-ideas': '/blog/small-mudroom-ideas-apartments/',
     '/blog/craft-supplies-storage-small-apartments': '/blog/craft-supply-organization-ideas-small-spaces/',          '/blog/kitchen-gadget-storage-ideas-small-kitchens': '/blog/small-kitchen-utensil-organization-ideas/',     '/blog/best-pull-out-trash-can-under-cabinet-2026': '/blog/kitchen-trash-bin-ideas-tiny-kitchens/',     '/blog/tiny-bathroom-storage-ideas-without-drilling': '/blog/small-bathroom-storage-ideas-renters/',     '/blog/lazy-susan-kitchen-organization-ideas': '/blog/blind-corner-kitchen-cabinet-storage-ideas/',     '/blog/best-under-sink-organizers-small-kitchens-2026': '/blog/under-sink-kitchen-organization-ideas/',     '/blog/dish-rack-ideas-tiny-kitchens': '/blog/small-kitchen-dish-drying-rack-ideas/',     '/blog/best-drawer-organizers-small-apartment-2026': '/blog/kitchen-drawer-organization-tiny-drawers/',     '/blog/best-over-toilet-storage-small-bathrooms-2026': '/blog/over-toilet-storage-ideas-small-bathrooms/',     '/blog/under-sink-storage-ideas-small-kitchens': '/blog/under-sink-kitchen-organization-ideas/',
@@ -40,6 +40,12 @@ export default defineConfig({
     '/blog/home-workout-equipment-storage-small-apartments': '/blog/small-home-gym-storage-ideas-apartments/',
     '/blog/small-laundry-room-iron-storage-ideas': '/blog/small-apartment-ironing-board-storage-ideas/',
     '/blog/coat-closet-organization-ideas': '/blog/hall-closet-organization-ideas-small/',
+    '/blog/small-kitchen-spice-organization-ideas': '/blog/spice-storage-ideas-small-kitchens/',
+    '/blog/small-dresser-organization-ideas-tiny-bedrooms': '/blog/small-bedroom-dresser-organization-ideas/',
+    '/blog/small-bedroom-storage-ideas-ikea': '/blog/small-bedroom-storage-ideas/',
+    '/blog/small-linen-closet-bed-sheet-storage-ideas': '/blog/tiny-linen-closet-organization-ideas/',
+    '/blog/sneaker-storage-ideas-small-apartments': '/blog/shoe-storage-ideas-small-apartments/',
+    '/blog/christmas-decoration-storage-small-apartments': '/blog/holiday-decoration-storage-ideas-small-apartments/',
   },
   markdown: {
     // Rewrites article-body <img> tags to their WebP twins + width/height.

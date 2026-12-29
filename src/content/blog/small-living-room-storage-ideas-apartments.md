@@ -53,7 +53,7 @@ A lidded ottoman roughly 30 by 18 inches holds throws, board games, and charging
 
 ### 7. Put a slim storage bench under the window
 
-A bench 14 to 16 inches deep fits under most windows without blocking light, and it swallows items that otherwise pile on the sofa: extra cushions, a folded blanket, kids' activity kits. Measure the sill height first — the bench should sit at least 2 inches below it so curtains hang freely. For more on choosing pieces that earn their floor space, see [19 Vertical Storage Ideas for Small Apartments (Think Up, Not Out)](/blog/vertical-storage-ideas-small-apartments/).
+A bench 14 to 16 inches deep fits under most windows without blocking light, and it swallows items that otherwise pile on the sofa: extra cushions, a folded blanket, kids' activity kits. Measure the sill height first — the bench should sit at least 2 inches below it so curtains hang freely. Our [window seat storage guide](/blog/window-seat-under-window-storage-ideas/) covers lift-up benches, drawer bases, and renter-friendly cubbies for that strip of wall. For more on choosing pieces that earn their floor space, see [19 Vertical Storage Ideas for Small Apartments (Think Up, Not Out)](/blog/vertical-storage-ideas-small-apartments/).
 
 ### 8. Add a sofa console behind a floating sofa
 

@@ -31,7 +31,7 @@ Good sock drawer organization for a small drawer is about lanes, not boxes. Lane
 
 **5. Give the front 4 inches to a shallow catch-all strip.** Reserve the easiest space to reach for things you grab half-asleep: tomorrow's socks, a spare hair tie. A slim tray or one divider across the width creates it. Behind it is filed storage; inside it can be slightly loose.
 
-If your whole dresser is cramped, these [17 small dresser organization ideas for tiny bedrooms](/blog/small-dresser-organization-ideas-tiny-bedrooms/) apply the same zoning to every drawer.
+If your whole dresser is cramped, these [17 small dresser organization ideas for tiny bedrooms](/blog/small-bedroom-dresser-organization-ideas/) apply the same zoning to every drawer.
 
 ![Shallow drawer divided into neat lanes for socks and underwear](/images/small-sock-underwear-drawer-ideas-02.jpg)
 

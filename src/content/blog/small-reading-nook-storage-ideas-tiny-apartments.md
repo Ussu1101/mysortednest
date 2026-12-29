@@ -11,7 +11,7 @@ You want a corner where you can sit down with a book and actually stay there —
 
 ## Pick the corner: light, quiet, and out of the traffic path
 
-A nook fails if you put it where people walk past or the TV competes for your attention. Check the spots you already ignore — the corner by the window, the dead end of the living room — and pick the calmest one.
+A nook fails if you put it where people walk past or the TV competes for your attention. Check the spots you already ignore — the corner by the window, the dead end of the living room — and pick the calmest one. If that corner is a window wall, a storage bench doubles as the seat — see our [window seat storage ideas](/blog/window-seat-under-window-storage-ideas/) for renter-friendly options.
 
 ### 1. Claim a 3-by-3-foot square near a window
 

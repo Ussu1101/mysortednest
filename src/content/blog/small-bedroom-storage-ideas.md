@@ -2,7 +2,7 @@
 title: "15 Small Bedroom Storage Ideas"
 description: "Small bedroom storage ideas for tiny rooms: under-bed bins, closet systems, nightstand swaps, and wall storage that end the clutter for good — start tonight."
 pubDate: "December 3, 2026"
-keywords: "small bedroom storage ideas, small bedroom storage, bedroom storage ideas small rooms"
+keywords: "small bedroom storage ideas, small bedroom storage ideas ikea, ikea small bedroom storage, bedroom storage ideas small rooms, ikea bedroom organization"
 category: "storage-ideas"
 image: "/images/small-bedroom-storage-hero.jpg"
 ---
@@ -114,6 +114,12 @@ No storage system survives a bedroom that is never reset — the nightly reset i
 ### 15. Run a 10-minute reset: bed, surfaces, floor, laundry
 
 Set a ten-minute timer before bed: straighten the covers, clear the nightstand and dresser top, pick up the floor, and drop dirty clothes in the hamper. Four moves, no decisions — and short enough to do every night, even a tired one. No closet at all? The same reset pairs with our [Bedroom Storage Ideas for Small Rooms With No Closet](/blog/bedroom-storage-ideas-no-closet/).
+
+## Flat-pack and IKEA pieces: what earns its floor space
+
+Budget flat-pack furniture — IKEA being the common example — suits small bedrooms when you choose by footprint, not by catalogue photo. The pieces that earn their place share three traits: they use vertical space (tall narrow wardrobes and wall shelves above the bed), they hide storage inside furniture you already need (nightstands with drawers, under-bed boxes that slide and stay clean), and they divide big empty boxes into usable zones (drawer dividers and shelf inserts for the folded stack). Combinations work best when each piece has one job: wardrobe for hanging, under-bed for seasonal, nightstand for the daily few.
+
+What to skip is just as clear: wide low dressers that eat a whole wall for shallow drawers, open rails that turn clothes into visual clutter, and any piece whose depth forces you to squeeze past it. Measure the room, the door swing, and the gap beside the bed before buying — in a small bedroom, a piece that is a few inches too deep costs you that space every single day.
 
 ## Mistakes to avoid
 
