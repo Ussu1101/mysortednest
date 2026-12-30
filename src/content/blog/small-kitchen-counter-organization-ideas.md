@@ -131,4 +131,4 @@ Do the full everything-off audit once, then a quick version every three to four 
 
 ## Conclusion
 
-Small kitchen counter organization comes down to one discipline: only daily earners stay out, everything else gets a real home inside a cabinet, on a wall, or in a zone with edges. Audit once, zone the counter, go vertical where you can, and close each night with the 3-minute reset. Browse more ideas in our [kitchen category](/categories/kitchen/), and save this pin for later.
+Small kitchen counter organization comes down to one discipline: only daily earners stay out, everything else gets a real home inside a cabinet, on a wall, or in a zone with edges. Audit once, zone the counter, go vertical where you can, and close each night with the 3-minute reset. Moving paper towels and utensils into [under-cabinet storage](/blog/under-cabinet-kitchen-storage-ideas/) is one of the fastest ways to clear that counter for good. Browse more ideas in our [kitchen category](/categories/kitchen/), and save this pin for later.

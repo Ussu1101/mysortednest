@@ -135,4 +135,4 @@ Keep signed originals and legal documents, and anything you may need to present 
 
 ## Conclusion
 
-A mail pile is not a storage problem — it is a system problem, and the system is simple: one landing spot by the door, a 60-second sort on arrival, and a ten-minute clear-out every week. Start with the single tray or wall sorter today. Save this pin for later, and browse our [storage ideas](/categories/storage-ideas/) for more small-home organization guides.
+A mail pile is not a storage problem — it is a system problem, and the system is simple: one landing spot by the door, a 60-second sort on arrival, and a ten-minute clear-out every week. Start with the single tray or wall sorter today. Pair the mail sorter with a small [recycling station](/blog/small-apartment-recycling-station-ideas/) nearby, and the recycle pile from each sort has somewhere to go immediately. Save this pin for later, and browse our [storage ideas](/categories/storage-ideas/) for more small-home organization guides.

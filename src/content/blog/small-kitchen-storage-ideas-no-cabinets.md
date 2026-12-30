@@ -151,4 +151,4 @@ Use the hutch for dry goods in labeled jars, the rolling cart as a movable pantr
 
 ## The bottom line
 
-A kitchen without cabinets isn't broken — it stores things in the open, on wheels, and in furniture with a past life. Audit first, put the daily 12 within reach, let a hutch and a cart do the heavy lifting, and keep the counter to a single tray. Browse more ideas in our [kitchen category](/categories/kitchen/), and save this pin for later so the plan is there when you're ready to start.
+A kitchen without cabinets isn't broken — it stores things in the open, on wheels, and in furniture with a past life. Audit first, put the daily 12 within reach, let a hutch and a cart do the heavy lifting, and keep the counter to a single tray. If bottles and cans are part of the counter pile-up, a compact [recycling station for a small apartment](/blog/small-apartment-recycling-station-ideas/) gives them one contained home. Browse more ideas in our [kitchen category](/categories/kitchen/), and save this pin for later so the plan is there when you're ready to start.

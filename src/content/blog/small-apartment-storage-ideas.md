@@ -157,4 +157,4 @@ Start with the room you use most, usually the living room or kitchen, and clear 
 
 ## Conclusion
 
-Small apartment storage is not about owning less or buying more containers. It is about using the space you already have: the walls, the furniture you own, the space under the bed, and the back of every door. Pick two or three ideas from this list and try them this week. For more ideas for tight rooms, browse the [small-spaces category](/categories/small-spaces/), and save this pin for later.
+Small apartment storage is not about owning less or buying more containers. It is about using the space you already have: the walls, the furniture you own, the space under the bed, and the back of every door. Pick two or three ideas from this list and try them this week. One system worth adding early is a contained [recycling station](/blog/small-apartment-recycling-station-ideas/), so bottles and cardboard stop colonizing a corner. For more ideas for tight rooms, browse the [small-spaces category](/categories/small-spaces/), and save this pin for later.
