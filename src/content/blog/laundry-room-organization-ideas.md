@@ -99,7 +99,7 @@ A stacked unit leaves almost no horizontal surface, so storage moves to the side
 
 ### 13. Claim the gap beside a stacked unit
 
-The 4- to 8-inch gap between a stacked unit and the side wall fits a slim rolling cart with three tiers. Use the top tier for detergent and stain remover, the middle for dryer sheets and mesh bags, and the bottom for the iron or a spare lint roller. A cart with casters pulls out for loading and slides back flush when the room needs its walkway.
+The 4- to 8-inch gap between a stacked unit and the side wall fits a slim rolling cart with three tiers. Use the top tier for detergent and stain remover, the middle for dryer sheets and mesh bags, and the bottom for the iron or a spare lint roller. A cart with casters pulls out for loading and slides back flush when the room needs its walkway. Our [slim storage cart ideas for small spaces](/blog/best-slim-storage-cart-small-spaces-2026/) cover how to measure that side gap so the cart rolls freely instead of jamming.
 
 ### 14. Turn the door into storage
 

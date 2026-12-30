@@ -63,7 +63,7 @@ When a rental kitchen has no storage to add to, add furniture instead. Freestand
 
 ### 9. Roll a narrow cart into the gap beside the fridge
 
-A 5- to 7-inch-wide rolling cart slides into the dead gap between fridge and counter and holds oils, condiments, and canned goods on three or four tiers. Measure the gap at both the top and bottom — fridges lean, and a cart that fits at the floor can jam halfway up.
+A 5- to 7-inch-wide rolling cart slides into the dead gap between fridge and counter and holds oils, condiments, and canned goods on three or four tiers. Measure the gap at both the top and bottom — fridges lean, and a cart that fits at the floor can jam halfway up. For more gap-by-gap layouts, see our [slim storage cart ideas](/blog/best-slim-storage-cart-small-spaces-2026/).
 
 ![Narrow rolling cart beside a fridge holding cooking oils and condiments in a small rental kitchen](/images/renter-kitchen-cart.jpg)
 

@@ -89,7 +89,7 @@ Choose one drawer — a desk drawer, a rolling cart drawer, or a shelf bin — a
 
 The rest of your supplies — extra paper, spare ink, backup notebooks — go in one labeled box on a closet shelf or under the bed. When the desk drawer runs low, you refill from the box.
 
-<div class="tip"><strong>Renter-friendly:</strong> A rolling cart with three drawers slides under a desk or beside it, needs no screws or wall holes, and moves with you when you rearrange.</div>
+<div class="tip"><strong>Renter-friendly:</strong> A rolling cart with three drawers slides under a desk or beside it, needs no screws or wall holes, and moves with you when you rearrange. Our [slim storage cart ideas for small spaces](/blog/best-slim-storage-cart-small-spaces-2026/) cover desk-side sizing and loading so the cart stays stable.</div>
 
 ## The Clock-Out Routine That Ends the Workday
 

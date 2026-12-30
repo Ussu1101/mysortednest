@@ -25,7 +25,7 @@ A craft without a designated spot spreads. Assign each craft one container, one 
 
 ## Rolling carts: the small-space crafter's best friend
 
-A three-tier rolling cart is the most useful small-space craft storage because it moves. Roll it to the table when you work, tuck it into a closet gap when you do not, and use its tiers to separate supplies by step. Choose one roughly 17 inches wide and 12 inches deep.
+A three-tier rolling cart is the most useful small-space craft storage because it moves. Roll it to the table when you work, tuck it into a closet gap when you do not, and use its tiers to separate supplies by step. Choose one roughly 17 inches wide and 12 inches deep. If your only free strip is narrower than that, our [slim storage cart guide for small spaces](/blog/best-slim-storage-cart-small-spaces-2026/) shows how to size a cart to the gap you actually have.
 
 ### 3. Dedicate one cart tier to tools you reach for every time
 

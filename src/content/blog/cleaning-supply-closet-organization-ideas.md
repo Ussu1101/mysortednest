@@ -87,7 +87,7 @@ Even a perfect closet drifts. The monthly check is the ten-minute habit that kee
 
 ## Mistakes to avoid: what NOT to buy
 
-Not every storage product helps a small cleaning closet. Skip the giant multi-tier rolling cart unless your closet is at least 30 inches wide — in a narrow closet it blocks the door and becomes a junk shelf on wheels. Skip pretty open baskets for spray bottles, because bottles tip, leak, and hide each other; a rack that holds them upright works better. Skip buying a full matching set of containers before measuring your shelves, since a bin half an inch too tall is useless. And skip storing aerosols next to a water heater or furnace — heat and aerosols are a bad combination.
+Not every storage product helps a small cleaning closet. Skip the giant multi-tier rolling cart unless your closet is at least 30 inches wide — in a narrow closet it blocks the door and becomes a junk shelf on wheels. A genuinely narrow cart is a different tool: our [slim storage cart ideas](/blog/best-slim-storage-cart-small-spaces-2026/) explain the width and door-swing checks that keep one from blocking anything. Skip pretty open baskets for spray bottles, because bottles tip, leak, and hide each other; a rack that holds them upright works better. Skip buying a full matching set of containers before measuring your shelves, since a bin half an inch too tall is useless. And skip storing aerosols next to a water heater or furnace — heat and aerosols are a bad combination.
 
 ![A small cleaning closet with a rolling cart that blocks the door, showing what not to do in a](/images/cleaning-supply-closet-organization-ideas-04.jpg)
 
