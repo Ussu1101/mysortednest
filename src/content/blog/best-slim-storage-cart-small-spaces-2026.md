@@ -77,7 +77,7 @@ Notebooks, chargers, and headphones go on top, folders upright in the middle, ca
 
 ### 10. Give craft supplies a cart that closes the project
 
-One cart per active project keeps paper, tools, and work in progress together: flat items upright, small tools in divided cups on top, bulkier materials below. Our [craft supplies storage ideas](/blog/craft-supplies-storage-small-apartments/) go deeper on sorting and labeling.
+One cart per active project keeps paper, tools, and work in progress together: flat items upright, small tools in divided cups on top, bulkier materials below. Our [craft supplies storage ideas](/blog/craft-supply-organization-ideas-small-spaces/) go deeper on sorting and labeling.
 
 ![Desk-side slim cart holding notebooks, chargers, and craft supplies](/images/best-slim-storage-cart-small-spaces-2026-02.jpg)
 

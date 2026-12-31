@@ -143,4 +143,4 @@ Use adhesive hooks and rails rated for the weight you need, magnetic racks on th
 
 ## The Small Kitchen That Stays Organized
 
-A small kitchen stays organized when every item has one home near where it is used, the counters hold only what earns the spot, and a five-minute nightly reset keeps the system from sliding. Start with the zone map today, clear one counter tonight, and add the rest of the ideas one at a time. For more kitchen guides, browse our [kitchen category](/categories/kitchen/) — and save this pin for later so the checklist is there when you are ready to start.
+A small kitchen stays organized when every item has one home near where it is used, the counters hold only what earns the spot, and a five-minute nightly reset keeps the system from sliding. Start with the zone map today, clear one counter tonight, and add the rest of the ideas one at a time. For more kitchen guides, see our guide to [small kitchen storage with no cabinets](/blog/small-kitchen-storage-ideas-no-cabinets/), or browse our [kitchen category](/categories/kitchen/) — and save this pin for later so the checklist is there when you are ready to start.

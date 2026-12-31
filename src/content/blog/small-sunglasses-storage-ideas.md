@@ -45,7 +45,7 @@ A floating ledge 16–24 inches long and only 3–4 inches deep holds 3–4 pair
 
 ## Drawer trays with soft dividers for delicate frames
 
-If wall space is taken, one shallow drawer does the job. These eyeglasses storage ideas protect delicate or expensive frames better than any open rack, because nothing touches the lenses. The same logic drives our [jewelry storage ideas for small spaces](/blog/jewelry-storage-small-spaces/).
+If wall space is taken, one shallow drawer does the job. These eyeglasses storage ideas protect delicate or expensive frames better than any open rack, because nothing touches the lenses. The same logic drives our [jewelry storage ideas for small spaces](/blog/jewelry-organization-ideas-small-spaces/).
 
 ### 6. Line a shallow drawer with a felt or velvet tray
 

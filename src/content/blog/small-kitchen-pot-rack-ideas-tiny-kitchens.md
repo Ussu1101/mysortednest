@@ -96,7 +96,7 @@ Mount a slim lid rack or adhesive hooks inside a cabinet door, so each lid hangs
 
 ### 13. A vertical lid file in a narrow cabinet gap
 
-A vertical divider rack — the same style used for cutting boards — holds lids upright like files. A 6-inch-wide slot fits most lids up to 12 inches across. Slide it into the gap beside the stove or a deep drawer, and each lid gets its own slot. The same trick works for flat items too, as these [15 small kitchen cutting board storage ideas](/blog/small-kitchen-cutting-board-storage-ideas/) show.
+A vertical divider rack — the same style used for cutting boards — holds lids upright like files. A 6-inch-wide slot fits most lids up to 12 inches across. Slide it into the gap beside the stove or a deep drawer, and each lid gets its own slot. The same trick works for flat items too, as these [15 small kitchen cutting board storage ideas](/blog/cutting-board-storage-ideas-small-kitchens/) show.
 
 ### 14. A tension rod lid corral inside a cabinet
 

@@ -47,7 +47,7 @@ An insert tray around 12 by 8 inches and under 2 inches tall holds four to eight
 
 ### 6. Give keys, coins, and rings their own valet zone
 
-Most watch scratches come from neighbours. A valet tray roughly 5 by 5 inches beside the insert corrals keys, change, cufflinks, and rings so they never share space with a watch case — the same separation principle behind good [jewelry storage ideas for small spaces](/blog/jewelry-storage-small-spaces/): hard objects stored together will always mark each other. Empty your pockets into the valet zone first, then put the watch away, in that order, every night.
+Most watch scratches come from neighbours. A valet tray roughly 5 by 5 inches beside the insert corrals keys, change, cufflinks, and rings so they never share space with a watch case — the same separation principle behind good [jewelry storage ideas for small spaces](/blog/jewelry-organization-ideas-small-spaces/): hard objects stored together will always mark each other. Empty your pockets into the valet zone first, then put the watch away, in that order, every night.
 
 <div class="tip"><strong>Quick test:</strong> Close your watch drawer and shake it gently. If you hear anything slide or clink, something hard is loose — add a divider or move that item to the valet tray.</div>
 

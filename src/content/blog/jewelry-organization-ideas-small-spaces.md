@@ -57,7 +57,7 @@ A lidded ice-cube tray is the best small jewelry storage idea for studs, and it 
 
 ### 8. Keep dangling earrings in a shallow tray with dividers
 
-Long earrings should lie flat in a single layer, not hang where they swing and snag. A tray no more than 1 inch deep, with dividers making 2-inch-wide channels, gives each pair its own lane. Line it with velvet or felt so posts do not scratch. If dresser drawers are crowded, this tray fits inside a [small dresser organization](/blog/small-dresser-organization-ideas-tiny-bedrooms) system, where one shallow drawer becomes the jewelry drawer.
+Long earrings should lie flat in a single layer, not hang where they swing and snag. A tray no more than 1 inch deep, with dividers making 2-inch-wide channels, gives each pair its own lane. Line it with velvet or felt so posts do not scratch. If dresser drawers are crowded, this tray fits inside a [small dresser organization](/blog/small-bedroom-dresser-organization-ideas/) system, where one shallow drawer becomes the jewelry drawer.
 
 ## Rings and bracelets: rolls, dishes, and drawer dividers
 
