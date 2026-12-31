@@ -115,4 +115,4 @@ Two bath towels per person in rotation, plus one hand towel and one washcloth ea
 
 ## Conclusion
 
-Small bathroom towel storage ideas work when each towel has a fixed home with air around it: a bar or hook near the shower, a basket or shelf for towels in use, and a high zone for spares. Pick the two or three ideas that fit your walls and rental rules, run the weekly reset, and the damp-towel problem mostly solves itself. Save this pin for later, or browse more ideas in the [storage ideas category](/categories/storage-ideas/).
+Small bathroom towel storage ideas work when each towel has a fixed home with air around it: a bar or hook near the shower, a basket or shelf for towels in use, and a high zone for spares. Pick the two or three ideas that fit your walls and rental rules, run the weekly reset, and the damp-towel problem mostly solves itself. Save this pin for later, or browse more ideas in the [storage ideas category](/categories/storage-ideas/). Robes need the same airflow logic as towels; our [small bathroom robe storage ideas](/blog/small-bathroom-robe-storage-ideas/) cover hooks and racks that let them dry properly.

@@ -150,6 +150,6 @@ One person needs about six or seven daily-use products. A family of four needs r
 
 ## Conclusion
 
-Sixteen ideas, zero holes, one rule: audit first, store second, reset weekly. Start with the audit, add the storage type that fits your walls and household, and let the five-minute reset keep it working. Browse our [small-spaces collection](/categories/small-spaces/) and save this pin for later.
+Sixteen ideas, zero holes, one rule: audit first, store second, reset weekly. Start with the audit, add the storage type that fits your walls and household, and let the five-minute reset keep it working. Browse our [small-spaces collection](/categories/small-spaces/) and save this pin for later. If your robe ends up draped over the shower door to dry, our [robe storage ideas for small bathrooms](/blog/small-bathroom-robe-storage-ideas/) give it a proper hook instead.
 
 ![Clean small shower with an organized tension pole, hanging caddy, and clear tub ledge](/images/shower-storage-ideas-small-bathrooms-04.jpg)
