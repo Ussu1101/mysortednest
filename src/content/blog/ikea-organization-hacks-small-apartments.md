@@ -157,4 +157,4 @@ The inserts and bins do — there is almost nothing to break. Moving parts (draw
 
 ## Conclusion
 
-Eighteen hacks, none over roughly $25, each doing a specific job: rods and inserts for the closet, rails and inserts for the kitchen, a trolley and cabinet for the bathroom, a pegboard for the door, and boxes under the bed. Pick your most annoying spot, spend $25, and live with it a week before buying anything else. Save this pin for later — and browse the rest of the [storage-ideas category](/categories/storage-ideas/) for more small-apartment storage guides.
+Eighteen hacks, none over roughly $25, each doing a specific job: rods and inserts for the closet, rails and inserts for the kitchen, a trolley and cabinet for the bathroom, a pegboard for the door, and boxes under the bed. Pick your most annoying spot, spend $25, and live with it a week before buying anything else. Save this pin for later. If you want the full room-by-room picture before buying anything, start with our [small apartment storage ideas](/blog/small-apartment-storage-ideas/), then browse the rest of the [storage-ideas category](/categories/storage-ideas/).

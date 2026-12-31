@@ -129,4 +129,4 @@ Bag donations as you go and drop them off on Sunday afternoon or Monday morning,
 
 Agree on the shared zones first — the entryway, kitchen, and bathroom — and write down where shared items live. Each person keeps their own bedroom to their own standard, but shared surfaces follow the one-in, one-out rule and the daily reset, split between you.
 
-The weekend is over, the bags are out, and every room has a place for what it holds. Keep the reset at ten minutes a night, and let the one-in, one-out rule do the quiet work. Save this pin for later, and explore more small-space ideas in our [small-spaces collection](/categories/small-spaces/).
+The weekend is over, the bags are out, and every room has a place for what it holds. Keep the reset at ten minutes a night, and let the one-in, one-out rule do the quiet work. Save this pin for later. For the storage systems that keep each room working after the weekend, work through our [small apartment storage ideas](/blog/small-apartment-storage-ideas/) room by room, and explore more in our [small-spaces collection](/categories/small-spaces/).

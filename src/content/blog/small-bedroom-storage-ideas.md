@@ -157,4 +157,4 @@ In labeled bins under the bed or on the closet's top shelf, swapped in one 30-mi
 
 ## Conclusion
 
-A small bedroom works when every zone pulls its weight: the bed hides the bulky stuff, the closet hangs twice as much, the walls hold what the floor cannot, and ten quiet minutes a night keep it in place. Start with the audit, then pick the two or three ideas that fit your room best. Save this pin for later, and browse our [storage ideas category](/categories/storage-ideas/) when you are ready for the next room.
+A small bedroom works when every zone pulls its weight: the bed hides the bulky stuff, the closet hangs twice as much, the walls hold what the floor cannot, and ten quiet minutes a night keep it in place. Start with the audit, then pick the two or three ideas that fit your room best. Save this pin for later. When you are ready for the next room, our [small apartment storage ideas](/blog/small-apartment-storage-ideas/) cover the rest of the flat, and the [storage ideas category](/categories/storage-ideas/) has the room-by-room guides.

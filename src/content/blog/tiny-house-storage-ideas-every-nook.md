@@ -149,4 +149,4 @@ For every new item that enters the house, one old item leaves the same day. It k
 
 ## Conclusion
 
-A tiny house stays livable when every void has a job, every piece of furniture stores something, and the amount of stuff stays constant. Start with the stairs and the loft, add one wall system, and let the one-in-one-out rule protect what you build. Save this pin for later, or browse more ideas in our [small-spaces category](/categories/small-spaces/).
+A tiny house stays livable when every void has a job, every piece of furniture stores something, and the amount of stuff stays constant. Start with the stairs and the loft, add one wall system, and let the one-in-one-out rule protect what you build. Save this pin for later. Many of the same dead-space tricks scale up to a regular flat — see our [small apartment storage ideas](/blog/small-apartment-storage-ideas/) — or browse more in our [small-spaces category](/categories/small-spaces/).
