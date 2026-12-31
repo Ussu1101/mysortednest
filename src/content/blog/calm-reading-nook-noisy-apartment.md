@@ -31,7 +31,7 @@ A bookcase can do more than hold your books. Placed beside or partly behind a re
 
 If the chair shares space with a desk or bed, a folding screen, open shelving unit, or tall plant can signal that this small area has a different purpose. None of these requires drilling, and all can move with you when your lease ends.
 
-For broader ideas beyond one corner, this guide to [quieting a rental apartment without renovations](https://therenternook.com/how-to-soundproof-an-apartment-renter/) covers other reversible changes that can help throughout the home.
+For broader ideas beyond one corner, the same reversible changes — soft layers, curtains, and gentle sound masking — can help quiet other rooms throughout the home.
 
 ## Make the Chair the Invitation
 
@@ -75,4 +75,4 @@ Less than most people expect. A comfortable chair, a small side surface, and eno
 
 ## About the Author
 
-Emma Carter writes practical [renter-friendly small-space living guides](https://therenternook.com/) for people who want a calmer, more comfortable home without permanent changes. Her work focuses on reversible ideas that make everyday apartment life feel easier, cozier, and more personal.
+Emma Carter writes practical renter-friendly small-space living guides for people who want a calmer, more comfortable home without permanent changes. Her work focuses on reversible ideas that make everyday apartment life feel easier, cozier, and more personal.
