@@ -150,3 +150,5 @@ A lean-to rack at 14–16 inches deep, or a single-post hall tree with a tripod 
 Three per person maximum: a daily coat, one backup layer, and one weather-specific piece. Everything else belongs in under-bed vacuum storage or another closet. When the capsule overflows, apply one in, one out.
 
 A no-closet entryway doesn't need more space — it needs a smaller, smarter system. Count your coats, hang the daily wearers on renter-safe hooks, rotate the seasons from under the bed, and give wet gear its own drip zone. That's the whole game, in the three feet beside your door. For more small-entry ideas, browse the [small-spaces collection](/categories/small-spaces/) — and save this pin for later before your next season swap.
+
+The small pieces that pair with those coats matter just as much: our [winter accessory storage guide](/blog/winter-accessory-storage-small-entryways/) keeps gloves and scarves with the coat they belong to.

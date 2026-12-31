@@ -156,3 +156,5 @@ Five things: something that defines the zone (rug), something that holds coats a
 A missing foyer isn't a missing room — it's a zone waiting to be defined. Rug down, hooks up, shoes contained, keys in the bowl, two minutes on your way out. That's a complete entryway system in about four feet of wall.
 
 Save this pin for your next apartment reset, and explore our [small spaces guides](/categories/small-spaces/) for the same systems applied room by room.
+
+Seasonal gear needs its own spot in that zone too — see our [winter accessory storage ideas for small entryways](/blog/winter-accessory-storage-small-entryways/) for hats, gloves and scarves.

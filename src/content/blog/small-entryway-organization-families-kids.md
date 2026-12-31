@@ -158,3 +158,5 @@ Mount one inbox per child at the door and run a ten-minute Friday paper purge: s
 ## Conclusion
 
 A family entryway works when a child can use it without asking for help: hooks at their height, cubbies they can see into, one bin for their bag, and one inbox for their papers. Start with the audit, install the kid-height hooks first, and add the rest one weekend at a time. Browse our [small-spaces category](/categories/small-spaces/) for more, and save this pin for later, so the next school morning starts with a clear hallway instead of a floor pile.
+
+Cycling families can apply the same one-home rule to helmets — see our [small entryway helmet storage ideas](/blog/small-entryway-helmet-storage-ideas/) so helmets stop landing on the floor.

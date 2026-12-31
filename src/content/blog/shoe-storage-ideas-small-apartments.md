@@ -152,3 +152,5 @@ Yes, with lidded low bins (5–6 inches tall for typical clearance) or zippered 
 Drape tall boots upside down over an over-door rail, or stand them in tall bins with a rolled towel or boot shaper inside each shaft. Never lay heavy boots sideways under other pairs.
 
 Your shoes are not the problem — every pair piled by the door is. Pick three ideas from this list, do the audit tonight, and the pile is gone by the weekend. For more systems that make small spaces feel twice as big, save this pin for later or browse the [storage ideas collection](/categories/storage-ideas/).
+
+If a dog shares that doorway, give the leash a fixed home beside the shoes with these [small entryway dog leash storage ideas](/blog/small-entryway-dog-leash-storage-ideas/).

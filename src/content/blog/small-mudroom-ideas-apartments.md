@@ -148,3 +148,5 @@ Use the freestanding builds: a cubby bench on locking wheels, a leaning locker t
 Use the first wall inside the front door — ideally the one you face on entry. A rug or furniture divider marks the boundary; idea 4's divider creates the zone when the door opens straight into the living room.
 
 A defined entry zone changes how your whole apartment feels: gear stops migrating into the living space, mornings get quieter, and the front of your home works as hard as a real mudroom. Outgoing recycling can live in the same entry zone — see our [small apartment recycling station ideas](/blog/small-apartment-recycling-station-ideas/) for a contained setup by the door. Browse the [small spaces collection](/categories/small-spaces/) — and save this pin for later.
+
+Pet gear belongs in the mudroom zone as well: these [dog leash storage ideas for small entryways](/blog/small-entryway-dog-leash-storage-ideas/) keep walks grab-and-go.

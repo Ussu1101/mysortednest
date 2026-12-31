@@ -152,3 +152,5 @@ Lift-top benches hide clutter completely and suit people who want a clean look, 
 ## Conclusion
 
 A small entryway bench with hidden storage does the work of three pieces of furniture in the footprint of one: a seat, a shoe rack, and a closet shelf. Pick the style that matches your hall — lift-top for a clean look, cubbies for speed, slim and floating for narrow halls — measure before you buy, and give every item in the bench a home. Browse more ideas for tight spaces in our [small-spaces collection](/categories/small-spaces/), and save this pin for later so you have the measurements handy when you shop.
+
+Bulky items that do not fit inside the bench, like helmets, need a wall solution — our [entryway helmet storage ideas](/blog/small-entryway-helmet-storage-ideas/) cover the options.
