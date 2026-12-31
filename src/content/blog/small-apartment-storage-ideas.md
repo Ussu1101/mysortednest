@@ -131,7 +131,7 @@ The third mistake is hiding everyday items too well. If your scissors live in a 
 
 Finally, do not buy a matching set of containers for the whole apartment at once. Buy one, test it in the real spot for a week, and only then buy more. A bulk purchase locks you into the wrong size.
 
-For a shorter room-by-room version of this approach, see this guide to [stopping paper clutter from taking over your home](https://muhammadusama.mataroa.blog/blog/how-to-stop-paper-clutter-from-taking-over-your-home/) before you buy any new containers.
+Kitchens are usually where storage overload shows up first. This [kitchen storage discussion](https://www.houzz.com/discussions/6486523/help-kitchen-storage-overload-organization-ideas) walks through the same zoning idea for under-sink cabinets and counters before you buy any new containers.
 
 ## Frequently asked questions
 
