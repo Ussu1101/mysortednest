@@ -142,3 +142,5 @@ Do the two-minute nightly reset every night, and follow the one-in, one-out rule
 ## Conclusion
 
 A calm nightstand is not about a bigger table or more organizers. Audit what earns arm's reach, zone the drawer, contain the cables, and reset the surface for two minutes each night. Pick three ideas from this list and start tonight — the tray, the charging clip, and the reset are the fastest wins. Save this pin for later, and browse more ideas in our [small-spaces collection](/categories/small-spaces/).
+
+For the candles that live by the bed, our [small candle storage ideas](/blog/small-candle-storage-ideas/) offer compact storage that keeps the nightstand clear.

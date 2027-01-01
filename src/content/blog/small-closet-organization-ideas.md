@@ -146,3 +146,5 @@ Do a quick edit twice a year during your seasonal rotation, and a five-minute re
 ## Conclusion
 
 A small closet holds twice as much when it runs on a system instead of a pile: measure first, double the rod, slim the hangers, zone the clothes, and let the door and floor earn their keep. Start with the double rod and the hanger swap. For more closet ideas, browse our [closet organization collection](/categories/closet-organization/) — and save this pin for later.
+
+Do not forget the small extras: our [small sunglasses storage ideas](/blog/small-sunglasses-storage-ideas/) help you give every pair a home instead of a pile.

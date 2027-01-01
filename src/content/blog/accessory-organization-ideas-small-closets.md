@@ -144,3 +144,5 @@ Audit twice a year during the seasonal swap, and use the 10-minute weekly reset 
 ## Conclusion
 
 Small closets do not need more space for accessories — they need one visible, protected home for each piece, from scarf rings and bag dividers to belt racks and labeled bins. Start with the audit, build zones matching what you actually own, and let the weekly reset keep the system working. Browse more ideas in the [closet organization category](/categories/closet-organization/), and save this pin for later so your next tidy-up starts with a plan, not a pile.
+
+For one accessory that deserves its own spot, see our [small bedroom watch storage ideas](/blog/small-bedroom-watch-storage-ideas/) for compact ways to store a watch collection.

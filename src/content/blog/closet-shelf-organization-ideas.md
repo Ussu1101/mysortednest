@@ -122,3 +122,5 @@ Do the full audit once or twice a year (seasonal wardrobe swaps are a natural tr
 ## Conclusion
 
 Closet shelves stay tidy when every item has a container, a label, and a height zone that matches how often you reach for it. Start with the audit, add handled bins up top, dividers where stacks avalanche, and a weekly 15-minute reset. Browse more ideas in the [closet organization category](/categories/closet-organization/) — and save this pin for later so your next shelf reset is already planned.
+
+Sunglasses are another small item that benefits from a dedicated shelf spot — our [small sunglasses storage ideas](/blog/small-sunglasses-storage-ideas/) show how to keep pairs scratch-free and easy to grab.

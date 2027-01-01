@@ -124,3 +124,5 @@ For every new item of clothing that enters the dresser, one old item leaves — 
 ## Conclusion
 
 A small dresser does not need more drawers — it needs a job for every drawer, folds you can actually see, and a five-minute reset that keeps the system alive. Start with the audit, file-fold one drawer tonight, and let the rest follow. For more small-space ideas, browse the [small-spaces category](/categories/small-spaces/), and save this pin for later for your next seasonal swap.
+
+If candles sit on your dresser between uses, our [small candle storage ideas](/blog/small-candle-storage-ideas/) cover tidy ways to store spares without clutter.

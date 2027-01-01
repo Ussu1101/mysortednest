@@ -146,3 +146,5 @@ Seven is a good cap: enough variety for a week of outfits without decision fatig
 ## Conclusion
 
 Tangle-free jewelry is not about owning less or buying more organizers. It is about giving every piece one home — hung, slotted, or compartmentalized — and keeping a small daily rotation within reach while the rest stays properly stored. For more small-space closet systems, browse our [closet organization ideas](/categories/closet-organization/), and save this pin for later so your next jewelry sort takes minutes, not an afternoon.
+
+If watches are part of the collection you are sorting, our guide to [small bedroom watch storage ideas](/blog/small-bedroom-watch-storage-ideas/) covers keeping them visible and protected in a tight space.
