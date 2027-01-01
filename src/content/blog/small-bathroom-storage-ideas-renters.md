@@ -153,4 +153,4 @@ Hang towels flat on separate hooks, run the exhaust fan for at least 20 minutes 
 
 ## Conclusion
 
-A rental bathroom does not need a renovation — it needs storage that respects the lease. Suction shelves, adhesive hooks, over-door racks, tension rods, and a zoned vanity give you sixteen ways to add storage without a single hole, and every one comes down cleanly on moving day. Start with the stick test. Save this pin for later, or browse more ideas in our [small-spaces category](/categories/small-spaces/).
+A rental bathroom does not need a renovation — it needs storage that respects the lease. Suction shelves, adhesive hooks, over-door racks, tension rods, and a zoned vanity give you sixteen ways to add storage without a single hole, and every one comes down cleanly on moving day. Start with the stick test. Save this pin for later, or browse more ideas in our [small-spaces category](/categories/small-spaces/). If your rental bathroom is a fully tiled wet room, our [wet room storage ideas for small bathrooms](/blog/wet-room-storage-ideas-small-bathrooms/) cover splash-safe shelving that still comes down cleanly.

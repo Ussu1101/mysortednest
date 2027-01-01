@@ -117,4 +117,4 @@ About 36 inches for ages 4 to 7, and about 42 inches for ages 8 to 10. When in d
 
 ## The bottom line
 
-A kids' bathroom does not need more space — it needs lower zones, storage that drains, and a three-minute reset after every bath. Start with the triage, hang hooks at kid height, and let the mesh bag do the heavy lifting. Save this pin for later, and browse more in our [small-spaces category](/categories/small-spaces/).
+A kids' bathroom does not need more space — it needs lower zones, storage that drains, and a three-minute reset after every bath. Start with the triage, hang hooks at kid height, and let the mesh bag do the heavy lifting. Save this pin for later, and browse more in our [small-spaces category](/categories/small-spaces/). For the toys themselves, our [bath toy storage ideas for small bathrooms](/blog/small-bathroom-bath-toy-storage-ideas/) cover draining baskets and suction caddies that keep them mould-free.

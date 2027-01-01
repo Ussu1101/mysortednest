@@ -137,4 +137,4 @@ Measure the roll first: jumbo rolls approach 6 inches across, versus about 4.5 t
 
 ## Conclusion
 
-Pick one home for your two-to-four-roll buffer — a slim tower, an over-tank rack, a door holder, or a lidded basket — keep it dry and reachable, and refill the moment one spare remains. Save this pin for later, and browse more [small-space storage ideas](/categories/small-spaces/) when you are ready to tackle the next cramped corner.
+Pick one home for your two-to-four-roll buffer — a slim tower, an over-tank rack, a door holder, or a lidded basket — keep it dry and reachable, and refill the moment one spare remains. Save this pin for later, and browse more [small-space storage ideas](/categories/small-spaces/) when you are ready to tackle the next cramped corner. In a family bathroom, pair that buffer stock with our [bath toy storage ideas](/blog/small-bathroom-bath-toy-storage-ideas/) so the tub edge stays clear too.

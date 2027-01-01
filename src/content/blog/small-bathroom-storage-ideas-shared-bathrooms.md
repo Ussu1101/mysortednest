@@ -149,4 +149,4 @@ Two bath towels and two hand towels per person — one in use, one in the wash. 
 
 ## The takeaway
 
-A shared bathroom does not need more space. It needs clear ownership: one caddy per person, one labeled zone per person, one towel color per person, and a nightly reset that takes two minutes. Start with the audit, assign the zones, and let the system do the arguing for you. Save this pin for later, and browse more ideas in our [small-spaces category](/categories/small-spaces/) when your next shared room needs the same treatment.
+A shared bathroom does not need more space. It needs clear ownership: one caddy per person, one labeled zone per person, one towel color per person, and a nightly reset that takes two minutes. Start with the audit, assign the zones, and let the system do the arguing for you. Save this pin for later, and browse more ideas in our [small-spaces category](/categories/small-spaces/) when your next shared room needs the same treatment. And if the shared room doubles as a wet room, our [wet room storage ideas](/blog/wet-room-storage-ideas-small-bathrooms/) show how to keep everyone's kit dry between showers.

@@ -115,4 +115,4 @@ Do a quick 10-minute reset weekly and a full audit every three months. The weekl
 
 ## Conclusion
 
-A small vanity works when every product has a zone sized to how often you use it, not when you own the most organizers. Start with the audit, zone the counter, and let the weekly reset do the long-term work. For more small-space ideas, browse our [small-spaces collection](/categories/small-spaces/) and save this pin for later.
+A small vanity works when every product has a zone sized to how often you use it, not when you own the most organizers. Start with the audit, zone the counter, and let the weekly reset do the long-term work. For more small-space ideas, browse our [small-spaces collection](/categories/small-spaces/) and save this pin for later. The same zoning logic helps with the hamper corner — see our [small bathroom laundry organization ideas](/blog/small-bathroom-laundry-organization-ideas/) for sorting without a separate laundry room.
