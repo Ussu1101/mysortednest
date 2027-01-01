@@ -143,4 +143,4 @@ Stand them in a single row on the lower tier of a tray or in a divided drawer la
 
 ## Conclusion
 
-Start with the audit, tier what is daily, zone the cabinet and drawer, and let one small bin hold all your backstock. A five-minute monthly check keeps the system honest. Save this pin for later, and browse more [small-spaces storage ideas](/categories/small-spaces/) when you are ready for the next corner of the bathroom.
+Start with the audit, tier what is daily, zone the cabinet and drawer, and let one small bin hold all your backstock. A five-minute monthly check keeps the system honest. Save this pin for later, and browse more [small-spaces storage ideas](/categories/small-spaces/) when you are ready for the next corner of the bathroom. The same one-layer rule helps other small beauty bottles too — our [small nail polish storage ideas](/blog/small-nail-polish-storage-ideas/) stop polish from disappearing behind taller products.

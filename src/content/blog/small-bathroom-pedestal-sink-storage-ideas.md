@@ -129,4 +129,4 @@ A sink skirt is the simplest answer — a fabric panel hung from the basin hides
 
 ## The bottom line
 
-A pedestal sink does not mean living without storage — it means the storage lives on the walls, beside the sink, and behind the mirror. Start with the over-toilet wall, add one slim cart and one mirrored cabinet. Save this pin, and browse our [small-spaces collection](/categories/small-spaces/).
+A pedestal sink does not mean living without storage — it means the storage lives on the walls, beside the sink, and behind the mirror. Start with the over-toilet wall, add one slim cart and one mirrored cabinet. Save this pin, and browse our [small-spaces collection](/categories/small-spaces/). When there is no vanity cabinet at all, a wall tier does the heavy lifting — our [small bathroom shelf storage ideas](/blog/small-bathroom-shelf-storage-ideas/) cover slim shelves that fit beside a pedestal sink.
