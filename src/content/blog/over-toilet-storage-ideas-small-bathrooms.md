@@ -129,4 +129,4 @@ It depends on the mounting. A floating shelf screwed into studs typically holds 
 
 The wall above your toilet is free storage waiting to be claimed — measure first, choose a unit that fits without drilling if you rent, and keep the top shelf styled and the lower shelves working. Start with one etagere or a pair of shallow shelves this weekend and see how much calmer the room feels.
 
-Save this pin for later, and browse more ideas in our [small-spaces collection](/categories/small-spaces/) when you are ready for the next room.
+Save this pin for later, and browse more ideas in our [small-spaces collection](/categories/small-spaces/) when you are ready for the next room. Those upper shelves also suit backup skincare, while daily products are easier to manage with our [skincare storage ideas for small bathrooms](/blog/small-bathroom-skincare-storage-ideas/).
